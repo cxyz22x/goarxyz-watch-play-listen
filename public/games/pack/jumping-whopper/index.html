@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jumping Whooper</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <!-- Use this metatag when Apple fixes their IOS 9
+    <meta name="viewport" content="width=device-width,height=device-height, initial-scale=1, maximum-scale=1, user-scalable=0, minimal-ui"/>
+    -->
+
+    <!--Temporary fix for IOS 9-->
+    <meta name="viewport" content="initial-scale=1.0001, minimum-scale=1.0001, maximum-scale=1.0001, user-scalable=no, minimal-ui"/>
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+
+    <link rel="stylesheet" type="text/css" href="game.css?v=1693537776">
+    <script type="text/javascript" src="game.js?v=1693537776"></script>
+
+<script type="text/javascript">
+
+function getQueryVariable(variable) {
+    var query = window.location.search.substring(1); // search in parent
+    var vars = query.split('&');
+    for (var i = 0; i < vars.length; i++) {
+        var pair = vars[i].split('=');
+        if (decodeURIComponent(pair[0]) == variable) {
+            return decodeURIComponent(pair[1]);
+        }
+    }
+}
+
+// Grabs the player ID from URL parameter
+var _PLAYER_ID = getQueryVariable("playerID");
+if(_PLAYER_ID){
+    console.log('Player ID:', _PLAYER_ID);
+}else{
+    console.log('No Player ID found');
+}
+
+function _eventStartGame(){
+    console.log(' *** Game Started ***');
+    console.log(' *** INSERT CODE HERE ***');
+
+    // Note: feel free to add your own code here
+}
+
+function _eventEndGame(score){
+    console.log(' *** Game Ended ***');
+    console.log(' *** INSERT CODE HERE ***');
+    console.log('Score:', score);
+    console.log('Player ID:', _PLAYER_ID);
+
+    // Note: feel free to add your own code here
+    // For eg: adding an ajax call to submit score and player ID to your own server
+
+}
+
+
+</script>
+<!-- AnalyticsCode -->
+
+<!-- APICode -->
+</head>
+<body onload="setTimeout(function(){window.scrollTo(0,1)},1);">
+    <!--body-->
+        <div id="ajaxbar">
+            <div id="game"><canvas id="canvas"></canvas></div>
+    
+            <div id="orientate"><img src="media/graphics/orientate/landscape.jpg" /></div>
+            <div id="play" class="play" onclick=""></div>
+            <!--<img id="scrollDown" width="220" height="277"></img>-->
+    
+            </div>
+        <!-- <div id="tempdiv"><br><br><br></div> -->
+    <!-- APICode2 -->
+    
+    
+    <!-- END OF TEST -->
+    
+    </body>
+</html>
