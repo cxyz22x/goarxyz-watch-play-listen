@@ -1,0 +1,23 @@
+[
+  "cover.jpg",
+  "game.css",
+  "game.js",
+  "index.html",
+  "media/graphics/backgrounds/bg-game.png",
+  "media/graphics/backgrounds/bg.png",
+  "media/graphics/backgrounds/water-sky.png",
+  "media/graphics/generic-ad/light/close-button.png",
+  "media/graphics/loading/ajax-loader.gif",
+  "media/graphics/misc/enter-fullscreen-transparent.png",
+  "media/graphics/misc/exit-fullscreen-transparent.png",
+  "media/graphics/misc/favicon.ico",
+  "media/graphics/misc/invisible.png",
+  "media/graphics/orientate/landscape.jpg",
+  "media/graphics/orientate/portrait.jpg",
+  "media/graphics/splash/marketjs/branding-text.png",
+  "media/graphics/splash/marketjs/letter-m.png",
+  "media/graphics/splash/marketjs/logo.png",
+  "media/graphics/sprites/btn_more_games.png",
+  "media/graphics/sprites/game.png",
+  "media/graphics/sprites/ingame.png"
+]

@@ -1,0 +1,23 @@
+[
+  "cover.jpg",
+  "game.css",
+  "game.js",
+  "index.html",
+  "media/graphics/backgrounds/board-bg.png",
+  "media/graphics/backgrounds/mainmenu-background.png",
+  "media/graphics/backgrounds/popup-bg.png",
+  "media/graphics/backgrounds/popup-cover.png",
+  "media/graphics/generic-ad/light/close-button.png",
+  "media/graphics/loading/ajax-loader.gif",
+  "media/graphics/misc/button-fullscreen-off.png",
+  "media/graphics/misc/button-fullscreen-on.png",
+  "media/graphics/misc/favicon.ico",
+  "media/graphics/misc/invisible.png",
+  "media/graphics/orientate/landscape.jpg",
+  "media/graphics/orientate/portrait.jpg",
+  "media/graphics/splash/marketjs/branding-text.png",
+  "media/graphics/splash/marketjs/letter-m.png",
+  "media/graphics/splash/marketjs/logo.png",
+  "media/graphics/sprites/cards.png",
+  "media/graphics/sprites/ingame.png"
+]

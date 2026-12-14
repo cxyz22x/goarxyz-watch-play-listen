@@ -1,0 +1,2750 @@
+{
+  "m-3-card-monte": {
+    "slug": "3-card-monte",
+    "count": 46
+  },
+  "m-3-card-tarot-reading": {
+    "slug": "3-card-tarot-reading",
+    "count": 23
+  },
+  "m-9-ball-pool": {
+    "slug": "9-ball-pool",
+    "count": 51
+  },
+  "m-adventure-craft": {
+    "slug": "adventure-craft",
+    "count": 99
+  },
+  "m-adventure-of-microchips": {
+    "slug": "adventure-of-microchips",
+    "count": 83
+  },
+  "m-agent-curiosa-vs-rogue-robots": {
+    "slug": "agent-curiosa-vs-rogue-robots",
+    "count": 67
+  },
+  "m-air-traffic-control": {
+    "slug": "air-traffic-control",
+    "count": 78
+  },
+  "m-airplane-survival": {
+    "slug": "airplane-survival",
+    "count": 83
+  },
+  "m-alpha-space-invasion": {
+    "slug": "alpha-space-invasion",
+    "count": 95
+  },
+  "m-amazing-colors": {
+    "slug": "amazing-colors",
+    "count": 43
+  },
+  "m-ant-smash": {
+    "slug": "ant-smash",
+    "count": 57
+  },
+  "m-apartment-stacker": {
+    "slug": "apartment-stacker",
+    "count": 49
+  },
+  "m-archer-defense": {
+    "slug": "archer-defense",
+    "count": 40
+  },
+  "m-arrow-legend": {
+    "slug": "arrow-legend",
+    "count": 36
+  },
+  "m-atlantic-sky-hunter": {
+    "slug": "atlantic-sky-hunter",
+    "count": 48
+  },
+  "m-axe-master": {
+    "slug": "axe-master",
+    "count": 149
+  },
+  "m-baby-cow-launcher": {
+    "slug": "baby-cow-launcher",
+    "count": 62
+  },
+  "m-backgammon": {
+    "slug": "backgammon",
+    "count": 59
+  },
+  "m-ball-drop": {
+    "slug": "ball-drop",
+    "count": 71
+  },
+  "m-ball-jump": {
+    "slug": "ball-jump",
+    "count": 49
+  },
+  "m-banana-jungle": {
+    "slug": "banana-jungle",
+    "count": 39
+  },
+  "m-banana-running": {
+    "slug": "banana-running",
+    "count": 118
+  },
+  "m-basketball-fever": {
+    "slug": "basketball-fever",
+    "count": 67
+  },
+  "m-basketball-legend": {
+    "slug": "basketball-legend",
+    "count": 62
+  },
+  "m-battleships-ready-go": {
+    "slug": "battleships-ready-go",
+    "count": 99
+  },
+  "m-beach-soccer-portrait-hd": {
+    "slug": "beach-soccer-portrait-hd",
+    "count": 21
+  },
+  "m-beach-volley": {
+    "slug": "beach-volley",
+    "count": 46
+  },
+  "m-beer-slide": {
+    "slug": "beer-slide",
+    "count": 43
+  },
+  "m-biker-lane": {
+    "slug": "biker-lane",
+    "count": 71
+  },
+  "m-bill-the-bowman": {
+    "slug": "bill-the-bowman",
+    "count": 98
+  },
+  "m-bingo-solo": {
+    "slug": "bingo-solo",
+    "count": 82
+  },
+  "m-bingo-world": {
+    "slug": "bingo-world",
+    "count": 97
+  },
+  "m-bird-bump-simplified": {
+    "slug": "bird-bump-simplified",
+    "count": 83
+  },
+  "m-blackjack-vegas-21": {
+    "slug": "blackjack-vegas-21",
+    "count": 106
+  },
+  "m-boat-dash": {
+    "slug": "boat-dash",
+    "count": 104
+  },
+  "m-bob-and-chainsaw": {
+    "slug": "bob-and-chainsaw",
+    "count": 47
+  },
+  "m-bob-the-miner": {
+    "slug": "bob-the-miner",
+    "count": 63
+  },
+  "m-bobblehead-soccer-royale": {
+    "slug": "bobblehead-soccer-royale",
+    "count": 134
+  },
+  "m-bomb-the-bridge-responsive-hd": {
+    "slug": "bomb-the-bridge-responsive-hd",
+    "count": 78
+  },
+  "m-bounce-prediction": {
+    "slug": "bounce-prediction",
+    "count": 60
+  },
+  "m-brawl-hero": {
+    "slug": "brawl-hero",
+    "count": 138
+  },
+  "m-brawl-hero-advanced": {
+    "slug": "brawl-hero-advanced",
+    "count": 360
+  },
+  "m-break-the-brick": {
+    "slug": "break-the-brick",
+    "count": 72
+  },
+  "m-brick-breaker": {
+    "slug": "brick-breaker",
+    "count": 71
+  },
+  "m-bubble-defense": {
+    "slug": "bubble-defense",
+    "count": 59
+  },
+  "m-bubble-invasion": {
+    "slug": "bubble-invasion",
+    "count": 59
+  },
+  "m-bubble-pop-adventures": {
+    "slug": "bubble-pop-adventures",
+    "count": 90
+  },
+  "m-bug-slice-frenzy": {
+    "slug": "bug-slice-frenzy",
+    "count": 110
+  },
+  "m-bulldozer-rocks": {
+    "slug": "bulldozer-rocks",
+    "count": 49
+  },
+  "m-burger-stacker": {
+    "slug": "burger-stacker",
+    "count": 77
+  },
+  "m-calm-before-the-storm": {
+    "slug": "calm-before-the-storm",
+    "count": 207
+  },
+  "m-candy-slide": {
+    "slug": "candy-slide",
+    "count": 60
+  },
+  "m-candy-timbermen": {
+    "slug": "candy-timbermen",
+    "count": 47
+  },
+  "m-capture-the-mouse": {
+    "slug": "capture-the-mouse",
+    "count": 47
+  },
+  "m-car-factory": {
+    "slug": "car-factory",
+    "count": 87
+  },
+  "m-cash-back": {
+    "slug": "cash-back",
+    "count": 110
+  },
+  "m-castle-blocks": {
+    "slug": "castle-blocks",
+    "count": 79
+  },
+  "m-castle-defender-saga": {
+    "slug": "castle-defender-saga",
+    "count": 186
+  },
+  "m-castle-siege": {
+    "slug": "castle-siege",
+    "count": 102
+  },
+  "m-casual-checkers": {
+    "slug": "casual-checkers",
+    "count": 60
+  },
+  "m-casual-chess": {
+    "slug": "casual-chess",
+    "count": 92
+  },
+  "m-cat-wizard-defense": {
+    "slug": "cat-wizard-defense",
+    "count": 306
+  },
+  "m-catch-the-ox": {
+    "slug": "catch-the-ox",
+    "count": 27
+  },
+  "m-catch-the-serum": {
+    "slug": "catch-the-serum",
+    "count": 34
+  },
+  "m-catch-the-shampoo": {
+    "slug": "catch-the-shampoo",
+    "count": 39
+  },
+  "m-catch-the-tiger": {
+    "slug": "catch-the-tiger",
+    "count": 27
+  },
+  "m-catch-the-whiskey": {
+    "slug": "catch-the-whiskey",
+    "count": 42
+  },
+  "m-chat-stories": {
+    "slug": "chat-stories",
+    "count": 84
+  },
+  "m-mouse-and-cheese": {
+    "slug": "mouse-and-cheese",
+    "count": 72
+  },
+  "m-chef-slash": {
+    "slug": "chef-slash",
+    "count": 91
+  },
+  "m-chicken-cake": {
+    "slug": "chicken-cake",
+    "count": 55
+  },
+  "m-chomp-chase-responsive-hd": {
+    "slug": "chomp-chase-responsive-hd",
+    "count": 51
+  },
+  "m-christmas-tree-fun": {
+    "slug": "christmas-tree-fun",
+    "count": 46
+  },
+  "m-chroma-challenge": {
+    "slug": "chroma-challenge",
+    "count": 42
+  },
+  "m-chrome-cars-garage": {
+    "slug": "chrome-cars-garage",
+    "count": 102
+  },
+  "m-city-ball-dunkin": {
+    "slug": "city-ball-dunkin",
+    "count": 110
+  },
+  "m-city-driver": {
+    "slug": "city-driver",
+    "count": 56
+  },
+  "m-clash-of-vikings": {
+    "slug": "clash-of-vikings",
+    "count": 116
+  },
+  "m-clash-of-warlord-orcs": {
+    "slug": "clash-of-warlord-orcs",
+    "count": 117
+  },
+  "m-classic-pinball": {
+    "slug": "classic-pinball",
+    "count": 69
+  },
+  "m-alien-claw-crane": {
+    "slug": "alien-claw-crane",
+    "count": 58
+  },
+  "m-climb-the-rock": {
+    "slug": "climb-the-rock",
+    "count": 37
+  },
+  "m-code-monkey": {
+    "slug": "code-monkey",
+    "count": 89
+  },
+  "m-code-panda": {
+    "slug": "code-panda",
+    "count": 83
+  },
+  "m-coffee-drip": {
+    "slug": "coffee-drip",
+    "count": 58
+  },
+  "m-coin-toss": {
+    "slug": "coin-toss",
+    "count": 54
+  },
+  "m-college-love-story": {
+    "slug": "college-love-story",
+    "count": 82
+  },
+  "m-coloring-book": {
+    "slug": "coloring-book",
+    "count": 107
+  },
+  "m-come-fight-me": {
+    "slug": "come-fight-me",
+    "count": 44
+  },
+  "m-commando-boat": {
+    "slug": "commando-boat",
+    "count": 106
+  },
+  "m-confident-driver": {
+    "slug": "confident-driver",
+    "count": 65
+  },
+  "m-construct-a-bridge": {
+    "slug": "construct-a-bridge",
+    "count": 85
+  },
+  "m-construction-worker-dance-revolution": {
+    "slug": "construction-worker-dance-revolution",
+    "count": 52
+  },
+  "m-contract-deer-hunter": {
+    "slug": "contract-deer-hunter",
+    "count": 56
+  },
+  "m-cooking-love": {
+    "slug": "cooking-love",
+    "count": 119
+  },
+  "m-cool-archer-hd": {
+    "slug": "cool-archer-hd",
+    "count": 35
+  },
+  "m-corporate-overlord": {
+    "slug": "corporate-overlord",
+    "count": 163
+  },
+  "m-count-faster": {
+    "slug": "count-faster",
+    "count": 38
+  },
+  "m-count-the-llamas": {
+    "slug": "count-the-llamas",
+    "count": 66
+  },
+  "m-countryside-bus-drive": {
+    "slug": "countryside-bus-drive",
+    "count": 46
+  },
+  "m-countryside-drive": {
+    "slug": "countryside-drive",
+    "count": 46
+  },
+  "m-countryside-truck-drive": {
+    "slug": "countryside-truck-drive",
+    "count": 46
+  },
+  "m-crack-the-egg": {
+    "slug": "crack-the-egg",
+    "count": 61
+  },
+  "m-crazy-jetpack": {
+    "slug": "crazy-jetpack",
+    "count": 77
+  },
+  "m-crazy-king-of-soccer": {
+    "slug": "crazy-king-of-soccer",
+    "count": 43
+  },
+  "m-crazy-truck-parking": {
+    "slug": "crazy-truck-parking",
+    "count": 142
+  },
+  "m-cross-the-bridge": {
+    "slug": "cross-the-bridge",
+    "count": 70
+  },
+  "m-crown-and-ambition": {
+    "slug": "crown-and-ambition",
+    "count": 108
+  },
+  "m-cubeform": {
+    "slug": "cubeform",
+    "count": 28
+  },
+  "m-curvy-road": {
+    "slug": "curvy-road",
+    "count": 31
+  },
+  "m-daily-horoscope": {
+    "slug": "daily-horoscope",
+    "count": 34
+  },
+  "m-dangerous-road": {
+    "slug": "dangerous-road",
+    "count": 50
+  },
+  "m-darts": {
+    "slug": "darts",
+    "count": 49
+  },
+  "m-dear-grim-reaper": {
+    "slug": "dear-grim-reaper",
+    "count": 55
+  },
+  "m-deer-hunt": {
+    "slug": "deer-hunt",
+    "count": 41
+  },
+  "m-defend-the-beach": {
+    "slug": "defend-the-beach",
+    "count": 65
+  },
+  "m-defend-the-castle": {
+    "slug": "defend-the-castle",
+    "count": 75
+  },
+  "m-defend-the-tank": {
+    "slug": "defend-the-tank",
+    "count": 103
+  },
+  "m-deliver-the-package": {
+    "slug": "deliver-the-package",
+    "count": 81
+  },
+  "m-desert-rally": {
+    "slug": "desert-rally",
+    "count": 74
+  },
+  "m-diamond-dancing": {
+    "slug": "diamond-dancing",
+    "count": 37
+  },
+  "m-digger-bob": {
+    "slug": "digger-bob",
+    "count": 50
+  },
+  "m-dinosaur-run": {
+    "slug": "dinosaur-run",
+    "count": 45
+  },
+  "m-dodgeball-battle": {
+    "slug": "dodgeball-battle",
+    "count": 89
+  },
+  "m-dominoes": {
+    "slug": "dominoes",
+    "count": 55
+  },
+  "m-dont-mess-up": {
+    "slug": "dont-mess-up",
+    "count": 89
+  },
+  "m-donkey-beat-the-kong": {
+    "slug": "donkey-beat-the-kong",
+    "count": 61
+  },
+  "m-donut-slam-dunk": {
+    "slug": "donut-slam-dunk",
+    "count": 65
+  },
+  "m-doomsday-tower-defense": {
+    "slug": "doomsday-tower-defense",
+    "count": 119
+  },
+  "m-dream-body-workouts": {
+    "slug": "dream-body-workouts",
+    "count": 119
+  },
+  "m-drift-boss": {
+    "slug": "drift-boss",
+    "count": 58
+  },
+  "m-drift-donut": {
+    "slug": "drift-donut",
+    "count": 30
+  },
+  "m-drone-pickup-service": {
+    "slug": "drone-pickup-service",
+    "count": 123
+  },
+  "m-duck-carnival-shoot-responsive-hd": {
+    "slug": "duck-carnival-shoot-responsive-hd",
+    "count": 77
+  },
+  "m-duck-hunter": {
+    "slug": "duck-hunter",
+    "count": 41
+  },
+  "m-duckmeister": {
+    "slug": "duckmeister",
+    "count": 36
+  },
+  "m-dune-buggy-racing": {
+    "slug": "dune-buggy-racing",
+    "count": 57
+  },
+  "m-dungeon-master-knight": {
+    "slug": "dungeon-master-knight",
+    "count": 54
+  },
+  "m-echo-simon": {
+    "slug": "echo-simon",
+    "count": 43
+  },
+  "m-electric-car-test-drive": {
+    "slug": "electric-car-test-drive",
+    "count": 37
+  },
+  "m-electron-dash": {
+    "slug": "electron-dash",
+    "count": 34
+  },
+  "m-elite-swat-commander": {
+    "slug": "elite-swat-commander",
+    "count": 90
+  },
+  "m-escape-from-aztec-responsive": {
+    "slug": "escape-from-aztec-responsive",
+    "count": 85
+  },
+  "m-evade-the-missile": {
+    "slug": "evade-the-missile",
+    "count": 15
+  },
+  "m-excavator-challenge": {
+    "slug": "excavator-challenge",
+    "count": 46
+  },
+  "m-ez-fitness": {
+    "slug": "ez-fitness",
+    "count": 118
+  },
+  "m-ez-meditation": {
+    "slug": "ez-meditation",
+    "count": 103
+  },
+  "m-ez-yoga": {
+    "slug": "ez-yoga",
+    "count": 108
+  },
+  "m-falling-gifts": {
+    "slug": "falling-gifts",
+    "count": 23
+  },
+  "m-farmer-pedro": {
+    "slug": "farmer-pedro",
+    "count": 47
+  },
+  "m-fast-lane-racing-hd": {
+    "slug": "fast-lane-racing-hd",
+    "count": 41
+  },
+  "m-fast-tennis": {
+    "slug": "fast-tennis",
+    "count": 51
+  },
+  "m-fill-the-gap": {
+    "slug": "fill-the-gap",
+    "count": 59
+  },
+  "m-finger-spinner": {
+    "slug": "finger-spinner",
+    "count": 71
+  },
+  "m-fishing-guru": {
+    "slug": "fishing-guru",
+    "count": 77
+  },
+  "m-flappy-chicken": {
+    "slug": "flappy-chicken",
+    "count": 65
+  },
+  "m-flappy-lamp": {
+    "slug": "flappy-lamp",
+    "count": 53
+  },
+  "m-flappy-super-kitty": {
+    "slug": "flappy-super-kitty",
+    "count": 58
+  },
+  "m-flappy-unicorn": {
+    "slug": "flappy-unicorn",
+    "count": 61
+  },
+  "m-flick-basketball-responsive": {
+    "slug": "flick-basketball-responsive",
+    "count": 59
+  },
+  "m-flick-rugby": {
+    "slug": "flick-rugby",
+    "count": 92
+  },
+  "m-flick-soccer": {
+    "slug": "flick-soccer",
+    "count": 25
+  },
+  "m-flick-the-groceries": {
+    "slug": "flick-the-groceries",
+    "count": 59
+  },
+  "m-flip-diving": {
+    "slug": "flip-diving",
+    "count": 70
+  },
+  "m-flip-jump-responsive": {
+    "slug": "flip-jump-responsive",
+    "count": 38
+  },
+  "m-flip-the-bottle": {
+    "slug": "flip-the-bottle",
+    "count": 86
+  },
+  "m-flip-the-knife": {
+    "slug": "flip-the-knife",
+    "count": 103
+  },
+  "m-flossy-and-jim-whale-tickler": {
+    "slug": "flossy-and-jim-whale-tickler",
+    "count": 42
+  },
+  "m-football-charge": {
+    "slug": "football-charge",
+    "count": 48
+  },
+  "m-frogga": {
+    "slug": "frogga",
+    "count": 69
+  },
+  "m-fruit-blade-hd": {
+    "slug": "fruit-blade-hd",
+    "count": 94
+  },
+  "m-fruit-slice-frenzy": {
+    "slug": "fruit-slice-frenzy",
+    "count": 112
+  },
+  "m-funky-plane": {
+    "slug": "funky-plane",
+    "count": 45
+  },
+  "m-funny-faces": {
+    "slug": "funny-faces",
+    "count": 135
+  },
+  "m-giant-hamster-run": {
+    "slug": "giant-hamster-run",
+    "count": 185
+  },
+  "m-giant-rabbit-run": {
+    "slug": "giant-rabbit-run",
+    "count": 185
+  },
+  "m-gorilla-warfare": {
+    "slug": "gorilla-warfare",
+    "count": 158
+  },
+  "m-grab-the-cookie": {
+    "slug": "grab-the-cookie",
+    "count": 70
+  },
+  "m-grab-the-nft": {
+    "slug": "grab-the-nft",
+    "count": 44
+  },
+  "m-grab-the-pizza": {
+    "slug": "grab-the-pizza",
+    "count": 44
+  },
+  "m-grab-the-smartphone": {
+    "slug": "grab-the-smartphone",
+    "count": 39
+  },
+  "m-grab-the-sushi": {
+    "slug": "grab-the-sushi",
+    "count": 45
+  },
+  "m-gravity-kid": {
+    "slug": "gravity-kid",
+    "count": 87
+  },
+  "m-greek-tower-stacker": {
+    "slug": "greek-tower-stacker",
+    "count": 43
+  },
+  "m-grenade-toss": {
+    "slug": "grenade-toss",
+    "count": 89
+  },
+  "m-grimelda-fun-house": {
+    "slug": "grimelda-fun-house",
+    "count": 165
+  },
+  "m-halloween-chess": {
+    "slug": "halloween-chess",
+    "count": 97
+  },
+  "m-hamster-jump": {
+    "slug": "hamster-jump",
+    "count": 50
+  },
+  "m-hamster-roll": {
+    "slug": "hamster-roll",
+    "count": 57
+  },
+  "m-happy-blast-cannon": {
+    "slug": "happy-blast-cannon",
+    "count": 69
+  },
+  "m-happy-boss-pull-pin": {
+    "slug": "happy-boss-pull-pin",
+    "count": 84
+  },
+  "m-happy-crayons": {
+    "slug": "happy-crayons",
+    "count": 79
+  },
+  "m-happy-hour": {
+    "slug": "happy-hour",
+    "count": 124
+  },
+  "m-happy-ravi-pull-pin": {
+    "slug": "happy-ravi-pull-pin",
+    "count": 84
+  },
+  "m-happy-slushie": {
+    "slug": "happy-slushie",
+    "count": 128
+  },
+  "m-harbor-operator": {
+    "slug": "harbor-operator",
+    "count": 66
+  },
+  "m-harvest-the-crops": {
+    "slug": "harvest-the-crops",
+    "count": 35
+  },
+  "m-head-soccer-challenge": {
+    "slug": "head-soccer-challenge",
+    "count": 38
+  },
+  "m-hearts-hd": {
+    "slug": "hearts-hd",
+    "count": 41
+  },
+  "m-heli-battle": {
+    "slug": "heli-battle",
+    "count": 46
+  },
+  "m-hercules-climb": {
+    "slug": "hercules-climb",
+    "count": 50
+  },
+  "m-heros-journey": {
+    "slug": "heros-journey",
+    "count": 113
+  },
+  "m-high-school-gossip": {
+    "slug": "high-school-gossip",
+    "count": 58
+  },
+  "m-hoop-star-responsive-hd": {
+    "slug": "hoop-star-responsive-hd",
+    "count": 52
+  },
+  "m-hop-stars": {
+    "slug": "hop-stars",
+    "count": 44
+  },
+  "m-hostage-rescue": {
+    "slug": "hostage-rescue",
+    "count": 91
+  },
+  "m-hungry-frog": {
+    "slug": "hungry-frog",
+    "count": 47
+  },
+  "m-hunter-hitman-advanced": {
+    "slug": "hunter-hitman-advanced",
+    "count": 130
+  },
+  "m-hurdle-run": {
+    "slug": "hurdle-run",
+    "count": 129
+  },
+  "m-hyperspeed-ball": {
+    "slug": "hyperspeed-ball",
+    "count": 35
+  },
+  "m-jab-jab-boxing": {
+    "slug": "jab-jab-boxing",
+    "count": 152
+  },
+  "m-javelin-olympics": {
+    "slug": "javelin-olympics",
+    "count": 66
+  },
+  "m-jet-ski-rush": {
+    "slug": "jet-ski-rush",
+    "count": 95
+  },
+  "m-jetpack-blast": {
+    "slug": "jetpack-blast",
+    "count": 66
+  },
+  "m-juice-assembly-line": {
+    "slug": "juice-assembly-line",
+    "count": 55
+  },
+  "m-jump-and-splat": {
+    "slug": "jump-and-splat",
+    "count": 30
+  },
+  "m-jumpee-land-3d": {
+    "slug": "jumpee-land-3d",
+    "count": 40
+  },
+  "m-jumping-burger": {
+    "slug": "jumping-burger",
+    "count": 85
+  },
+  "m-jumping-whopper": {
+    "slug": "jumping-whopper",
+    "count": 39
+  },
+  "m-jungle-dash-mania-responsive": {
+    "slug": "jungle-dash-mania-responsive",
+    "count": 55
+  },
+  "m-kart-racing-pro": {
+    "slug": "kart-racing-pro",
+    "count": 67
+  },
+  "m-kart-racing-pro-advanced": {
+    "slug": "kart-racing-pro-advanced",
+    "count": 172
+  },
+  "m-kawaii-jump": {
+    "slug": "kawaii-jump",
+    "count": 110
+  },
+  "m-keepy-uppy-responsive": {
+    "slug": "keepy-uppy-responsive",
+    "count": 52
+  },
+  "m-kill-the-cockroach": {
+    "slug": "kill-the-cockroach",
+    "count": 34
+  },
+  "m-kill-the-spy": {
+    "slug": "kill-the-spy",
+    "count": 86
+  },
+  "m-king-crossing": {
+    "slug": "king-crossing",
+    "count": 55
+  },
+  "m-king-kong-kart-racing": {
+    "slug": "king-kong-kart-racing",
+    "count": 172
+  },
+  "m-king-of-strings-hd": {
+    "slug": "king-of-strings-hd",
+    "count": 73
+  },
+  "m-kitten-bounce": {
+    "slug": "kitten-bounce",
+    "count": 63
+  },
+  "m-kitty-add": {
+    "slug": "kitty-add",
+    "count": 37
+  },
+  "m-knife-master": {
+    "slug": "knife-master",
+    "count": 21
+  },
+  "m-knock-down-cans-responsive": {
+    "slug": "knock-down-cans-responsive",
+    "count": 52
+  },
+  "m-koala-sling": {
+    "slug": "koala-sling",
+    "count": 163
+  },
+  "m-kong-climb": {
+    "slug": "kong-climb",
+    "count": 59
+  },
+  "m-laddu-champion": {
+    "slug": "laddu-champion",
+    "count": 69
+  },
+  "m-late-to-work": {
+    "slug": "late-to-work",
+    "count": 53
+  },
+  "m-learn-english-for-arabic-native-speakers": {
+    "slug": "learn-english-for-arabic-native-speakers",
+    "count": 89
+  },
+  "m-learn-english-for-russian-native-speakers": {
+    "slug": "learn-english-for-russian-native-speakers",
+    "count": 89
+  },
+  "m-learn-english-for-spanish-native-speakers": {
+    "slug": "learn-english-for-spanish-native-speakers",
+    "count": 89
+  },
+  "m-learn-french-basic-skills": {
+    "slug": "learn-french-basic-skills",
+    "count": 89
+  },
+  "m-learn-german-basic-skills": {
+    "slug": "learn-german-basic-skills",
+    "count": 87
+  },
+  "m-learn-spanish-basic-skills": {
+    "slug": "learn-spanish-basic-skills",
+    "count": 89
+  },
+  "m-leave-me-alone": {
+    "slug": "leave-me-alone",
+    "count": 61
+  },
+  "m-lets-surf": {
+    "slug": "lets-surf",
+    "count": 53
+  },
+  "m-light-duty-truck-visualizer": {
+    "slug": "light-duty-truck-visualizer",
+    "count": 55
+  },
+  "m-lightspeed-challenge": {
+    "slug": "lightspeed-challenge",
+    "count": 57
+  },
+  "m-lock-master": {
+    "slug": "lock-master",
+    "count": 31
+  },
+  "m-lost-in-time": {
+    "slug": "lost-in-time",
+    "count": 75
+  },
+  "m-lottery-ball": {
+    "slug": "lottery-ball",
+    "count": 69
+  },
+  "m-love-bears": {
+    "slug": "love-bears",
+    "count": 203
+  },
+  "m-lumberjack-challenge": {
+    "slug": "lumberjack-challenge",
+    "count": 34
+  },
+  "m-magical-8-ball": {
+    "slug": "magical-8-ball",
+    "count": 42
+  },
+  "m-magnificent-tower": {
+    "slug": "magnificent-tower",
+    "count": 97
+  },
+  "m-mango-piggy-piggy-hero-upgrade": {
+    "slug": "mango-piggy-piggy-hero-upgrade",
+    "count": 220
+  },
+  "m-mango-piggy-piggy-vs-bad-veggies": {
+    "slug": "mango-piggy-piggy-vs-bad-veggies",
+    "count": 169
+  },
+  "m-married-to-a-prince": {
+    "slug": "married-to-a-prince",
+    "count": 138
+  },
+  "m-mars-mineral-challenge": {
+    "slug": "mars-mineral-challenge",
+    "count": 47
+  },
+  "m-math-genius": {
+    "slug": "math-genius",
+    "count": 38
+  },
+  "m-math-vs-bat": {
+    "slug": "math-vs-bat",
+    "count": 61
+  },
+  "m-mechanical-bull": {
+    "slug": "mechanical-bull",
+    "count": 49
+  },
+  "m-megacity-hop": {
+    "slug": "megacity-hop",
+    "count": 64
+  },
+  "m-meowfia-evolution": {
+    "slug": "meowfia-evolution",
+    "count": 129
+  },
+  "m-metal-animal": {
+    "slug": "metal-animal",
+    "count": 139
+  },
+  "m-metaverse-dash-run": {
+    "slug": "metaverse-dash-run",
+    "count": 68
+  },
+  "m-milk-bottling-challenge": {
+    "slug": "milk-bottling-challenge",
+    "count": 55
+  },
+  "m-mine-sweeper": {
+    "slug": "mine-sweeper",
+    "count": 71
+  },
+  "m-mma-city-brawl": {
+    "slug": "mma-city-brawl",
+    "count": 48
+  },
+  "m-mma-motivation-fighter": {
+    "slug": "mma-motivation-fighter",
+    "count": 170
+  },
+  "m-monkey-bubble-defense": {
+    "slug": "monkey-bubble-defense",
+    "count": 124
+  },
+  "m-monkey-bubble-shooter": {
+    "slug": "monkey-bubble-shooter",
+    "count": 99
+  },
+  "m-monkey-multiple": {
+    "slug": "monkey-multiple",
+    "count": 39
+  },
+  "m-monster-tower-defense": {
+    "slug": "monster-tower-defense",
+    "count": 153
+  },
+  "m-monster-truck-driving": {
+    "slug": "monster-truck-driving",
+    "count": 72
+  },
+  "m-monster-world": {
+    "slug": "monster-world",
+    "count": 73
+  },
+  "m-mortal-cage-fighter": {
+    "slug": "mortal-cage-fighter",
+    "count": 73
+  },
+  "m-moto-bike-hill-race": {
+    "slug": "moto-bike-hill-race",
+    "count": 96
+  },
+  "m-motocross-hero": {
+    "slug": "motocross-hero",
+    "count": 124
+  },
+  "m-mountain-hop": {
+    "slug": "mountain-hop",
+    "count": 81
+  },
+  "m-move-the-oil": {
+    "slug": "move-the-oil",
+    "count": 57
+  },
+  "m-mummy-hunter": {
+    "slug": "mummy-hunter",
+    "count": 62
+  },
+  "m-my-heart-will-go-on": {
+    "slug": "my-heart-will-go-on",
+    "count": 48
+  },
+  "m-my-pet-clinic": {
+    "slug": "my-pet-clinic",
+    "count": 116
+  },
+  "m-my-sweet-adventure": {
+    "slug": "my-sweet-adventure",
+    "count": 66
+  },
+  "m-ninja-climb": {
+    "slug": "ninja-climb",
+    "count": 61
+  },
+  "m-numbers-challenge": {
+    "slug": "numbers-challenge",
+    "count": 38
+  },
+  "m-obstacle-race": {
+    "slug": "obstacle-race",
+    "count": 40
+  },
+  "m-office-fight": {
+    "slug": "office-fight",
+    "count": 78
+  },
+  "m-office-hurdles": {
+    "slug": "office-hurdles",
+    "count": 56
+  },
+  "m-office-wrestling-royale": {
+    "slug": "office-wrestling-royale",
+    "count": 81
+  },
+  "m-offshore-workplace-hazard-game": {
+    "slug": "offshore-workplace-hazard-game",
+    "count": 49
+  },
+  "m-ojek-pickup": {
+    "slug": "ojek-pickup",
+    "count": 85
+  },
+  "m-omg-zombie-run": {
+    "slug": "omg-zombie-run",
+    "count": 62
+  },
+  "m-one-liner": {
+    "slug": "one-liner",
+    "count": 67
+  },
+  "m-panda-running": {
+    "slug": "panda-running",
+    "count": 41
+  },
+  "m-paper-planes": {
+    "slug": "paper-planes",
+    "count": 97
+  },
+  "m-parkour-climb": {
+    "slug": "parkour-climb",
+    "count": 54
+  },
+  "m-parkour-rooftop": {
+    "slug": "parkour-rooftop",
+    "count": 46
+  },
+  "m-parkour-run": {
+    "slug": "parkour-run",
+    "count": 99
+  },
+  "m-parkour-swing": {
+    "slug": "parkour-swing",
+    "count": 49
+  },
+  "m-penguin-hop": {
+    "slug": "penguin-hop",
+    "count": 69
+  },
+  "m-pepperoni-gone-wild": {
+    "slug": "pepperoni-gone-wild",
+    "count": 95
+  },
+  "m-pet-hop": {
+    "slug": "pet-hop",
+    "count": 60
+  },
+  "m-picture-slide": {
+    "slug": "picture-slide",
+    "count": 85
+  },
+  "m-picture-slider-animals": {
+    "slug": "picture-slider-animals",
+    "count": 91
+  },
+  "m-pinball-basketball": {
+    "slug": "pinball-basketball",
+    "count": 42
+  },
+  "m-pinball-world-cup": {
+    "slug": "pinball-world-cup",
+    "count": 51
+  },
+  "m-pipe-master": {
+    "slug": "pipe-master",
+    "count": 78
+  },
+  "m-pizza-cafe-hd": {
+    "slug": "pizza-cafe-hd",
+    "count": 122
+  },
+  "m-plinko-advanced-inventory-management": {
+    "slug": "plinko-advanced-inventory-management",
+    "count": 51
+  },
+  "m-polizei-dance-revolution": {
+    "slug": "polizei-dance-revolution",
+    "count": 51
+  },
+  "m-pop-the-balloon": {
+    "slug": "pop-the-balloon",
+    "count": 56
+  },
+  "m-pop-the-bug": {
+    "slug": "pop-the-bug",
+    "count": 43
+  },
+  "m-pop-the-frog": {
+    "slug": "pop-the-frog",
+    "count": 44
+  },
+  "m-pop-the-sugar": {
+    "slug": "pop-the-sugar",
+    "count": 43
+  },
+  "m-pop-the-virus": {
+    "slug": "pop-the-virus",
+    "count": 42
+  },
+  "m-positive-reinforcement": {
+    "slug": "positive-reinforcement",
+    "count": 22
+  },
+  "m-power-badminton": {
+    "slug": "power-badminton",
+    "count": 94
+  },
+  "m-pro-cricket-champion": {
+    "slug": "pro-cricket-champion",
+    "count": 57
+  },
+  "m-pro-wrestling-action": {
+    "slug": "pro-wrestling-action",
+    "count": 93
+  },
+  "m-protect-the-kingdom": {
+    "slug": "protect-the-kingdom",
+    "count": 174
+  },
+  "m-punk-street-brawl": {
+    "slug": "punk-street-brawl",
+    "count": 50
+  },
+  "m-puppy-jump": {
+    "slug": "puppy-jump",
+    "count": 94
+  },
+  "m-puppy-rescue": {
+    "slug": "puppy-rescue",
+    "count": 81
+  },
+  "m-puppy-sling": {
+    "slug": "puppy-sling",
+    "count": 161
+  },
+  "m-quarterback-catch": {
+    "slug": "quarterback-catch",
+    "count": 18
+  },
+  "m-quarterback-dance-revolution": {
+    "slug": "quarterback-dance-revolution",
+    "count": 55
+  },
+  "m-queen-of-pop-hd": {
+    "slug": "queen-of-pop-hd",
+    "count": 69
+  },
+  "m-rabbit-zombie-defense": {
+    "slug": "rabbit-zombie-defense",
+    "count": 90
+  },
+  "m-ragdoll-bounce": {
+    "slug": "ragdoll-bounce",
+    "count": 48
+  },
+  "m-rainbow-stacker-responsive-hd": {
+    "slug": "rainbow-stacker-responsive-hd",
+    "count": 28
+  },
+  "m-rally-champion-responsive": {
+    "slug": "rally-champion-responsive",
+    "count": 69
+  },
+  "m-rally-racing-responsive": {
+    "slug": "rally-racing-responsive",
+    "count": 65
+  },
+  "m-ravensworth-high-school-story": {
+    "slug": "ravensworth-high-school-story",
+    "count": 83
+  },
+  "m-recycle-hero": {
+    "slug": "recycle-hero",
+    "count": 59
+  },
+  "m-red-outpost": {
+    "slug": "red-outpost",
+    "count": 123
+  },
+  "m-red-sea-patrol": {
+    "slug": "red-sea-patrol",
+    "count": 70
+  },
+  "m-rescue-boss-cut-rope": {
+    "slug": "rescue-boss-cut-rope",
+    "count": 74
+  },
+  "m-rescue-princess-cut-rope": {
+    "slug": "rescue-princess-cut-rope",
+    "count": 78
+  },
+  "m-rescue-ship-race-against-time": {
+    "slug": "rescue-ship-race-against-time",
+    "count": 70
+  },
+  "m-ring-challenge": {
+    "slug": "ring-challenge",
+    "count": 50
+  },
+  "m-rise-higher": {
+    "slug": "rise-higher",
+    "count": 70
+  },
+  "m-risky-train-crossing": {
+    "slug": "risky-train-crossing",
+    "count": 169
+  },
+  "m-robots-vs-aliens": {
+    "slug": "robots-vs-aliens",
+    "count": 75
+  },
+  "m-roll-dice-and-win": {
+    "slug": "roll-dice-and-win",
+    "count": 63
+  },
+  "m-rugby-extreme-flick": {
+    "slug": "rugby-extreme-flick",
+    "count": 86
+  },
+  "m-run-run-duck": {
+    "slug": "run-run-duck",
+    "count": 97
+  },
+  "m-samurai-rampage": {
+    "slug": "samurai-rampage",
+    "count": 103
+  },
+  "m-santa-airlines": {
+    "slug": "santa-airlines",
+    "count": 45
+  },
+  "m-santa-claus-chimney-challenge": {
+    "slug": "santa-claus-chimney-challenge",
+    "count": 68
+  },
+  "m-santa-city-run": {
+    "slug": "santa-city-run",
+    "count": 111
+  },
+  "m-santa-climb": {
+    "slug": "santa-climb",
+    "count": 54
+  },
+  "m-santa-delivery": {
+    "slug": "santa-delivery",
+    "count": 86
+  },
+  "m-santa-parkour": {
+    "slug": "santa-parkour",
+    "count": 301
+  },
+  "m-santa-t-rex-run": {
+    "slug": "santa-t-rex-run",
+    "count": 45
+  },
+  "m-school-bus-pickup": {
+    "slug": "school-bus-pickup",
+    "count": 92
+  },
+  "m-scrambled-words-corporate-values": {
+    "slug": "scrambled-words-corporate-values",
+    "count": 45
+  },
+  "m-serious-bro": {
+    "slug": "serious-bro",
+    "count": 37
+  },
+  "m-serve-the-pizza": {
+    "slug": "serve-the-pizza",
+    "count": 75
+  },
+  "m-shark-attack": {
+    "slug": "shark-attack",
+    "count": 199
+  },
+  "m-sheep-jump": {
+    "slug": "sheep-jump",
+    "count": 57
+  },
+  "m-ship-invaders": {
+    "slug": "ship-invaders",
+    "count": 57
+  },
+  "m-shoot-the-asteroids": {
+    "slug": "shoot-the-asteroids",
+    "count": 24
+  },
+  "m-shoot-the-beer-can": {
+    "slug": "shoot-the-beer-can",
+    "count": 39
+  },
+  "m-shoot-the-bottle": {
+    "slug": "shoot-the-bottle",
+    "count": 39
+  },
+  "m-shoot-the-bottle-advanced": {
+    "slug": "shoot-the-bottle-advanced",
+    "count": 50
+  },
+  "m-shoot-the-cannon": {
+    "slug": "shoot-the-cannon",
+    "count": 34
+  },
+  "m-shoot-the-duck": {
+    "slug": "shoot-the-duck",
+    "count": 38
+  },
+  "m-shoot-the-soda-can": {
+    "slug": "shoot-the-soda-can",
+    "count": 42
+  },
+  "m-skateboard-hero": {
+    "slug": "skateboard-hero",
+    "count": 131
+  },
+  "m-skeleton-defense": {
+    "slug": "skeleton-defense",
+    "count": 96
+  },
+  "m-ski-hero": {
+    "slug": "ski-hero",
+    "count": 61
+  },
+  "m-ski-slopes": {
+    "slug": "ski-slopes",
+    "count": 105
+  },
+  "m-sky-castle": {
+    "slug": "sky-castle",
+    "count": 75
+  },
+  "m-sky-high": {
+    "slug": "sky-high",
+    "count": 67
+  },
+  "m-slam-dunk-forever": {
+    "slug": "slam-dunk-forever",
+    "count": 67
+  },
+  "m-slice-of-zen": {
+    "slug": "slice-of-zen",
+    "count": 73
+  },
+  "m-slingshot-bird": {
+    "slug": "slingshot-bird",
+    "count": 67
+  },
+  "m-slingshot-chicken": {
+    "slug": "slingshot-chicken",
+    "count": 71
+  },
+  "m-slingshot-unicorn": {
+    "slug": "slingshot-unicorn",
+    "count": 59
+  },
+  "m-slots-spin-to-win": {
+    "slug": "slots-spin-to-win",
+    "count": 57
+  },
+  "m-smart-soccer": {
+    "slug": "smart-soccer",
+    "count": 111
+  },
+  "m-smiley-shapes": {
+    "slug": "smiley-shapes",
+    "count": 115
+  },
+  "m-snake-blockade": {
+    "slug": "snake-blockade",
+    "count": 74
+  },
+  "m-snake-challenge-responsive-hd": {
+    "slug": "snake-challenge-responsive-hd",
+    "count": 62
+  },
+  "m-snake-king": {
+    "slug": "snake-king",
+    "count": 61
+  },
+  "m-sneaker-slice-frenzy": {
+    "slug": "sneaker-slice-frenzy",
+    "count": 110
+  },
+  "m-snowball-dash": {
+    "slug": "snowball-dash",
+    "count": 27
+  },
+  "m-snowball-fight-hd": {
+    "slug": "snowball-fight-hd",
+    "count": 49
+  },
+  "m-snowball-office-fight-hd": {
+    "slug": "snowball-office-fight-hd",
+    "count": 66
+  },
+  "m-soccer-and-spikes": {
+    "slug": "soccer-and-spikes",
+    "count": 40
+  },
+  "m-soda-can-knockdown-responsive": {
+    "slug": "soda-can-knockdown-responsive",
+    "count": 45
+  },
+  "m-sommelier-pour": {
+    "slug": "sommelier-pour",
+    "count": 59
+  },
+  "m-space-alien-invaders-responsive-hd": {
+    "slug": "space-alien-invaders-responsive-hd",
+    "count": 43
+  },
+  "m-space-chasers": {
+    "slug": "space-chasers",
+    "count": 74
+  },
+  "m-spades-hd": {
+    "slug": "spades-hd",
+    "count": 41
+  },
+  "m-speed-pinball": {
+    "slug": "speed-pinball",
+    "count": 82
+  },
+  "m-spin-to-win-advanced-inventory-management": {
+    "slug": "spin-to-win-advanced-inventory-management",
+    "count": 46
+  },
+  "m-spiral-stairs": {
+    "slug": "spiral-stairs",
+    "count": 51
+  },
+  "m-spore-hunter-hd": {
+    "slug": "spore-hunter-hd",
+    "count": 70
+  },
+  "m-spot-the-difference": {
+    "slug": "spot-the-difference",
+    "count": 64
+  },
+  "m-spot-the-difference-second-edition": {
+    "slug": "spot-the-difference-second-edition",
+    "count": 64
+  },
+  "m-spot-the-patterns": {
+    "slug": "spot-the-patterns",
+    "count": 80
+  },
+  "m-sprinters": {
+    "slug": "sprinters",
+    "count": 60
+  },
+  "m-squash-the-bed-bugs": {
+    "slug": "squash-the-bed-bugs",
+    "count": 34
+  },
+  "m-stack-the-burger-hd": {
+    "slug": "stack-the-burger-hd",
+    "count": 78
+  },
+  "m-stack-the-containers": {
+    "slug": "stack-the-containers",
+    "count": 86
+  },
+  "m-stack-the-pancake": {
+    "slug": "stack-the-pancake",
+    "count": 51
+  },
+  "m-stack-the-plates": {
+    "slug": "stack-the-plates",
+    "count": 50
+  },
+  "m-stack-the-vinyl-records": {
+    "slug": "stack-the-vinyl-records",
+    "count": 46
+  },
+  "m-starship-defender": {
+    "slug": "starship-defender",
+    "count": 67
+  },
+  "m-stickman-brawler": {
+    "slug": "stickman-brawler",
+    "count": 58
+  },
+  "m-stickman-brawler-advanced": {
+    "slug": "stickman-brawler-advanced",
+    "count": 200
+  },
+  "m-stickman-running": {
+    "slug": "stickman-running",
+    "count": 33
+  },
+  "m-street-fight": {
+    "slug": "street-fight",
+    "count": 66
+  },
+  "m-street-shooter": {
+    "slug": "street-shooter",
+    "count": 33
+  },
+  "m-super-boxing": {
+    "slug": "super-boxing",
+    "count": 131
+  },
+  "m-super-girl-story": {
+    "slug": "super-girl-story",
+    "count": 64
+  },
+  "m-super-jump-responsive": {
+    "slug": "super-jump-responsive",
+    "count": 51
+  },
+  "m-supply-chain-expansion-hd": {
+    "slug": "supply-chain-expansion-hd",
+    "count": 23
+  },
+  "m-surfing-hero": {
+    "slug": "surfing-hero",
+    "count": 53
+  },
+  "m-sushi-sensei": {
+    "slug": "sushi-sensei",
+    "count": 93
+  },
+  "m-swimming-hero": {
+    "slug": "swimming-hero",
+    "count": 73
+  },
+  "m-swing-forward": {
+    "slug": "swing-forward",
+    "count": 59
+  },
+  "m-swing-monkey": {
+    "slug": "swing-monkey",
+    "count": 81
+  },
+  "m-tactical-squad": {
+    "slug": "tactical-squad",
+    "count": 71
+  },
+  "m-take-care-of-me": {
+    "slug": "take-care-of-me",
+    "count": 162
+  },
+  "m-taxi-pickup": {
+    "slug": "taxi-pickup",
+    "count": 85
+  },
+  "m-team-kaboom": {
+    "slug": "team-kaboom",
+    "count": 57
+  },
+  "m-teddy-bubble-rescue": {
+    "slug": "teddy-bubble-rescue",
+    "count": 99
+  },
+  "m-temple-crossing": {
+    "slug": "temple-crossing",
+    "count": 48
+  },
+  "m-temple-dash-mania": {
+    "slug": "temple-dash-mania",
+    "count": 97
+  },
+  "m-tennis-is-war": {
+    "slug": "tennis-is-war",
+    "count": 79
+  },
+  "m-tic-tac-toe-hd": {
+    "slug": "tic-tac-toe-hd",
+    "count": 49
+  },
+  "m-tofu-boy": {
+    "slug": "tofu-boy",
+    "count": 50
+  },
+  "m-totem-volcano": {
+    "slug": "totem-volcano",
+    "count": 101
+  },
+  "m-touchdown-pro": {
+    "slug": "touchdown-pro",
+    "count": 52
+  },
+  "m-tow-truck-challenge": {
+    "slug": "tow-truck-challenge",
+    "count": 18
+  },
+  "m-tower-of-babel": {
+    "slug": "tower-of-babel",
+    "count": 68
+  },
+  "m-trade-routes": {
+    "slug": "trade-routes",
+    "count": 54
+  },
+  "m-trapdoor": {
+    "slug": "trapdoor",
+    "count": 62
+  },
+  "m-treasure-of-the-apes": {
+    "slug": "treasure-of-the-apes",
+    "count": 59
+  },
+  "m-triangle-wars": {
+    "slug": "triangle-wars",
+    "count": 87
+  },
+  "m-trixology-classic-responsive-hd": {
+    "slug": "trixology-classic-responsive-hd",
+    "count": 86
+  },
+  "m-truck-master": {
+    "slug": "truck-master",
+    "count": 46
+  },
+  "m-true-love-calculator": {
+    "slug": "true-love-calculator",
+    "count": 60
+  },
+  "m-tunnel-ace": {
+    "slug": "tunnel-ace",
+    "count": 29
+  },
+  "m-twitchie-clicker": {
+    "slug": "twitchie-clicker",
+    "count": 97
+  },
+  "m-typing-fighter": {
+    "slug": "typing-fighter",
+    "count": 54
+  },
+  "m-ultimate-ninja-swing": {
+    "slug": "ultimate-ninja-swing",
+    "count": 89
+  },
+  "m-uncle-bullet-007": {
+    "slug": "uncle-bullet-007",
+    "count": 88
+  },
+  "m-undergroundescape": {
+    "slug": "undergroundescape",
+    "count": 67
+  },
+  "m-unicorn-blast": {
+    "slug": "unicorn-blast",
+    "count": 95
+  },
+  "m-valet-parking": {
+    "slug": "valet-parking",
+    "count": 100
+  },
+  "m-vampires-and-garlic": {
+    "slug": "vampires-and-garlic",
+    "count": 91
+  },
+  "m-veggie-slice-frenzy": {
+    "slug": "veggie-slice-frenzy",
+    "count": 124
+  },
+  "m-water-bomber": {
+    "slug": "water-bomber",
+    "count": 39
+  },
+  "m-whack-a-mole-hd": {
+    "slug": "whack-a-mole-hd",
+    "count": 82
+  },
+  "m-whack-a-mole-champ": {
+    "slug": "whack-a-mole-champ",
+    "count": 35
+  },
+  "m-whack-the-boss": {
+    "slug": "whack-the-boss",
+    "count": 43
+  },
+  "m-whack-the-cost": {
+    "slug": "whack-the-cost",
+    "count": 55
+  },
+  "m-whats-grandma-hiding": {
+    "slug": "whats-grandma-hiding",
+    "count": 95
+  },
+  "m-wheels-on-the-bus-sing-along": {
+    "slug": "wheels-on-the-bus-sing-along",
+    "count": 85
+  },
+  "m-wheres-the-robber": {
+    "slug": "wheres-the-robber",
+    "count": 34
+  },
+  "m-wind-and-solar": {
+    "slug": "wind-and-solar",
+    "count": 67
+  },
+  "m-winding-road": {
+    "slug": "winding-road",
+    "count": 36
+  },
+  "m-winter-soccer": {
+    "slug": "winter-soccer",
+    "count": 113
+  },
+  "m-wordmeister": {
+    "slug": "wordmeister",
+    "count": 54
+  },
+  "m-wreck-the-tower": {
+    "slug": "wreck-the-tower",
+    "count": 35
+  },
+  "m-x-trench-run": {
+    "slug": "x-trench-run",
+    "count": 43
+  },
+  "m-yatzy": {
+    "slug": "yatzy",
+    "count": 45
+  },
+  "m-zero-collision": {
+    "slug": "zero-collision",
+    "count": 36
+  },
+  "m-zombie-highway-rampage": {
+    "slug": "zombie-highway-rampage",
+    "count": 95
+  },
+  "m-zombie-last-survivor": {
+    "slug": "zombie-last-survivor",
+    "count": 146
+  },
+  "m-zombie-survival": {
+    "slug": "zombie-survival",
+    "count": 63
+  },
+  "m-zombies-are-coming": {
+    "slug": "zombies-are-coming",
+    "count": 61
+  },
+  "m-zombies-are-coming-xtreme": {
+    "slug": "zombies-are-coming-xtreme",
+    "count": 204
+  },
+  "m-crocodile-dentist": {
+    "slug": "crocodile-dentist",
+    "count": 78
+  },
+  "m-date-night": {
+    "slug": "date-night",
+    "count": 101
+  },
+  "m-feed-the-baby": {
+    "slug": "feed-the-baby",
+    "count": 135
+  },
+  "m-instadiva-nikke-photoshoot-and-date-night": {
+    "slug": "instadiva-nikke-photoshoot-and-date-night",
+    "count": 103
+  },
+  "m-instagirl-nikki-dress-up": {
+    "slug": "instagirl-nikki-dress-up",
+    "count": 16
+  },
+  "m-petspa": {
+    "slug": "petspa",
+    "count": 100
+  },
+  "m-nom-nom-yum": {
+    "slug": "nom-nom-yum",
+    "count": 71
+  },
+  "m-pop-star-dentist": {
+    "slug": "pop-star-dentist",
+    "count": 144
+  },
+  "m-pop-star-dentist2": {
+    "slug": "pop-star-dentist2",
+    "count": 294
+  },
+  "m-rub-my-belly-kitty": {
+    "slug": "rub-my-belly-kitty",
+    "count": 55
+  },
+  "m-rub-my-belly-teddy": {
+    "slug": "rub-my-belly-teddy",
+    "count": 58
+  },
+  "m-dragon-island": {
+    "slug": "dragon-island",
+    "count": 31
+  },
+  "m-2048-forever": {
+    "slug": "2048-forever",
+    "count": 38
+  },
+  "m-baby-chick-maze": {
+    "slug": "baby-chick-maze",
+    "count": 42
+  },
+  "m-block-color-puzzle-blast": {
+    "slug": "block-color-puzzle-blast",
+    "count": 70
+  },
+  "m-block-wood-puzzle": {
+    "slug": "block-wood-puzzle",
+    "count": 63
+  },
+  "m-bricked": {
+    "slug": "bricked",
+    "count": 47
+  },
+  "m-candy-blast-responsive-hd": {
+    "slug": "candy-blast-responsive-hd",
+    "count": 23
+  },
+  "m-candy-christmas": {
+    "slug": "candy-christmas",
+    "count": 58
+  },
+  "m-candy-jam": {
+    "slug": "candy-jam",
+    "count": 50
+  },
+  "m-car-park-puzzle": {
+    "slug": "car-park-puzzle",
+    "count": 67
+  },
+  "m-cheeseburger-escape": {
+    "slug": "cheeseburger-escape",
+    "count": 38
+  },
+  "m-chicken-blast": {
+    "slug": "chicken-blast",
+    "count": 68
+  },
+  "m-chinese-new-year-mahjong": {
+    "slug": "chinese-new-year-mahjong",
+    "count": 29
+  },
+  "m-classic-solitaire": {
+    "slug": "classic-solitaire",
+    "count": 49
+  },
+  "m-color-block-blast-3": {
+    "slug": "color-block-blast-3",
+    "count": 71
+  },
+  "m-color-pipes-hd": {
+    "slug": "color-pipes-hd",
+    "count": 81
+  },
+  "m-connect-the-dots": {
+    "slug": "connect-the-dots",
+    "count": 55
+  },
+  "m-connect-the-gems": {
+    "slug": "connect-the-gems",
+    "count": 80
+  },
+  "m-connect-the-microchip": {
+    "slug": "connect-the-microchip",
+    "count": 80
+  },
+  "m-dino-egg-defense": {
+    "slug": "dino-egg-defense",
+    "count": 80
+  },
+  "m-draw-one-line": {
+    "slug": "draw-one-line",
+    "count": 53
+  },
+  "m-electric-vehicle-charging-game": {
+    "slug": "electric-vehicle-charging-game",
+    "count": 81
+  },
+  "m-emilys-journey": {
+    "slug": "emilys-journey",
+    "count": 120
+  },
+  "m-expert-goalkeeper": {
+    "slug": "expert-goalkeeper",
+    "count": 70
+  },
+  "m-ez-mahjong": {
+    "slug": "ez-mahjong",
+    "count": 63
+  },
+  "m-family-tree-puzzle": {
+    "slug": "family-tree-puzzle",
+    "count": 54
+  },
+  "m-feed-the-grandma": {
+    "slug": "feed-the-grandma",
+    "count": 94
+  },
+  "m-flow-state-hd": {
+    "slug": "flow-state-hd",
+    "count": 81
+  },
+  "m-hardest-game-on-earth": {
+    "slug": "hardest-game-on-earth",
+    "count": 80
+  },
+  "m-hearts-connect": {
+    "slug": "hearts-connect",
+    "count": 96
+  },
+  "m-hidden-objects-car-garage": {
+    "slug": "hidden-objects-car-garage",
+    "count": 39
+  },
+  "m-hidden-object-city": {
+    "slug": "hidden-object-city",
+    "count": 36
+  },
+  "m-hidden-objects-pirate-adventures": {
+    "slug": "hidden-objects-pirate-adventures",
+    "count": 204
+  },
+  "m-jewel-crush": {
+    "slug": "jewel-crush",
+    "count": 24
+  },
+  "m-jewels-blocks-puzzle-hd": {
+    "slug": "jewels-blocks-puzzle-hd",
+    "count": 51
+  },
+  "m-jigsaw-puzzle": {
+    "slug": "jigsaw-puzzle",
+    "count": 43
+  },
+  "m-klondike-solitaire": {
+    "slug": "klondike-solitaire",
+    "count": 89
+  },
+  "m-london-jigsaw-puzzle": {
+    "slug": "london-jigsaw-puzzle",
+    "count": 76
+  },
+  "m-mahjong-pyramids": {
+    "slug": "mahjong-pyramids",
+    "count": 28
+  },
+  "m-marble-blast": {
+    "slug": "marble-blast",
+    "count": 71
+  },
+  "m-match-3-and-win-advanced-inventory-management": {
+    "slug": "match-3-and-win-advanced-inventory-management",
+    "count": 66
+  },
+  "m-maze-challenge-hd": {
+    "slug": "maze-challenge-hd",
+    "count": 32
+  },
+  "m-memory-flex": {
+    "slug": "memory-flex",
+    "count": 40
+  },
+  "m-memory-match-and-win": {
+    "slug": "memory-match-and-win",
+    "count": 36
+  },
+  "m-merge-alphabet": {
+    "slug": "merge-alphabet",
+    "count": 38
+  },
+  "m-merge-and-fly": {
+    "slug": "merge-and-fly",
+    "count": 156
+  },
+  "m-merge-salad": {
+    "slug": "merge-salad",
+    "count": 105
+  },
+  "m-monster-mahjong": {
+    "slug": "monster-mahjong",
+    "count": 31
+  },
+  "m-monsters-and-cake": {
+    "slug": "monsters-and-cake",
+    "count": 76
+  },
+  "m-montezuma-gems": {
+    "slug": "montezuma-gems",
+    "count": 59
+  },
+  "m-new-york-jigsaw-puzzle": {
+    "slug": "new-york-jigsaw-puzzle",
+    "count": 76
+  },
+  "m-onet-connect": {
+    "slug": "onet-connect",
+    "count": 83
+  },
+  "m-pack-the-bag": {
+    "slug": "pack-the-bag",
+    "count": 50
+  },
+  "m-pattern-flex": {
+    "slug": "pattern-flex",
+    "count": 49
+  },
+  "m-peg-solitaire": {
+    "slug": "peg-solitaire",
+    "count": 39
+  },
+  "m-piano-tile-reflex": {
+    "slug": "piano-tile-reflex",
+    "count": 57
+  },
+  "m-puzzle-ball": {
+    "slug": "puzzle-ball",
+    "count": 68
+  },
+  "m-puzzle-slide-travel-edition": {
+    "slug": "puzzle-slide-travel-edition",
+    "count": 61
+  },
+  "m-ragdoll-bob-puzzle": {
+    "slug": "ragdoll-bob-puzzle",
+    "count": 127
+  },
+  "m-scratch-and-match-animal": {
+    "slug": "scratch-and-match-animal",
+    "count": 62
+  },
+  "m-scratch-and-win-white-label-demo": {
+    "slug": "scratch-and-win-white-label-demo",
+    "count": 53
+  },
+  "m-seashore-treasure": {
+    "slug": "seashore-treasure",
+    "count": 86
+  },
+  "m-sort-the-trash": {
+    "slug": "sort-the-trash",
+    "count": 75
+  },
+  "m-sort-the-trash-drag-and-drop": {
+    "slug": "sort-the-trash-drag-and-drop",
+    "count": 31
+  },
+  "m-spider-solitaire": {
+    "slug": "spider-solitaire",
+    "count": 89
+  },
+  "m-sudoku-blocks": {
+    "slug": "sudoku-blocks",
+    "count": 14
+  },
+  "m-sudoku-village-hd": {
+    "slug": "sudoku-village-hd",
+    "count": 44
+  },
+  "m-super-bubble-shooter": {
+    "slug": "super-bubble-shooter",
+    "count": 137
+  },
+  "m-superhero-memory-match-hd": {
+    "slug": "superhero-memory-match-hd",
+    "count": 21
+  },
+  "m-sushi-challenge": {
+    "slug": "sushi-challenge",
+    "count": 61
+  },
+  "m-three-chickens": {
+    "slug": "three-chickens",
+    "count": 58
+  },
+  "m-tower-of-colors-island-edition": {
+    "slug": "tower-of-colors-island-edition",
+    "count": 67
+  },
+  "m-tripoly": {
+    "slug": "tripoly",
+    "count": 68
+  },
+  "m-unblock-containers": {
+    "slug": "unblock-containers",
+    "count": 57
+  },
+  "m-unblock-it-responsive-hd": {
+    "slug": "unblock-it-responsive-hd",
+    "count": 53
+  },
+  "m-unblocked": {
+    "slug": "unblocked",
+    "count": 65
+  },
+  "m-visual-memory-drag-drop": {
+    "slug": "visual-memory-drag-drop",
+    "count": 61
+  },
+  "m-wild-memory-match-responsive-hd": {
+    "slug": "wild-memory-match-responsive-hd",
+    "count": 18
+  },
+  "m-world-of-words": {
+    "slug": "world-of-words",
+    "count": 76
+  },
+  "m-zombie-gems": {
+    "slug": "zombie-gems",
+    "count": 138
+  },
+  "m-zumba-revenge": {
+    "slug": "zumba-revenge",
+    "count": 69
+  },
+  "m-3-point-shootout": {
+    "slug": "3-point-shootout",
+    "count": 46
+  },
+  "m-3d-free-kick": {
+    "slug": "3d-free-kick",
+    "count": 38
+  },
+  "m-3d-penalty-kick": {
+    "slug": "3d-penalty-kick",
+    "count": 36
+  },
+  "m-agility-cone-drills": {
+    "slug": "agility-cone-drills",
+    "count": 33
+  },
+  "m-air-hockey": {
+    "slug": "air-hockey",
+    "count": 58
+  },
+  "m-air-hockey-pro": {
+    "slug": "air-hockey-pro",
+    "count": 59
+  },
+  "m-beer-pong-toss": {
+    "slug": "beer-pong-toss",
+    "count": 39
+  },
+  "m-catch-the-snacks": {
+    "slug": "catch-the-snacks",
+    "count": 33
+  },
+  "m-cool-pong": {
+    "slug": "cool-pong",
+    "count": 42
+  },
+  "m-cornhole-toss": {
+    "slug": "cornhole-toss",
+    "count": 48
+  },
+  "m-cycling-champion": {
+    "slug": "cycling-champion",
+    "count": 50
+  },
+  "m-cycling-hero": {
+    "slug": "cycling-hero",
+    "count": 115
+  },
+  "m-dart-master": {
+    "slug": "dart-master",
+    "count": 20
+  },
+  "m-dribble-king": {
+    "slug": "dribble-king",
+    "count": 34
+  },
+  "m-egg-jump": {
+    "slug": "egg-jump",
+    "count": 59
+  },
+  "m-extreme-baseball": {
+    "slug": "extreme-baseball",
+    "count": 98
+  },
+  "m-ice-hockey-shootout-responsive-hd": {
+    "slug": "ice-hockey-shootout-responsive-hd",
+    "count": 84
+  },
+  "m-jumpshot-champion": {
+    "slug": "jumpshot-champion",
+    "count": 41
+  },
+  "m-karate-chop-kick": {
+    "slug": "karate-chop-kick",
+    "count": 46
+  },
+  "m-knife-dart": {
+    "slug": "knife-dart",
+    "count": 84
+  },
+  "m-mini-golf-adventure": {
+    "slug": "mini-golf-adventure",
+    "count": 121
+  },
+  "m-mini-golf-challenge": {
+    "slug": "mini-golf-challenge",
+    "count": 125
+  },
+  "m-mini-golf-saga": {
+    "slug": "mini-golf-saga",
+    "count": 42
+  },
+  "m-muay-thai-training": {
+    "slug": "muay-thai-training",
+    "count": 47
+  },
+  "m-paper-flick": {
+    "slug": "paper-flick",
+    "count": 55
+  },
+  "m-penalty-kick-game": {
+    "slug": "penalty-kick-game",
+    "count": 88
+  },
+  "m-ping-pong": {
+    "slug": "ping-pong",
+    "count": 46
+  },
+  "m-pro-bowling-3d-new": {
+    "slug": "pro-bowling-3d-new",
+    "count": 46
+  },
+  "m-rugby-kick": {
+    "slug": "rugby-kick",
+    "count": 87
+  },
+  "m-snowboard-hero": {
+    "slug": "snowboard-hero",
+    "count": 61
+  },
+  "m-soccer-pro": {
+    "slug": "soccer-pro",
+    "count": 53
+  },
+  "m-stick-golf": {
+    "slug": "stick-golf",
+    "count": 128
+  },
+  "m-ultimate-baseball-hd-responsive": {
+    "slug": "ultimate-baseball-hd-responsive",
+    "count": 62
+  },
+  "m-ultimate-pong": {
+    "slug": "ultimate-pong",
+    "count": 53
+  },
+  "m-wild-west-shootout": {
+    "slug": "wild-west-shootout",
+    "count": 57
+  },
+  "m-bid-auction-tycoon": {
+    "slug": "bid-auction-tycoon",
+    "count": 169
+  },
+  "m-bitcoin-tap-tap-mine": {
+    "slug": "bitcoin-tap-tap-mine",
+    "count": 70
+  },
+  "m-coin-empire-advanced": {
+    "slug": "coin-empire-advanced",
+    "count": 243
+  },
+  "m-cookie-tap": {
+    "slug": "cookie-tap",
+    "count": 50
+  },
+  "m-food-empire-inc": {
+    "slug": "food-empire-inc",
+    "count": 128
+  },
+  "m-idle-airport-ceo": {
+    "slug": "idle-airport-ceo",
+    "count": 154
+  },
+  "m-idle-coffee-business": {
+    "slug": "idle-coffee-business",
+    "count": 110
+  },
+  "m-idle-egg-farmer": {
+    "slug": "idle-egg-farmer",
+    "count": 105
+  },
+  "m-idle-factory-domination": {
+    "slug": "idle-factory-domination",
+    "count": 28
+  },
+  "m-idle-factory-empire": {
+    "slug": "idle-factory-empire",
+    "count": 103
+  },
+  "m-idle-farming-business": {
+    "slug": "idle-farming-business",
+    "count": 81
+  },
+  "m-idle-hotel-empire": {
+    "slug": "idle-hotel-empire",
+    "count": 104
+  },
+  "m-idle-hypermart-empire": {
+    "slug": "idle-hypermart-empire",
+    "count": 93
+  },
+  "m-idle-lawnmower-advanced": {
+    "slug": "idle-lawnmower-advanced",
+    "count": 225
+  },
+  "m-idle-lunch": {
+    "slug": "idle-lunch",
+    "count": 67
+  },
+  "m-idle-megamall-empire": {
+    "slug": "idle-megamall-empire",
+    "count": 108
+  },
+  "m-idle-mole-empire": {
+    "slug": "idle-mole-empire",
+    "count": 145
+  },
+  "m-idle-money-tree": {
+    "slug": "idle-money-tree",
+    "count": 60
+  },
+  "m-idle-pet-business": {
+    "slug": "idle-pet-business",
+    "count": 99
+  },
+  "m-idle-skibidi-toilet-cleaner": {
+    "slug": "idle-skibidi-toilet-cleaner",
+    "count": 168
+  },
+  "m-idle-startup-tycoon": {
+    "slug": "idle-startup-tycoon",
+    "count": 98
+  },
+  "m-idle-town-billionaire": {
+    "slug": "idle-town-billionaire",
+    "count": 138
+  },
+  "m-lit-ape-nft-generator": {
+    "slug": "lit-ape-nft-generator",
+    "count": 65
+  },
+  "m-mango-piggy-piggy-farm-harvest": {
+    "slug": "mango-piggy-piggy-farm-harvest",
+    "count": 86
+  },
+  "m-old-macdonald-farm-adventure": {
+    "slug": "old-macdonald-farm-adventure",
+    "count": 89
+  },
+  "m-port-shipping-tycoon": {
+    "slug": "port-shipping-tycoon",
+    "count": 23
+  },
+  "m-slime-farmer": {
+    "slug": "slime-farmer",
+    "count": 38
+  },
+  "m-ai-knowledge-quiz": {
+    "slug": "ai-knowledge-quiz",
+    "count": 66
+  },
+  "m-animal-trivia-responsive": {
+    "slug": "animal-trivia-responsive",
+    "count": 60
+  },
+  "m-astrology-word-finder": {
+    "slug": "astrology-word-finder",
+    "count": 45
+  },
+  "m-automotive-history-trivia-white-label-demo": {
+    "slug": "automotive-history-trivia-white-label-demo",
+    "count": 55
+  },
+  "m-brandler": {
+    "slug": "brandler",
+    "count": 41
+  },
+  "m-guess-the-celebrity-bollywood": {
+    "slug": "guess-the-celebrity-bollywood",
+    "count": 51
+  },
+  "m-guess-the-celebrity-indonesia": {
+    "slug": "guess-the-celebrity-indonesia",
+    "count": 49
+  },
+  "m-nosehair": {
+    "slug": "nosehair",
+    "count": 73
+  },
+  "m-complete-the-phrase": {
+    "slug": "complete-the-phrase",
+    "count": 53
+  },
+  "m-connect-the-roads": {
+    "slug": "connect-the-roads",
+    "count": 71
+  },
+  "m-crossword-casual": {
+    "slug": "crossword-casual",
+    "count": 88
+  },
+  "m-daily-wordler": {
+    "slug": "daily-wordler",
+    "count": 43
+  },
+  "m-dont-jeopardize-this": {
+    "slug": "dont-jeopardize-this",
+    "count": 70
+  },
+  "m-emoji-quiz-responsive-hd": {
+    "slug": "emoji-quiz-responsive-hd",
+    "count": 75
+  },
+  "m-family-clash": {
+    "slug": "family-clash",
+    "count": 74
+  },
+  "m-find-the-brand": {
+    "slug": "find-the-brand",
+    "count": 35
+  },
+  "m-personality-quiz-go-big-or-go-home": {
+    "slug": "personality-quiz-go-big-or-go-home",
+    "count": 31
+  },
+  "m-guess-the-celebrity": {
+    "slug": "guess-the-celebrity",
+    "count": 50
+  },
+  "m-guess-the-color": {
+    "slug": "guess-the-color",
+    "count": 60
+  },
+  "m-guess-the-superhero": {
+    "slug": "guess-the-superhero",
+    "count": 50
+  },
+  "m-guess-the-state-usa-edition": {
+    "slug": "guess-the-state-usa-edition",
+    "count": 77
+  },
+  "m-hangman": {
+    "slug": "hangman",
+    "count": 69
+  },
+  "m-hexable": {
+    "slug": "hexable",
+    "count": 59
+  },
+  "m-holiday-crossword": {
+    "slug": "holiday-crossword",
+    "count": 88
+  },
+  "m-how-smart-are-you": {
+    "slug": "how-smart-are-you",
+    "count": 31
+  },
+  "m-millionaire-quiz-responsive-hd": {
+    "slug": "millionaire-quiz-responsive-hd",
+    "count": 73
+  },
+  "m-mini-crossword": {
+    "slug": "mini-crossword",
+    "count": 41
+  },
+  "m-nerd-quiz": {
+    "slug": "nerd-quiz",
+    "count": 51
+  },
+  "m-omg-word-genius": {
+    "slug": "omg-word-genius",
+    "count": 48
+  },
+  "m-omg-word-pop": {
+    "slug": "omg-word-pop",
+    "count": 92
+  },
+  "m-omg-word-professor": {
+    "slug": "omg-word-professor",
+    "count": 50
+  },
+  "m-puzzle-slide-tours": {
+    "slug": "puzzle-slide-tours",
+    "count": 14
+  },
+  "m-royal-family-tree": {
+    "slug": "royal-family-tree",
+    "count": 52
+  },
+  "m-scratch-and-guess-animals-responsive": {
+    "slug": "scratch-and-guess-animals-responsive",
+    "count": 38
+  },
+  "m-scratch-and-guess-celebrities": {
+    "slug": "scratch-and-guess-celebrities",
+    "count": 146
+  },
+  "m-sports-trivia": {
+    "slug": "sports-trivia",
+    "count": 66
+  },
+  "m-trivia-quiz-hd": {
+    "slug": "trivia-quiz-hd",
+    "count": 61
+  },
+  "m-trump-quiz-game": {
+    "slug": "trump-quiz-game",
+    "count": 41
+  },
+  "m-personality-quiz-what-type-of-cloud-spender-are-you": {
+    "slug": "personality-quiz-what-type-of-cloud-spender-are-you",
+    "count": 32
+  },
+  "m-whats-my-brand": {
+    "slug": "whats-my-brand",
+    "count": 58
+  },
+  "m-whats-my-icon": {
+    "slug": "whats-my-icon",
+    "count": 66
+  },
+  "m-personality-quiz-whats-your-ride": {
+    "slug": "personality-quiz-whats-your-ride",
+    "count": 32
+  },
+  "m-wheel-of-rewards": {
+    "slug": "wheel-of-rewards",
+    "count": 82
+  },
+  "m-wheres-the-phone": {
+    "slug": "wheres-the-phone",
+    "count": 33
+  },
+  "m-wheres-the-pill": {
+    "slug": "wheres-the-pill",
+    "count": 36
+  },
+  "m-wheres-the-puppy": {
+    "slug": "wheres-the-puppy",
+    "count": 39
+  },
+  "m-word-association-corporate-values": {
+    "slug": "word-association-corporate-values",
+    "count": 34
+  },
+  "m-word-association-esg-values": {
+    "slug": "word-association-esg-values",
+    "count": 40
+  },
+  "m-word-challenge": {
+    "slug": "word-challenge",
+    "count": 50
+  },
+  "m-word-connections": {
+    "slug": "word-connections",
+    "count": 35
+  },
+  "m-word-finder": {
+    "slug": "word-finder",
+    "count": 48
+  },
+  "m-word-finder-pro": {
+    "slug": "word-finder-pro",
+    "count": 35
+  },
+  "m-word-holiday": {
+    "slug": "word-holiday",
+    "count": 51
+  },
+  "m-word-hunter": {
+    "slug": "word-hunter",
+    "count": 40
+  },
+  "m-wordler": {
+    "slug": "wordler",
+    "count": 40
+  },
+  "m-will-you-survive-a-zombie-apocalypse": {
+    "slug": "will-you-survive-a-zombie-apocalypse",
+    "count": 51
+  }
+}

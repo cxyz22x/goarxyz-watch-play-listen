@@ -1,0 +1,20 @@
+[
+  "cover.jpg",
+  "game.css",
+  "game.js",
+  "index.html",
+  "media/graphics/backgrounds/bg.png",
+  "media/graphics/backgrounds/grass.png",
+  "media/graphics/backgrounds/stadium.png",
+  "media/graphics/favico.ico",
+  "media/graphics/generic-ad/light/close-button.png",
+  "media/graphics/loading/ajax-loader.gif",
+  "media/graphics/misc/enter-fullscreen-transparent.png",
+  "media/graphics/misc/exit-fullscreen-transparent.png",
+  "media/graphics/misc/invisible.png",
+  "media/graphics/opening/kitty.png",
+  "media/graphics/opening/kittytitle.png",
+  "media/graphics/orientate/landscape.jpg",
+  "media/graphics/orientate/portrait.jpg",
+  "media/graphics/sprites/ingame.png"
+]

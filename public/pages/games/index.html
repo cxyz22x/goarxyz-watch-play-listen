@@ -111,6 +111,14 @@
       color: var(--muted); cursor: pointer; backdrop-filter: blur(8px);
     }
     .fav.on { color: var(--fg); }
+    .dl-btn {
+      position: absolute; right: 66px; top: 8px; z-index: 2; width: 44px; height: 44px;
+      border: 0; border-radius: 8px; background: color-mix(in oklab, var(--bg) 70%, transparent);
+      color: var(--fg); cursor: pointer; backdrop-filter: blur(8px); font-size: 18px; line-height: 1;
+    }
+    .dl-btn:hover { background: color-mix(in oklab, var(--bg) 50%, transparent); }
+    .dl-btn:disabled { cursor: wait; opacity: .72; }
+    .dl-btn.done { background: color-mix(in oklab, var(--fg) 90%, var(--bg)); color: var(--bg); }
     .card h3 { margin: 12px 2px 0; font-size: 17px; font-weight: 650; letter-spacing: -0.02em; }
     .card p { margin: 6px 2px 0; color: var(--muted); font-size: 14px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .empty { text-align: center; padding: 64px 24px; background: var(--surface); border-radius: 16px; box-shadow: 0 0 0 1px var(--border); margin-top: 40px; color: var(--muted); }
@@ -298,6 +306,70 @@
     let gameRequestId = 0;
     document.getElementById("total").textContent = String(GAMES.length);
 
+    let AVAILABLE = {};
+    let DOWNLOADS = new Set();
+    const DOWNLOAD_STORE = "goarxyz-downloads-v1";
+    function loadDownloads() {
+      try { return new Set(JSON.parse(storageGet(DOWNLOAD_STORE) || "[]")); } catch { return new Set(); }
+    }
+    function saveDownloads() {
+      try { storageSet(DOWNLOAD_STORE, JSON.stringify([...DOWNLOADS])); } catch {}
+    }
+    function isDownloadable(id) { return !!AVAILABLE[id]; }
+    function isDownloaded(id) { return DOWNLOADS.has(id); }
+    function markDownloaded(id) { DOWNLOADS.add(id); saveDownloads(); }
+    function gameSlug(fileUrl) {
+      try {
+        const u = new URL(fileUrl, location.href);
+        let p = u.pathname;
+        p = p.replace(/\/en\//, "/").replace(/\/game\//, "/");
+        p = p.replace(/\/index\.html$/, "").replace(/\/$/, "");
+        const seg = p.split("/").filter(Boolean);
+        return seg[seg.length - 1] || null;
+      } catch { return null; }
+    }
+    function packBase(slug) { return "/games/pack/" + slug + "/"; }
+    async function loadAvailable() {
+      try {
+        AVAILABLE = await (await fetch("/games/offline-available.json")).json();
+        DOWNLOADS = loadDownloads();
+        try { render(); } catch {}
+      } catch { AVAILABLE = {}; DOWNLOADS = new Set(); try { render(); } catch {} }
+    }
+    async function downloadGame(id, slug, onProgress) {
+      const cache = await caches.open("goarxyz-shell-v6");
+      const base = packBase(slug);
+      const manifest = await (await fetch(base + "assets.json")).json();
+      let done = 0;
+      for (const asset of manifest) {
+        const res = await fetch(base + asset);
+        if (!res.ok) throw new Error("failed " + asset);
+        await cache.put(base + asset, res.clone());
+        done++;
+        if (onProgress) onProgress(done, manifest.length, asset);
+      }
+      markDownloaded(id);
+      return { id, slug, count: manifest.length };
+    }
+    async function beginDownload(g) {
+      const slug = gameSlug(g.file || "");
+      if (!slug || !isDownloadable(g.id) || isDownloaded(g.id)) return;
+      const btn = document.querySelector("[data-game=\"" + g.id + "\"] .dl-btn");
+      if (!btn) return;
+      btn.disabled = true;
+      try {
+        await downloadGame(g.id, slug, (d, t) => { btn.textContent = d + "/" + t; });
+        btn.textContent = "✓";
+        btn.classList.add("done");
+        btn.title = "Downloaded — play offline";
+      } catch (err) {
+        console.error(err);
+        btn.disabled = false;
+        btn.textContent = "⬇";
+      }
+    }
+    loadAvailable();
+
     CATS.forEach(([id, label]) => {
       const b = document.createElement("button");
       b.type = "button";
@@ -376,6 +448,7 @@
     function card(g, eager) {
       const el = document.createElement("article");
       el.className = "card";
+      el.dataset.game = g.id;
       const a = document.createElement("a");
       a.href = "#";
       a.addEventListener("click", (e) => { e.preventDefault(); openGame(g); });
@@ -386,7 +459,12 @@
       if (eager) img.fetchPriority = "high";
       img.decoding = "async";
       img.alt = g.title;
-      img.src = g.cover;
+      if (isDownloadable(g.id)) {
+        img.dataset.slug = AVAILABLE[g.id].slug;
+        img.src = packBase(AVAILABLE[g.id].slug) + "cover.jpg";
+      } else {
+        img.src = g.cover;
+      }
       img.onerror = function () { if (this.dataset.fallback) return; this.dataset.fallback = "1"; this.src = g.cover; };
       const badge = document.createElement("span");
       badge.className = "badge";
@@ -394,7 +472,21 @@
       const play = document.createElement("div");
       play.className = "play";
       play.innerHTML = "<span>▶</span>";
-      thumb.append(img, badge, play);
+      const dl = document.createElement("button");
+      dl.type = "button";
+      dl.className = "dl-btn";
+      dl.title = "Download for offline play";
+      if (isDownloaded(g.id)) {
+        dl.textContent = "✓";
+        dl.classList.add("done");
+        dl.title = "Downloaded — play offline";
+      } else if (isDownloadable(g.id)) {
+        dl.textContent = "⬇";
+        dl.addEventListener("click", (e) => { e.preventDefault(); e.stopPropagation(); beginDownload(g); });
+      } else {
+        dl.hidden = true;
+      }
+      thumb.append(img, badge, play, dl);
       const h = document.createElement("h3");
       h.textContent = g.title;
       const p = document.createElement("p");
@@ -444,8 +536,8 @@
       const origin = gameDirectory(fileUrl);
       const t = escAttr(title || "Game");
       const o = escAttr(origin);
-      const css = o + "game.css?v=1786185343";
-      const js = o + "game.js?v=1786185343";
+      const css = o + "game.css";
+      const js = o + "game.js";
       return `<!DOCTYPE html>
 <html>
 <head>
@@ -527,8 +619,11 @@
     }
 
     function openGame(g) {
-      const url = proxyUrl(g.file || g.remote || "");
+      let url = proxyUrl(g.file || g.remote || "");
       if (!url) return;
+      if (isDownloaded(g.id) && isDownloadable(g.id)) {
+        url = packBase(AVAILABLE[g.id].slug) + "index.html";
+      }
       pendingGameUrl = url;
       const titleEl = document.getElementById("theater-title");
       if (titleEl) titleEl.textContent = g.title || "Game";
