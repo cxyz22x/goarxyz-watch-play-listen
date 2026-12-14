@@ -1,0 +1,37 @@
+name: Regenerate offline game asset manifests
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  manifests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Regenerate per-pack assets.json and offline-available.json
+        run: node scripts/generate-asset-manifests.mjs
+
+      - name: Commit updated asset manifests
+        run: |
+          git config user.name "goarxyz"
+          git config user.email "admin@goarxyz.com"
+          git add public/games/pack/*/assets.json public/games/offline-available.json || true
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Regenerate offline game asset manifests"
+            git push
+          fi
