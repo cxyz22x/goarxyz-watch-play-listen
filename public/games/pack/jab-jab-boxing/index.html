@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Jab Jab Boxing</title>
+		<link rel="icon" type="image/x-icon" href="media/graphics/favicon.ico" />
+		<!-- PRELOAD LOADING SPRITES -->
+		<!-- <link rel="preload" as="image" href="branding/loading/arena.png" />
+		<link rel="preload" as="image" href="branding/loading/title.png" />
+		<link rel="preload" as="image" href="branding/loading/loading-bar-bg.png" />
+		<link rel="preload" as="image" href="branding/loading/loading-bar.png" /> -->
+		<script>
+			onload = function (event) {
+				console.log("Splash loader sprite loaded.");
+				this.failed = false;
+			};
+			onerror = function (event) {
+				console.log("Splash loader sprite failed to load.");
+				this.failed = true;
+			};
+
+			arena = new Image();
+			arena.onload = onload.bind(arena);
+			arena.onerror = onerror.bind(arena);
+			arena.src = "branding/loading/arena.png";
+
+			title = new Image();
+			title.onload = onload.bind(title);
+			title.onerror = onerror.bind(title);
+			title.src = "branding/loading/title.png";
+
+			loadingBG = new Image();
+			loadingBG.onload = onload.bind(loadingBG);
+			loadingBG.onerror = onerror.bind(loadingBG);
+			loadingBG.src = "branding/loading/loading-bar-bg.png";
+
+			loadingFill = new Image();
+			loadingFill.onload = onload.bind(loadingFill);
+			loadingFill.onerror = onerror.bind(loadingFill);
+			loadingFill.src = "branding/loading/loading-bar.png";
+		</script>
+
+		<meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width,height=device-height, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no, minimal-ui"
+		/>
+		<meta name="apple-mobile-web-app-capable" content="yes" />
+		<link rel="stylesheet" type="text/css" href="game.css?v=1676215224" />
+		<link
+			rel="stylesheet"
+			type="text/css"
+		/>
+		<link
+			rel="stylesheet"
+			type="text/css"
+		/>
+		<link
+			rel="stylesheet"
+			type="text/css"
+		/>
+		<link
+			rel="stylesheet"
+			type="text/css"
+		/>
+		<script
+			type="text/javascript"
+		></script>
+		<script type="text/javascript" src="game.js?v=1676215224"></script>
+
+		<!-- AnalyticsCode -->
+
+		<!-- APICode -->
+	</head>
+
+	<div class="gamecenter-activator"></div>
+
+	<body onload="setTimeout(function(){window.scrollTo(0,1)},1);">
+		<!--body-->
+		<div id="ajaxbar">
+			<div id="game"><canvas id="canvas"></canvas></div>
+
+			<div id="orientate">
+				<img src="media/graphics/orientate/landscape.jpg" />
+			</div>
+			<div id="play" class="play" onclick=""></div>
+			<!--<img id="scrollDown" width="220" height="277"></img>-->
+
+			</div>
+		<!-- <div id="tempdiv"><br><br><br></div> -->
+		<!-- APICode2 -->
+
+		<!-- END OF TEST -->
+	</body>
+</html>
