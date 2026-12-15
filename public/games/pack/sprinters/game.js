@@ -99,17 +99,7 @@ var _STRINGS={
 };
 'undefined'!==typeof _SETTINGS['Versioning']&&null!==_SETTINGS['Versioning']&&!0x0===_SETTINGS['Versioning']['DisplayLog']&&console['log']('Release:\x20v'+_SETTINGS['Versioning']['Version']+'+build.'+_SETTINGS['Versioning']['Build']);
 var MobileAdInGamePreroll={
-'ad_duration':_SETTINGS['Ad']['Mobile']['Preroll']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Preroll']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Preroll']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['Preroll']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['Preroll']['Loading'],'close':_STRINGS['Ad']['Mobile']['Preroll']['Close']+'&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-','Initialize':function(){
+'ad_duration':_SETTINGS['Ad']['Mobile']['Preroll']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Preroll']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Preroll']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['Preroll']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['Preroll']['Loading'],'close':_STRINGS['Ad']['Mobile']['Preroll']['Close']+'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;','Initialize':function(){
 if(_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Enabled']){
 var _0x2816af=_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Weight'],_0x5bea8e=_0x2816af['MobileAdInGamePreroll'],_0x55336f=_0x5bea8e+_0x2816af['MobileAdInGamePreroll2'],_0x2816af=_0x55336f+_0x2816af['MobileAdInGamePreroll3'],_0x2ac284=Math['floor'](0x64*Math['random']());
 console['log']('seed:\x20',_0x2ac284),_0x2ac284<=_0x5bea8e?this['selectedOverlayName']='MobileAdInGamePreroll':_0x2ac284<=_0x55336f?this['selectedOverlayName']='MobileAdInGamePreroll2':_0x2ac284<=_0x2816af&&(this['selectedOverlayName']='MobileAdInGamePreroll3'),console['log']('Ad\x20rotating\x20preroll\x20enabled');
@@ -162,17 +152,7 @@ _0x116a62--,0x0>_0x116a62&&(MobileAdInGameFooter['div']['hide'](),clearInterval(
 
 }
 },MobileAdInGameEnd={
-'ad_duration':_SETTINGS['Ad']['Mobile']['End']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['End']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['End']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['End']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['End']['Loading'],'close':_STRINGS['Ad']['Mobile']['End']['Close']+'&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-','Initialize':function(){
+'ad_duration':_SETTINGS['Ad']['Mobile']['End']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['End']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['End']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['End']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['End']['Loading'],'close':_STRINGS['Ad']['Mobile']['End']['Close']+'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;','Initialize':function(){
 if(_SETTINGS['Ad']['Mobile']['End']['Rotation']['Enabled']){
 var _0x2b8340=_SETTINGS['Ad']['Mobile']['End']['Rotation']['Weight'],_0x4e2f0a=_0x2b8340['MobileAdInGameEnd'],_0x225d02=_0x4e2f0a+_0x2b8340['MobileAdInGameEnd2'],_0x2b8340=_0x225d02+_0x2b8340['MobileAdInGameEnd3'],_0x465b66=Math['floor'](0x64*Math['random']());
 console['log']('seed:\x20',_0x465b66),_0x465b66<=_0x4e2f0a?this['selectedOverlayName']='MobileAdInGameEnd':_0x465b66<=_0x225d02?this['selectedOverlayName']='MobileAdInGameEnd2':_0x465b66<=_0x2b8340&&(this['selectedOverlayName']='MobileAdInGameEnd3'),console['log']('Ad\x20rotating\x20end\x20enabled');

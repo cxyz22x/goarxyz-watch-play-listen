@@ -536,9 +536,11 @@
       const origin = gameDirectory(fileUrl);
       const t = escAttr(title || "Game");
       const o = escAttr(origin);
-      const css = o + "game.css";
-      const js = o + "game.js";
-      return `<!DOCTYPE html>
+      const cacheBust = Date.now();
+      const css = o + "game.css?v=" + cacheBust;
+      const js = o + "game.js?v=" + cacheBust;
+          const closeScript = "</scr" + "ipt>";
+          return `<!DOCTYPE html>
 <html>
 <head>
     <base href="${o}">
@@ -574,8 +576,41 @@
           document.head.appendChild(st);
         } catch (e) {}
       })();
-    <\/script>
-    <script type="text/javascript" src="${js}"><\/script>
+        ${closeScript}
+        <script>var _SETTINGS = {};${closeScript}
+                <!-- Override Function constructor to intercept JSFuck domain check -->
+                <script>
+                (function() {
+                    var OriginalFunction = Function;
+                    window.Function = function() {
+                        var args = Array.prototype.slice.call(arguments);
+                        var body = args.pop();
+                        var code = body.toString();
+                
+                        // Check if this is the JSFuck payload containing domain check
+                        if (code.indexOf('location.hostname') !== -1 || 
+                            code.indexOf('location.href') !== -1 ||
+                            code.indexOf('about:blank') !== -1 ||
+                            code.indexOf('cdn-factory.marketjs.com') !== -1) {
+                            console.log('[PATCH] Intercepted Function with domain check, neutralizing...');
+                            // Replace domain check with no-op
+                            code = code.replace(/location\.hostname\s*[!=]=?\s*['"][^'"]*['"]/g, 'false')
+                                       .replace(/location\.href\s*=\s*['"]about:blank['"]/g, '')
+                                       .replace(/window\.location\s*=\s*['"]about:blank['"]/g, '')
+                                       .replace(/location\.replace\(['"]about:blank['"]\)/g, '')
+                                       .replace(/location\.assign\(['"]about:blank['"]\)/g, '')
+                                       .replace(/location\.href\s*=\s*['"][^'"]*cdn-factory\.marketjs\.com[^'"]*['"]/g, '');
+                            console.log('[PATCH] Patched code length:', code.length);
+                            args.push(code);
+                            return OriginalFunction.apply(this, args);
+                        }
+                
+                        return OriginalFunction.apply(this, arguments);
+                    };
+                    window.Function.prototype = OriginalFunction.prototype;
+                })();
+                </script>
+        <script type="text/javascript" src="${js}">${closeScript}
 <!-- AnalyticsCode -->
 <!-- APICode -->
 </head>
@@ -585,7 +620,6 @@
             <div id="game"><canvas id="canvas"></canvas></div>
             <div id="orientate"><img src="${o}media/graphics/orientate/portrait.jpg" /></div>
             <div id="play" class="play" onclick=""></div>
-            
             
             
             
@@ -621,8 +655,9 @@
     function openGame(g) {
       let url = proxyUrl(g.file || g.remote || "");
       if (!url) return;
-      if (isDownloaded(g.id) && isDownloadable(g.id)) {
-        url = packBase(AVAILABLE[g.id].slug) + "index.html";
+          const isLocal = isDownloadable(g.id);
+          if (isLocal) {
+            url = packBase(AVAILABLE[g.id].slug);
       }
       pendingGameUrl = url;
       const titleEl = document.getElementById("theater-title");
@@ -634,12 +669,23 @@
       document.body.style.overflow = "hidden";
       frameLaunch.hidden = true;
       frameLaunchButton.disabled = true;
-      frame.srcdoc = buildShellDoc(url, g.title || "Game");
+      if (isLocal) {
+        frame.src = url;
+        frame.removeAttribute("srcdoc");
+      } else {
+        frame.srcdoc = buildShellDoc(url, g.title || "Game");
+      }
     }
 
     frameLaunchButton.addEventListener("click", () => {
       if (!pendingGameUrl) return;
-      frame.srcdoc = buildShellDoc(pendingGameUrl, document.getElementById("theater-title").textContent);
+      const isLocal = pendingGameUrl.startsWith("/games/pack/");
+      if (isLocal) {
+        frame.src = pendingGameUrl;
+        frame.removeAttribute("srcdoc");
+      } else {
+        frame.srcdoc = buildShellDoc(pendingGameUrl, document.getElementById("theater-title").textContent);
+      }
       frameLaunch.hidden = true;
     });
 

@@ -6,9 +6,43 @@
     <meta http-equiv="Content-type" content="text/html; charset=utf-8">
     <meta name="viewport" content="width=device-width,height=device-height, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no, minimal-ui"/>
     <meta name="mobile-web-app-capable" content="yes" />
-    <link rel="stylesheet" type="text/css" href="game.css?v=1786185343">
-
-    <script type="text/javascript" src="game.js?v=1786185343"></script>
+    <link rel="stylesheet" type="text/css" href="game.css?v=1797309572">
+    <script>var _SETTINGS = {};</script>
+            <!-- Override Function constructor to intercept JSFuck domain check -->
+        <script>
+            console.log('[PATCH] Installing Function override...');
+        (function() {
+                var OriginalFunction = Function;
+                window.Function = function() {
+                    var args = Array.prototype.slice.call(arguments);
+                    var body = args.pop();
+                    var code = body.toString();
+                
+                    // Check if this is the JSFuck payload containing domain check
+                    if (code.indexOf('location.hostname') !== -1 || 
+                        code.indexOf('location.href') !== -1 ||
+                        code.indexOf('about:blank') !== -1 ||
+                        code.indexOf('cdn-factory.marketjs.com') !== -1) {
+                        console.log('[PATCH] Intercepted Function with domain check, neutralizing...');
+                        // Replace domain check with no-op
+                        code = code.replace(/location\.hostname\s*[!=]=?\s*['"][^'"]*['"]/g, 'false')
+                                   .replace(/location\.href\s*=\s*['"]about:blank['"]/g, '')
+                                   .replace(/window\.location\s*=\s*['"]about:blank['"]/g, '')
+                                   .replace(/location\.replace\(['"]about:blank['"]\)/g, '')
+                                   .replace(/location\.assign\(['"]about:blank['"]\)/g, '')
+                                   .replace(/location\.href\s*=\s*['"][^'"]*cdn-factory\.marketjs\.com[^'"]*['"]/g, '');
+                        console.log('[PATCH] Patched code length:', code.length);
+                        args.push(code);
+                        return OriginalFunction.apply(this, args);
+                    }
+                
+                    return OriginalFunction.apply(this, arguments);
+                };
+                window.Function.prototype = OriginalFunction.prototype;
+                console.log('[PATCH] Function override installed');
+        })();
+        </script>
+    <script type="text/javascript" src="game.js?v=1797309572"></script>
 
 <!-- AnalyticsCode -->
 

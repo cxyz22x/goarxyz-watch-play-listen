@@ -30,7 +30,7 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname.startsWith("/yt/") || url.pathname.startsWith("/gcdn/") || url.pathname.startsWith("/spotify/")) return;
+  if (url.pathname.startsWith("/yt/") || url.pathname.startsWith("/gcdn/") || url.pathname.startsWith("/spotify/") || url.pathname.startsWith("/games/pack/")) return;
   const fresh = req.mode === "navigate" || /\.(?:js|css|html)$/.test(url.pathname);
   if (fresh) {
     event.respondWith(
