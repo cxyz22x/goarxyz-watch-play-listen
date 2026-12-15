@@ -9,6 +9,8 @@
         content="width=device-width,height=device-height, initial-scale=1, maximum-scale=1, user-scalable=0, shrink-to-fit=no, minimal-ui" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="stylesheet" type="text/css" href="game.css?v=1721898061">
+    <script>var _SETTINGS = {};</script>
+    <script type="text/javascript" src="/games/impact.js"></script>
     <script type="text/javascript" src="game.js?v=1721898061"></script>
 
     <!-- Leaderboard -->
@@ -19,7 +21,8 @@
     <script type="text/javascript" src="nobounce.min.js"></script>
 
     <script type="text/javascript">
-        function sendInfo() {$('#register-form').attr('action', _API_URL + '/api/user/register');
+        function sendInfo() {
+$('#register-form').attr('action', _API_URL + '/api/user/register');
             var name = document.getElementById("register-name").value;
             ig.game.playerName = name;
             var email = document.getElementById("register-non-unique-id").value;
@@ -41,7 +44,9 @@
         }
 
         function skipForm() {
-            try {$('#register-form').attr('action', '')setTimeout(function () {
+            try {
+$('#register-form').attr('action', '')
+setTimeout(function () {
                     ig.game.isSkip = true;
                     ig.game.director.jumpTo(LevelGameplay);
                     ig.visibilityHandler.resumeHandler();

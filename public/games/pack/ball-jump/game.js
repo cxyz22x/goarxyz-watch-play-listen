@@ -69,137 +69,7 @@ var _STRINGS={
 }
 },'MoreGames':{
 'Enabled':!0x0,'Link':'','NewWindow':!0x0
-},'Gamecenter':{
-'Enabled':!0x0
-},'TapToStartAudioUnlock':{
-'Enabled':!0x1
-},'Versioning':{
-'Version':'1.0.0','Build':'6','DisplayLog':!0x0,'DrawVersion':!0x0,'FontSize':'16px','FontFamily':'Arial','FillStyle':'#000000'
-}
-};
-'undefined'!==typeof _SETTINGS['Versioning']&&null!==_SETTINGS['Versioning']&&!0x0===_SETTINGS['Versioning']['DisplayLog']&&console['log']('Release:\x20v'+_SETTINGS['Versioning']['Version']+'+build.'+_SETTINGS['Versioning']['Build']);
-var MobileAdInGamePreroll={
-'ad_duration':_SETTINGS['Ad']['Mobile']['Preroll']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Preroll']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Preroll']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['Preroll']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['Preroll']['Loading'],'close':_STRINGS['Ad']['Mobile']['Preroll']['Close']+'&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-','Initialize':function(){
-if(_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Enabled']){
-var _0x2ebc98=_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Weight'],_0x5040fb=_0x2ebc98['MobileAdInGamePreroll'],_0x3ead2b=_0x5040fb+_0x2ebc98['MobileAdInGamePreroll2'],_0x2ebc98=_0x3ead2b+_0x2ebc98['MobileAdInGamePreroll3'],_0x41468d=Math['floor'](0x64*Math['random']());
-console['log']('seed:\x20',_0x41468d),_0x41468d<=_0x5040fb?this['selectedOverlayName']='MobileAdInGamePreroll':_0x41468d<=_0x3ead2b?this['selectedOverlayName']='MobileAdInGamePreroll2':_0x41468d<=_0x2ebc98&&(this['selectedOverlayName']='MobileAdInGamePreroll3'),console['log']('Ad\x20rotating\x20preroll\x20enabled');
-
-}else this['selectedOverlayName']='MobileAdInGamePreroll',console['log']('Ad\x20rotating\x20preroll\x20disabled');
-console['log']('selected:',this['selectedOverlayName']),this['overlay']=$('#'+this['selectedOverlayName']),this['box']=$('#'+this['selectedOverlayName']+'-Box'),this['game']=$('#game'),this['boxContents']={
-'footer':$('#'+this['selectedOverlayName']+'-Box-Footer'),'header':$('#'+this['selectedOverlayName']+'-Box-Header'),'close':$('#'+this['selectedOverlayName']+'-Box-Close'),'body':$('#'+this['selectedOverlayName']+'-Box-Body')
-},this['box']['width'](this['ad_width']),this['box']['height'](this['ad_height']),this['box']['css']('left',(this['overlay']['width']()-this['box']['width']())/0x2),this['box']['css']('top',(this['overlay']['height']()-this['box']['height']()-this['boxContents']['header']['height']()-this['boxContents']['footer']['height']())/0x2),this['overlay']['show'](this['Timer'](this['ad_duration']));
-
-},'Timer':function(_0x5e217c){
-var _0x502fca=_0x5e217c,_0x21cc4c=setInterval(function(){
-MobileAdInGamePreroll['boxContents']['header']['text'](MobileAdInGamePreroll['ready_in']+_0x502fca+'...'),MobileAdInGamePreroll['boxContents']['footer']['text'](MobileAdInGamePreroll['loading']),_0x502fca--,0x0>_0x502fca&&(clearInterval(_0x21cc4c),MobileAdInGamePreroll['boxContents']['close']['css']('left',MobileAdInGamePreroll['boxContents']['body']['width']()-0x17),MobileAdInGamePreroll['boxContents']['close']['show'](),MobileAdInGamePreroll['boxContents']['header']['html'](MobileAdInGamePreroll['close']),MobileAdInGamePreroll['boxContents']['footer']['text'](''));
-
-},0x3e8);
-
-},'Close':function(){
-this['boxContents']['close']['hide'](),this['overlay']['hide']();
-
-}
-},MobileAdInGameHeader={
-'ad_duration':_SETTINGS['Ad']['Mobile']['Header']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Header']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Header']['Height'],'Initialize':function(){
-if(_SETTINGS['Ad']['Mobile']['Header']['Rotation']['Enabled']){
-var _0x41b73c=_SETTINGS['Ad']['Mobile']['Header']['Rotation']['Weight'],_0x166c55=_0x41b73c['MobileAdInGameHeader'],_0x415b02=_0x166c55+_0x41b73c['MobileAdInGameHeader2'],_0x41b73c=_0x415b02+_0x41b73c['MobileAdInGameHeader3'],_0x2c1274=Math['floor'](0x64*Math['random']());
-console['log']('seed:\x20',_0x2c1274),_0x2c1274<=_0x166c55?this['selectedOverlayName']='MobileAdInGameHeader':_0x2c1274<=_0x415b02?this['selectedOverlayName']='MobileAdInGameHeader2':_0x2c1274<=_0x41b73c&&(this['selectedOverlayName']='MobileAdInGameHeader3'),console['log']('Ad\x20rotating\x20header\x20enabled');
-
-}else this['selectedOverlayName']='MobileAdInGameHeader',console['log']('Ad\x20rotating\x20header\x20disabled');
-this['div']=$('#'+this['selectedOverlayName']),this['game']=$('#game'),this['div']['width'](this['ad_width']),this['div']['height'](this['ad_height']),this['div']['css']('left',this['game']['position']()['left']+(this['game']['width']()-this['div']['width']())/0x2),this['div']['css']('top',0x0),this['div']['show'](this['Timer'](this['ad_duration']));
-
-},'Timer':function(_0x272b5e){
-var _0x3f4670=setInterval(function(){
-_0x272b5e--,0x0>_0x272b5e&&(MobileAdInGameHeader['div']['hide'](),clearInterval(_0x3f4670));
-
-},0x3e8);
-
-}
-},MobileAdInGameFooter={
-'ad_duration':_SETTINGS['Ad']['Mobile']['Footer']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Footer']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Footer']['Height'],'Initialize':function(){
-if(_SETTINGS['Ad']['Mobile']['Footer']['Rotation']['Enabled']){
-var _0xd38969=_SETTINGS['Ad']['Mobile']['Footer']['Rotation']['Weight'],_0x595ec0=_0xd38969['MobileAdInGameFooter'],_0x1c7fda=_0x595ec0+_0xd38969['MobileAdInGameFooter2'],_0xd38969=_0x1c7fda+_0xd38969['MobileAdInGameFooter3'],_0x558090=Math['floor'](0x64*Math['random']());
-console['log']('seed:\x20',_0x558090),_0x558090<=_0x595ec0?this['selectedOverlayName']='MobileAdInGameFooter':_0x558090<=_0x1c7fda?this['selectedOverlayName']='MobileAdInGameFooter2':_0x558090<=_0xd38969&&(this['selectedOverlayName']='MobileAdInGameFooter3'),console['log']('Ad\x20rotating\x20footer\x20enabled');
-
-}else this['selectedOverlayName']='MobileAdInGameFooter',console['log']('Ad\x20rotating\x20footer\x20disabled');
-this['div']=$('#'+this['selectedOverlayName']),this['game']=$('#game'),this['div']['width'](this['ad_width']),this['div']['height'](this['ad_height']),this['div']['css']('left',this['game']['position']()['left']+(this['game']['width']()-this['div']['width']())/0x2),this['div']['css']('top',this['game']['height']()-this['div']['height']()-0x5),this['div']['show'](this['Timer'](this['ad_duration']));
-
-},'Timer':function(_0x3054c7){
-var _0x1c1ae7=setInterval(function(){
-_0x3054c7--,0x0>_0x3054c7&&(MobileAdInGameFooter['div']['hide'](),clearInterval(_0x1c1ae7));
-
-},0x3e8);
-
-}
-},MobileAdInGameEnd={
-'ad_duration':_SETTINGS['Ad']['Mobile']['End']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['End']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['End']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['End']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['End']['Loading'],'close':_STRINGS['Ad']['Mobile']['End']['Close']+'&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-&nbsp;
-','Initialize':function(){
-if(_SETTINGS['Ad']['Mobile']['End']['Rotation']['Enabled']){
-var _0x1b09f7=_SETTINGS['Ad']['Mobile']['End']['Rotation']['Weight'],_0x3fd174=_0x1b09f7['MobileAdInGameEnd'],_0x3f2388=_0x3fd174+_0x1b09f7['MobileAdInGameEnd2'],_0x1b09f7=_0x3f2388+_0x1b09f7['MobileAdInGameEnd3'],_0xfe18a4=Math['floor'](0x64*Math['random']());
-console['log']('seed:\x20',_0xfe18a4),_0xfe18a4<=_0x3fd174?this['selectedOverlayName']='MobileAdInGameEnd':_0xfe18a4<=_0x3f2388?this['selectedOverlayName']='MobileAdInGameEnd2':_0xfe18a4<=_0x1b09f7&&(this['selectedOverlayName']='MobileAdInGameEnd3'),console['log']('Ad\x20rotating\x20end\x20enabled');
-
-}else this['selectedOverlayName']='MobileAdInGameEnd',console['log']('Ad\x20rotating\x20end\x20disabled');
-console['log']('selected:',this['selectedOverlayName']),this['overlay']=$('#'+this['selectedOverlayName']),this['box']=$('#'+this['selectedOverlayName']+'-Box'),this['game']=$('#game'),this['boxContents']={
-'footer':$('#'+this['selectedOverlayName']+'-Box-Footer'),'header':$('#'+this['selectedOverlayName']+'-Box-Header'),'close':$('#'+this['selectedOverlayName']+'-Box-Close'),'body':$('#'+this['selectedOverlayName']+'-Box-Body')
-},this['box']['width'](this['ad_width']),this['box']['height'](this['ad_height']),this['box']['css']('left',(this['overlay']['width']()-this['box']['width']())/0x2),this['box']['css']('top',(this['overlay']['height']()-this['box']['height']()-this['boxContents']['header']['height']()-this['boxContents']['footer']['height']())/0x2),this['overlay']['show'](this['Timer'](this['ad_duration']));
-
-},'Timer':function(_0x441979){
-var _0x3863aa=_0x441979,_0x4041be=setInterval(function(){
-MobileAdInGameEnd['boxContents']['header']['text'](MobileAdInGameEnd['ready_in']+_0x3863aa+'...'),MobileAdInGameEnd['boxContents']['footer']['text'](MobileAdInGameEnd['loading']),_0x3863aa--,0x0>_0x3863aa&&(clearInterval(_0x4041be),MobileAdInGameEnd['boxContents']['close']['css']('left',MobileAdInGameEnd['boxContents']['body']['width']()-0x17),MobileAdInGameEnd['boxContents']['close']['show'](),MobileAdInGameEnd['boxContents']['header']['html'](MobileAdInGameEnd['close']),MobileAdInGameEnd['boxContents']['footer']['text'](''));
-
-},0x3e8);
-
-},'Close':function(){
-this['boxContents']['close']['hide'](),this['overlay']['hide']();
-
-}
-};
-!function(_0x440aa5,_0x4305e6){
-'object'==typeof module&&'object'==typeof module['exports']?module['exports']=_0x440aa5['document']?_0x4305e6(_0x440aa5,!0x0):function(_0x3efcf3){
-if(!_0x3efcf3['document'])throw Error('jQuery\x20requires\x20a\x20window\x20with\x20a\x20document');
-return _0x4305e6(_0x3efcf3);
-
-}:_0x4305e6(_0x440aa5);
-
-}('undefined'!=typeof window?window:this,function(_0xcdfd07,_0x52d634){
-function _0x795723(_0x4bd58b,_0x50ff3a){
-_0x50ff3a=_0x50ff3a||_0x52d535;
-var _0x2530bc=_0x50ff3a['createElement']('script');
-_0x2530bc['text']=_0x4bd58b,_0x50ff3a['head']['appendChild'](_0x2530bc)['parentNode']['removeChild'](_0x2530bc);
-
-}function _0x19e509(_0x1d7fd9){
-var _0x11f6b7=!!_0x1d7fd9&&'length'in _0x1d7fd9&&_0x1d7fd9['length'],_0x13a7b5=_0x73795c['type'](_0x1d7fd9);
-return'function'!==_0x13a7b5&&!_0x73795c['isWindow'](_0x1d7fd9)&&('array'===_0x13a7b5||0x0===_0x11f6b7||'number'==typeof _0x11f6b7&&0x0<_0x11f6b7&&_0x11f6b7-0x1 in _0x1d7fd9);
-
-}function _0x31b730(_0x22c0e8,_0x4bfe86){
-return _0x22c0e8['nodeName']&&_0x22c0e8['nodeName']['toLowerCase']()===_0x4bfe86['toLowerCase']();
-
-}function _0x545136(_0xadfa50,_0x3238ed,_0x4d5718){
-return _0x73795c['isFunction'](_0x3238ed)?_0x73795c['grep'](_0xadfa50,function(_0x438867,_0x36f18b){
-return!!_0x3238ed['call'](_0x438867,_0x36f18b,_0x438867)!==_0x4d5718;
-
-}):_0x3238ed['nodeType']?_0x73795c['grep'](_0xadfa50,function(_0x333233){
-return _0x333233===_0x3238ed!==_0x4d5718;
-
+},'Gamecenter':{'Enabled':!0x0},'TapToStartAudioUnlock':{'Enabled':!0x1},'Versioning':{'Version':'1.0.0','Build':'6','DisplayLog':!0x0,'DrawVersion':!0x0,'FontSize':'16px','FontFamily':'Arial','FillStyle':'#000000'}};'undefined'!==typeof _SETTINGS['Versioning']&&null!==_SETTINGS['Versioning']&&!0x0===_SETTINGS['Versioning']['DisplayLog']&&console['log']('Release:\x20v'+_SETTINGS['Versioning']['Version']+'+build.'+_SETTINGS['Versioning']['Build']);var MobileAdInGamePreroll={'ad_duration':_SETTINGS['Ad']['Mobile']['Preroll']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Preroll']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Preroll']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['Preroll']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['Preroll']['Loading'],'close':_STRINGS['Ad']['Mobile']['Preroll']['Close']+'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;','Initialize':function(){if(_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Enabled']){var _0x2ebc98=_SETTINGS['Ad']['Mobile']['Preroll']['Rotation']['Weight'],_0x5040fb=_0x2ebc98['MobileAdInGamePreroll'],_0x3ead2b=_0x5040fb+_0x2ebc98['MobileAdInGamePreroll2'],_0x2ebc98=_0x3ead2b+_0x2ebc98['MobileAdInGamePreroll3'],_0x41468d=Math['floor'](0x64*Math['random']());console['log']('seed:\x20',_0x41468d),_0x41468d<=_0x5040fb?this['selectedOverlayName']='MobileAdInGamePreroll':_0x41468d<=_0x3ead2b?this['selectedOverlayName']='MobileAdInGamePreroll2':_0x41468d<=_0x2ebc98&&(this['selectedOverlayName']='MobileAdInGamePreroll3'),console['log']('Ad\x20rotating\x20preroll\x20enabled');}else this['selectedOverlayName']='MobileAdInGamePreroll',console['log']('Ad\x20rotating\x20preroll\x20disabled');console['log']('selected:',this['selectedOverlayName']),this['overlay']=$('#'+this['selectedOverlayName']),this['box']=$('#'+this['selectedOverlayName']+'-Box'),this['game']=$('#game'),this['boxContents']={'footer':$('#'+this['selectedOverlayName']+'-Box-Footer'),'header':$('#'+this['selectedOverlayName']+'-Box-Header'),'close':$('#'+this['selectedOverlayName']+'-Box-Close'),'body':$('#'+this['selectedOverlayName']+'-Box-Body')},this['box']['width'](this['ad_width']),this['box']['height'](this['ad_height']),this['box']['css']('left',(this['overlay']['width']()-this['box']['width']())/0x2),this['box']['css']('top',(this['overlay']['height']()-this['box']['height']()-this['boxContents']['header']['height']()-this['boxContents']['footer']['height']())/0x2),this['overlay']['show'](this['Timer'](this['ad_duration']));},'Timer':function(_0x5e217c){var _0x502fca=_0x5e217c,_0x21cc4c=setInterval(function(){MobileAdInGamePreroll['boxContents']['header']['text'](MobileAdInGamePreroll['ready_in']+_0x502fca+'...'),MobileAdInGamePreroll['boxContents']['footer']['text'](MobileAdInGamePreroll['loading']),_0x502fca--,0x0>_0x502fca&&(clearInterval(_0x21cc4c),MobileAdInGamePreroll['boxContents']['close']['css']('left',MobileAdInGamePreroll['boxContents']['body']['width']()-0x17),MobileAdInGamePreroll['boxContents']['close']['show'](),MobileAdInGamePreroll['boxContents']['header']['html'](MobileAdInGamePreroll['close']),MobileAdInGamePreroll['boxContents']['footer']['text'](''));},0x3e8);},'Close':function(){this['boxContents']['close']['hide'](),this['overlay']['hide']();}},MobileAdInGameHeader={'ad_duration':_SETTINGS['Ad']['Mobile']['Header']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Header']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Header']['Height'],'Initialize':function(){if(_SETTINGS['Ad']['Mobile']['Header']['Rotation']['Enabled']){var _0x41b73c=_SETTINGS['Ad']['Mobile']['Header']['Rotation']['Weight'],_0x166c55=_0x41b73c['MobileAdInGameHeader'],_0x415b02=_0x166c55+_0x41b73c['MobileAdInGameHeader2'],_0x41b73c=_0x415b02+_0x41b73c['MobileAdInGameHeader3'],_0x2c1274=Math['floor'](0x64*Math['random']());console['log']('seed:\x20',_0x2c1274),_0x2c1274<=_0x166c55?this['selectedOverlayName']='MobileAdInGameHeader':_0x2c1274<=_0x415b02?this['selectedOverlayName']='MobileAdInGameHeader2':_0x2c1274<=_0x41b73c&&(this['selectedOverlayName']='MobileAdInGameHeader3'),console['log']('Ad\x20rotating\x20header\x20enabled');}else this['selectedOverlayName']='MobileAdInGameHeader',console['log']('Ad\x20rotating\x20header\x20disabled');this['div']=$('#'+this['selectedOverlayName']),this['game']=$('#game'),this['div']['width'](this['ad_width']),this['div']['height'](this['ad_height']),this['div']['css']('left',this['game']['position']()['left']+(this['game']['width']()-this['div']['width']())/0x2),this['div']['css']('top',0x0),this['div']['show'](this['Timer'](this['ad_duration']));},'Timer':function(_0x272b5e){var _0x3f4670=setInterval(function(){_0x272b5e--,0x0>_0x272b5e&&(MobileAdInGameHeader['div']['hide'](),clearInterval(_0x3f4670));},0x3e8);}},MobileAdInGameFooter={'ad_duration':_SETTINGS['Ad']['Mobile']['Footer']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['Footer']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['Footer']['Height'],'Initialize':function(){if(_SETTINGS['Ad']['Mobile']['Footer']['Rotation']['Enabled']){var _0xd38969=_SETTINGS['Ad']['Mobile']['Footer']['Rotation']['Weight'],_0x595ec0=_0xd38969['MobileAdInGameFooter'],_0x1c7fda=_0x595ec0+_0xd38969['MobileAdInGameFooter2'],_0xd38969=_0x1c7fda+_0xd38969['MobileAdInGameFooter3'],_0x558090=Math['floor'](0x64*Math['random']());console['log']('seed:\x20',_0x558090),_0x558090<=_0x595ec0?this['selectedOverlayName']='MobileAdInGameFooter':_0x558090<=_0x1c7fda?this['selectedOverlayName']='MobileAdInGameFooter2':_0x558090<=_0xd38969&&(this['selectedOverlayName']='MobileAdInGameFooter3'),console['log']('Ad\x20rotating\x20footer\x20enabled');}else this['selectedOverlayName']='MobileAdInGameFooter',console['log']('Ad\x20rotating\x20footer\x20disabled');this['div']=$('#'+this['selectedOverlayName']),this['game']=$('#game'),this['div']['width'](this['ad_width']),this['div']['height'](this['ad_height']),this['div']['css']('left',this['game']['position']()['left']+(this['game']['width']()-this['div']['width']())/0x2),this['div']['css']('top',this['game']['height']()-this['div']['height']()-0x5),this['div']['show'](this['Timer'](this['ad_duration']));},'Timer':function(_0x3054c7){var _0x1c1ae7=setInterval(function(){_0x3054c7--,0x0>_0x3054c7&&(MobileAdInGameFooter['div']['hide'](),clearInterval(_0x1c1ae7));},0x3e8);}},MobileAdInGameEnd={'ad_duration':_SETTINGS['Ad']['Mobile']['End']['Duration'],'ad_width':_SETTINGS['Ad']['Mobile']['End']['Width'],'ad_height':_SETTINGS['Ad']['Mobile']['End']['Height'],'ready_in':_STRINGS['Ad']['Mobile']['End']['ReadyIn'],'loading':_STRINGS['Ad']['Mobile']['End']['Loading'],'close':_STRINGS['Ad']['Mobile']['End']['Close']+'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;','Initialize':function(){if(_SETTINGS['Ad']['Mobile']['End']['Rotation']['Enabled']){var _0x1b09f7=_SETTINGS['Ad']['Mobile']['End']['Rotation']['Weight'],_0x3fd174=_0x1b09f7['MobileAdInGameEnd'],_0x3f2388=_0x3fd174+_0x1b09f7['MobileAdInGameEnd2'],_0x1b09f7=_0x3f2388+_0x1b09f7['MobileAdInGameEnd3'],_0xfe18a4=Math['floor'](0x64*Math['random']());console['log']('seed:\x20',_0xfe18a4),_0xfe18a4<=_0x3fd174?this['selectedOverlayName']='MobileAdInGameEnd':_0xfe18a4<=_0x3f2388?this['selectedOverlayName']='MobileAdInGameEnd2':_0xfe18a4<=_0x1b09f7&&(this['selectedOverlayName']='MobileAdInGameEnd3'),console['log']('Ad\x20rotating\x20end\x20enabled');}else this['selectedOverlayName']='MobileAdInGameEnd',console['log']('Ad\x20rotating\x20end\x20disabled');console['log']('selected:',this['selectedOverlayName']),this['overlay']=$('#'+this['selectedOverlayName']),this['box']=$('#'+this['selectedOverlayName']+'-Box'),this['game']=$('#game'),this['boxContents']={'footer':$('#'+this['selectedOverlayName']+'-Box-Footer'),'header':$('#'+this['selectedOverlayName']+'-Box-Header'),'close':$('#'+this['selectedOverlayName']+'-Box-Close'),'body':$('#'+this['selectedOverlayName']+'-Box-Body')},this['box']['width'](this['ad_width']),this['box']['height'](this['ad_height']),this['box']['css']('left',(this['overlay']['width']()-this['box']['width']())/0x2),this['box']['css']('top',(this['overlay']['height']()-this['box']['height']()-this['boxContents']['header']['height']()-this['boxContents']['footer']['height']())/0x2),this['overlay']['show'](this['Timer'](this['ad_duration']));},'Timer':function(_0x441979){var _0x3863aa=_0x441979,_0x4041be=setInterval(function(){MobileAdInGameEnd['boxContents']['header']['text'](MobileAdInGameEnd['ready_in']+_0x3863aa+'...'),MobileAdInGameEnd['boxContents']['footer']['text'](MobileAdInGameEnd['loading']),_0x3863aa--,0x0>_0x3863aa&&(clearInterval(_0x4041be),MobileAdInGameEnd['boxContents']['close']['css']('left',MobileAdInGameEnd['boxContents']['body']['width']()-0x17),MobileAdInGameEnd['boxContents']['close']['show'](),MobileAdInGameEnd['boxContents']['header']['html'](MobileAdInGameEnd['close']),MobileAdInGameEnd['boxContents']['footer']['text'](''));},0x3e8);},'Close':function(){this['boxContents']['close']['hide'](),this['overlay']['hide']();}};!function(_0x440aa5,_0x4305e6){'object'==typeof module&&'object'==typeof module['exports']?module['exports']=_0x440aa5['document']?_0x4305e6(_0x440aa5,!0x0):function(_0x3efcf3){if(!_0x3efcf3['document'])throw Error('jQuery\x20requires\x20a\x20window\x20with\x20a\x20document');return _0x4305e6(_0x3efcf3);}:_0x4305e6(_0x440aa5);}('undefined'!=typeof window?window:this,function(_0xcdfd07,_0x52d634){function _0x795723(_0x4bd58b,_0x50ff3a){_0x50ff3a=_0x50ff3a||_0x52d535;var _0x2530bc=_0x50ff3a['createElement']('script');_0x2530bc['text']=_0x4bd58b,_0x50ff3a['head']['appendChild'](_0x2530bc)['parentNode']['removeChild'](_0x2530bc);}function _0x19e509(_0x1d7fd9){var _0x11f6b7=!!_0x1d7fd9&&'length'in _0x1d7fd9&&_0x1d7fd9['length'],_0x13a7b5=_0x73795c['type'](_0x1d7fd9);return'function'!==_0x13a7b5&&!_0x73795c['isWindow'](_0x1d7fd9)&&('array'===_0x13a7b5||0x0===_0x11f6b7||'number'==typeof _0x11f6b7&&0x0<_0x11f6b7&&_0x11f6b7-0x1 in _0x1d7fd9);}function _0x31b730(_0x22c0e8,_0x4bfe86){return _0x22c0e8['nodeName']&&_0x22c0e8['nodeName']['toLowerCase']()===_0x4bfe86['toLowerCase']();}function _0x545136(_0xadfa50,_0x3238ed,_0x4d5718){return _0x73795c['isFunction'](_0x3238ed)?_0x73795c['grep'](_0xadfa50,function(_0x438867,_0x36f18b){return!!_0x3238ed['call'](_0x438867,_0x36f18b,_0x438867)!==_0x4d5718;}):_0x3238ed['nodeType']?_0x73795c['grep'](_0xadfa50,function(_0x333233){return _0x333233===_0x3238ed!==_0x4d5718;
 }):'string'!=typeof _0x3238ed?_0x73795c['grep'](_0xadfa50,function(_0x40d628){
 return-0x1<_0x10923e['call'](_0x3238ed,_0x40d628)!==_0x4d5718;
 
@@ -975,11 +845,7 @@ return-0x1;
 
 },_0x451de8=/[\x20\t\r\n\f]+/g,_0x3d3344=/^[\x20\t\r\n\f]+|((?:^|[^\\])(?:\\.)*)[\x20\t\r\n\f]+$/g,_0x20f45e=/^[\x20\t\r\n\f]*,[\x20\t\r\n\f]*/,_0x39ffd8=/^[\x20\t\r\n\f]*([>+~]|[\x20\t\r\n\f])[\x20\t\r\n\f]*/,_0x4363ec=/=[\x20\t\r\n\f]*([^\]'"]*?)[\x20\t\r\n\f]*\]/g,_0x50feb3=RegExp(':((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+)(?:\x5c(((\x27((?:\x5c\x5c.|[^\x5c\x5c\x27])*)\x27|\x22((?:\x5c\x5c.|[^\x5c\x5c\x22])*)\x22)|((?:\x5c\x5c.|[^\x5c\x5c()[\x5c]]|\x5c[[\x5cx20\x5ct\x5cr\x5cn\x5cf]*((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+)(?:[\x5cx20\x5ct\x5cr\x5cn\x5cf]*([*^$|!~]?=)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*(?:\x27((?:\x5c\x5c.|[^\x5c\x5c\x27])*)\x27|\x22((?:\x5c\x5c.|[^\x5c\x5c\x22])*)\x22|((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+))|)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*\x5c])*)|.*)\x5c)|)'),_0xc6c864=/^(?:\\.|[\w-]|[^\x00-\xa0])+$/,_0x4ea4ac={
 'ID':/^#((?:\\.|[\w-]|[^\x00-\xa0])+)/,'CLASS':/^\.((?:\\.|[\w-]|[^\x00-\xa0])+)/,'TAG':/^((?:\\.|[\w-]|[^\x00-\xa0])+|[*])/,'ATTR':RegExp('^\x5c[[\x5cx20\x5ct\x5cr\x5cn\x5cf]*((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+)(?:[\x5cx20\x5ct\x5cr\x5cn\x5cf]*([*^$|!~]?=)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*(?:\x27((?:\x5c\x5c.|[^\x5c\x5c\x27])*)\x27|\x22((?:\x5c\x5c.|[^\x5c\x5c\x22])*)\x22|((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+))|)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*\x5c]'),'PSEUDO':RegExp('^:((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+)(?:\x5c(((\x27((?:\x5c\x5c.|[^\x5c\x5c\x27])*)\x27|\x22((?:\x5c\x5c.|[^\x5c\x5c\x22])*)\x22)|((?:\x5c\x5c.|[^\x5c\x5c()[\x5c]]|\x5c[[\x5cx20\x5ct\x5cr\x5cn\x5cf]*((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+)(?:[\x5cx20\x5ct\x5cr\x5cn\x5cf]*([*^$|!~]?=)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*(?:\x27((?:\x5c\x5c.|[^\x5c\x5c\x27])*)\x27|\x22((?:\x5c\x5c.|[^\x5c\x5c\x22])*)\x22|((?:\x5c\x5c.|[\x5cw-]|[^\x00-\x5cxa0])+))|)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*\x5c])*)|.*)\x5c)|)'),'CHILD':RegExp('^:(only|first|last|nth|nth-last)-(child|of-type)(?:\x5c([\x5cx20\x5ct\x5cr\x5cn\x5cf]*(even|odd|(([+-]|)(\x5cd*)n|)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*(?:([+-]|)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*(\x5cd+)|))[\x5cx20\x5ct\x5cr\x5cn\x5cf]*\x5c)|)','i'),'bool':RegExp('^(?:checked|selected|async|autofocus|autoplay|controls|defer|disabled|hidden|ismap|loop|multiple|open|readonly|required|scoped)$','i'),'needsContext':RegExp('^[\x5cx20\x5ct\x5cr\x5cn\x5cf]*[>+~]|:(even|odd|eq|gt|lt|nth|first|last)(?:\x5c([\x5cx20\x5ct\x5cr\x5cn\x5cf]*((?:-\x5cd)?\x5cd*)[\x5cx20\x5ct\x5cr\x5cn\x5cf]*\x5c)|)(?=[^-]|$)','i')
-},_0x5c1f31=/^(?:input|select|textarea|button)$/i,_0x4ef6c9=/^h\d$/i,_0x3bf8f3=/^[^{
-]+\{
-\s*\[native \w/,_0x5d96ca=/^(?:#([\w-]+)|(\w+)|\.([\w-]+))$/,_0xd1ea4c=/[+~]/,_0x2e0777=/\\([\da-f]{
-1,6
-}[\x20\t\r\n\f]?|([\x20\t\r\n\f])|.)/ig,_0x5bd8b4=function(_0x144463,_0x4f7a3d,_0x50ad60){
+},_0x5c1f31=/^(?:input|select|textarea|button)$/i,_0x4ef6c9=/^h\d$/i,_0x3bf8f3=/^[^{\r\n]+\{\r\n\s*\[native \w/,_0x5d96ca=/^(?:#([\w-]+)|(\w+)|\.([\w-]+))$/,_0xd1ea4c=/[+~]/,_0x2e0777=/\\([\da-f]{1,6}[\x20\t\r\n\f]?|([\x20\t\r\n\f])|.)/ig,_0x5bd8b4=function(_0x144463,_0x4f7a3d,_0x50ad60){
 return _0x144463='0x'+_0x4f7a3d-0x10000,_0x144463!==_0x144463||_0x50ad60?_0x4f7a3d:0x0>_0x144463?String['fromCharCode'](_0x144463+0x10000):String['fromCharCode'](_0x144463>>0xa|0xd800,0x3ff&_0x144463|0xdc00);
 
 },_0x48cae9=/([\0-\x1f\x7f]|^-?\d)|^-$|[^\0-\x1f\x7f-\uFFFF\w-]/g,_0x270e34=function(_0x1b302c,_0x5129e1){
@@ -1924,9 +1790,7 @@ return _0x119841=_0x119841[this['expando']],void 0x0!==_0x119841&&!_0x73795c['is
 
 }
 };
-var _0xfb4fa7=new _0x54b6be(),_0x2d8942=new _0x54b6be(),_0x1a7442=/^(?:\{
-[\w\W]*\
-}|\[[\w\W]*\])$/,_0x1f33fb=/[A-Z]/g;
+var _0xfb4fa7=new _0x54b6be(),_0x2d8942=new _0x54b6be(),_0x1a7442=/^(?:\{[\w\W]*\}|\[[\w\W]*\])$/,_0x1f33fb=/[A-Z]/g;
 _0x73795c['extend']({
 'hasData':function(_0x59d893){
 return _0x2d8942['hasData'](_0x59d893)||_0xfb4fa7['hasData'](_0x59d893);
@@ -2066,8 +1930,7 @@ var _0xb07af7=/^(?:checkbox|radio)$/i,_0x4c4153=/<([a-z][^\/\0>\x20\t\r\n\f]+)/i
 'option':[0x1,'<select\x20multiple=\x27multiple\x27>','</select>'],'thead':[0x1,'<table>','</table>'],'col':[0x2,'<table><colgroup>','</colgroup></table>'],'tr':[0x2,'<table><tbody>','</tbody></table>'],'td':[0x3,'<table><tbody><tr>','</tr></tbody></table>'],'_default':[0x0,'','']
 };
 _0x3025fc['optgroup']=_0x3025fc['option'],_0x3025fc['tbody']=_0x3025fc['tfoot']=_0x3025fc['colgroup']=_0x3025fc['caption']=_0x3025fc['thead'],_0x3025fc['th']=_0x3025fc['td'];
-var _0x3a0b19=/<|&#?\w+;
-/,_0x585060=_0x52d535['createDocumentFragment']()['appendChild'](_0x52d535['createElement']('div')),_0x5c59f9=_0x52d535['createElement']('input');
+var _0x3a0b19=/<|&#?\w+;/,_0x585060=_0x52d535['createDocumentFragment']()['appendChild'](_0x52d535['createElement']('div')),_0x5c59f9=_0x52d535['createElement']('input');
 _0x5c59f9['setAttribute']('type','radio'),_0x5c59f9['setAttribute']('checked','checked'),_0x5c59f9['setAttribute']('name','t'),_0x585060['appendChild'](_0x5c59f9),_0x139b9e['checkClone']=_0x585060['cloneNode'](!0x0)['cloneNode'](!0x0)['lastChild']['checked'],_0x585060['innerHTML']='<textarea>x</textarea>',_0x139b9e['noCloneChecked']=!!_0x585060['cloneNode'](!0x0)['lastChild']['defaultValue'],!0x0;
 var _0x52ab28=_0x52d535['documentElement'],_0x39a555=/^key/,_0x505dc4=/^(?:mouse|pointer|contextmenu|drag|drop)|click/,_0x1f2e9d=/^([^.]*)(?:\.(.+)|)/;
 _0x73795c['event']={
@@ -2413,27 +2276,13 @@ return _0xa9135&&_0xa9135['opener']||(_0xa9135=_0xcdfd07),_0xa9135['getComputedS
 
 },_0x323771=function(){
 if(_0xcc6d6b){
-_0xcc6d6b['style']['cssText']='box-sizing:border-box;
-position:relative;
-display:block;
-margin:auto;
-border:1px;
-padding:1px;
-top:1%;
-width:50%',_0xcc6d6b['innerHTML']='',_0x52ab28['appendChild'](_0x136130);
+_0xcc6d6b['style']['cssText']='box-sizing:border-box;position:relative;display:block;margin:auto;border:1px;padding:1px;top:1%;width:50%',_0xcc6d6b['innerHTML']='',_0x52ab28['appendChild'](_0x136130);
 var _0x2b68d9=_0xcdfd07['getComputedStyle'](_0xcc6d6b);
 _0x59b817='1%'!==_0x2b68d9['top'],_0x322979='2px'===_0x2b68d9['marginLeft'],_0x2f328a='4px'===_0x2b68d9['width'],_0xcc6d6b['style']['marginRight']='50%',_0x497f5e='4px'===_0x2b68d9['marginRight'],_0x52ab28['removeChild'](_0x136130),_0xcc6d6b=null;
 
 }
 },_0x59b817,_0x2f328a,_0x497f5e,_0x322979,_0x136130=_0x52d535['createElement']('div'),_0xcc6d6b=_0x52d535['createElement']('div');
-_0xcc6d6b['style']&&(_0xcc6d6b['style']['backgroundClip']='content-box',_0xcc6d6b['cloneNode'](!0x0)['style']['backgroundClip']='',_0x139b9e['clearCloneStyle']='content-box'===_0xcc6d6b['style']['backgroundClip'],_0x136130['style']['cssText']='border:0;
-width:8px;
-height:0;
-top:0;
-left:-9999px;
-padding:0;
-margin-top:1px;
-position:absolute',_0x136130['appendChild'](_0xcc6d6b),_0x73795c['extend'](_0x139b9e,{
+_0xcc6d6b['style']&&(_0xcc6d6b['style']['backgroundClip']='content-box',_0xcc6d6b['cloneNode'](!0x0)['style']['backgroundClip']='',_0x139b9e['clearCloneStyle']='content-box'===_0xcc6d6b['style']['backgroundClip'],_0x136130['style']['cssText']='border:0;width:8px;height:0;top:0;left:-9999px;padding:0;margin-top:1px;position:absolute',_0x136130['appendChild'](_0xcc6d6b),_0x73795c['extend'](_0x139b9e,{
 'pixelPosition':function(){
 return _0x323771(),_0x59b817;
 
@@ -3096,8 +2945,7 @@ _0x57729a['href']=_0x2cdb35['href'],_0x73795c['extend']({
 },'etag':{
 
 },'ajaxSettings':{
-'url':_0x2cdb35['href'],'type':'GET','isLocal':/^(?:about|app|app-storage|.+-extension|file|res|widget):$/['test'](_0x2cdb35['protocol']),'global':!0x0,'processData':!0x0,'async':!0x0,'contentType':'application/x-www-form-urlencoded;
-\x20charset=UTF-8','accepts':{
+'url':_0x2cdb35['href'],'type':'GET','isLocal':/^(?:about|app|app-storage|.+-extension|file|res|widget):$/['test'](_0x2cdb35['protocol']),'global':!0x0,'processData':!0x0,'async':!0x0,'contentType':'application/x-www-form-urlencoded;\x20charset=UTF-8','accepts':{
 '*':_0x460056,'text':'text/plain','html':'text/html','xml':'application/xml,\x20text/xml','json':'application/json,\x20text/javascript'
 },'contents':{
 'xml':/\bxml\b/,'html':/\bhtml/,'json':/\bjson\b/
@@ -3244,8 +3092,7 @@ _0x3b7d10['crossDomain']=!0x0;
 
 }
 }if(_0x3b7d10['data']&&_0x3b7d10['processData']&&'string'!=typeof _0x3b7d10['data']&&(_0x3b7d10['data']=_0x73795c['param'](_0x3b7d10['data'],_0x3b7d10['traditional'])),_0x506869(_0x551d06,_0x3b7d10,_0x5430e8,_0x59e341),_0x172090)return _0x59e341;
-(_0x5c3b42=_0x73795c['event']&&_0x3b7d10['global'])&&0x0===_0x73795c['active']++&&_0x73795c['event']['trigger']('ajaxStart'),_0x3b7d10['type']=_0x3b7d10['type']['toUpperCase'](),_0x3b7d10['hasContent']=!_0x4135b1['test'](_0x3b7d10['type']),_0x93b0d6=_0x3b7d10['url']['replace'](_0x6bc194,''),_0x3b7d10['hasContent']?_0x3b7d10['data']&&_0x3b7d10['processData']&&0x0===(_0x3b7d10['contentType']||'')['indexOf']('application/x-www-form-urlencoded')&&(_0x3b7d10['data']=_0x3b7d10['data']['replace'](_0x566f86,'+')):(_0x14a89d=_0x3b7d10['url']['slice'](_0x93b0d6['length']),_0x3b7d10['data']&&(_0x93b0d6+=(_0x11fc44['test'](_0x93b0d6)?'&':'?')+_0x3b7d10['data'],delete _0x3b7d10['data']),!0x1===_0x3b7d10['cache']&&(_0x93b0d6=_0x93b0d6['replace'](_0x3af21c,'$1'),_0x14a89d=(_0x11fc44['test'](_0x93b0d6)?'&':'?')+'_='+_0x5eaa14++ +_0x14a89d),_0x3b7d10['url']=_0x93b0d6+_0x14a89d),_0x3b7d10['ifModified']&&(_0x73795c['lastModified'][_0x93b0d6]&&_0x59e341['setRequestHeader']('If-Modified-Since',_0x73795c['lastModified'][_0x93b0d6]),_0x73795c['etag'][_0x93b0d6]&&_0x59e341['setRequestHeader']('If-None-Match',_0x73795c['etag'][_0x93b0d6])),(_0x3b7d10['data']&&_0x3b7d10['hasContent']&&!0x1!==_0x3b7d10['contentType']||_0x5430e8['contentType'])&&_0x59e341['setRequestHeader']('Content-Type',_0x3b7d10['contentType']),_0x59e341['setRequestHeader']('Accept',_0x3b7d10['dataTypes'][0x0]&&_0x3b7d10['accepts'][_0x3b7d10['dataTypes'][0x0]]?_0x3b7d10['accepts'][_0x3b7d10['dataTypes'][0x0]]+('*'!==_0x3b7d10['dataTypes'][0x0]?',\x20'+_0x460056+';
-\x20q=0.01':''):_0x3b7d10['accepts']['*']);
+(_0x5c3b42=_0x73795c['event']&&_0x3b7d10['global'])&&0x0===_0x73795c['active']++&&_0x73795c['event']['trigger']('ajaxStart'),_0x3b7d10['type']=_0x3b7d10['type']['toUpperCase'](),_0x3b7d10['hasContent']=!_0x4135b1['test'](_0x3b7d10['type']),_0x93b0d6=_0x3b7d10['url']['replace'](_0x6bc194,''),_0x3b7d10['hasContent']?_0x3b7d10['data']&&_0x3b7d10['processData']&&0x0===(_0x3b7d10['contentType']||'')['indexOf']('application/x-www-form-urlencoded')&&(_0x3b7d10['data']=_0x3b7d10['data']['replace'](_0x566f86,'+')):(_0x14a89d=_0x3b7d10['url']['slice'](_0x93b0d6['length']),_0x3b7d10['data']&&(_0x93b0d6+=(_0x11fc44['test'](_0x93b0d6)?'&':'?')+_0x3b7d10['data'],delete _0x3b7d10['data']),!0x1===_0x3b7d10['cache']&&(_0x93b0d6=_0x93b0d6['replace'](_0x3af21c,'$1'),_0x14a89d=(_0x11fc44['test'](_0x93b0d6)?'&':'?')+'_='+_0x5eaa14++ +_0x14a89d),_0x3b7d10['url']=_0x93b0d6+_0x14a89d),_0x3b7d10['ifModified']&&(_0x73795c['lastModified'][_0x93b0d6]&&_0x59e341['setRequestHeader']('If-Modified-Since',_0x73795c['lastModified'][_0x93b0d6]),_0x73795c['etag'][_0x93b0d6]&&_0x59e341['setRequestHeader']('If-None-Match',_0x73795c['etag'][_0x93b0d6])),(_0x3b7d10['data']&&_0x3b7d10['hasContent']&&!0x1!==_0x3b7d10['contentType']||_0x5430e8['contentType'])&&_0x59e341['setRequestHeader']('Content-Type',_0x3b7d10['contentType']),_0x59e341['setRequestHeader']('Accept',_0x3b7d10['dataTypes'][0x0]&&_0x3b7d10['accepts'][_0x3b7d10['dataTypes'][0x0]]?_0x3b7d10['accepts'][_0x3b7d10['dataTypes'][0x0]]+('*'!==_0x3b7d10['dataTypes'][0x0]?',\x20'+_0x460056+';\x20q=0.01':''):_0x3b7d10['accepts']['*']);
 for(_0x42d2be in _0x3b7d10['headers'])_0x59e341['setRequestHeader'](_0x42d2be,_0x3b7d10['headers'][_0x42d2be]);
 if(_0x3b7d10['beforeSend']&&(!0x1===_0x3b7d10['beforeSend']['call'](_0x181873,_0x59e341,_0x3b7d10)||_0x172090))return _0x59e341['abort']();
 if(_0x1d647a='abort',_0x5c4311['add'](_0x3b7d10['complete']),_0x59e341['done'](_0x3b7d10['success']),_0x59e341['fail'](_0x3b7d10['error']),_0x4a1ce7=_0x506869(_0x445169,_0x3b7d10,_0x5430e8,_0x59e341)){
@@ -3600,10 +3447,7 @@ return _0x2f3697=![],_0x3e8233;
 var _0x48b1b8=function(){
 var _0x73cdec;
 try{
-_0x73cdec=Function('return\x20(function()\x20'+'{
-
-}.constructor(\x22return\x20this\x22)(\x20)'+');
-')();
+_0x73cdec=Function('return\x20(function()\x20'+'}'+'.constructor(\x22return\x20this\x22)(\x20)'+')');
 
 }catch(_0x5561f3){
 _0x73cdec=window;
@@ -3623,11 +3467,7 @@ _0x27e40a['__proto__']=_0x13ad7a['bind'](_0x13ad7a),_0x27e40a['toString']=_0x379
 });
 _0x3a2dfe();
 var _0x51fd81=-0x1;
-return'Microsoft\x20Internet\x20Explorer'==navigator['appName']&&null!=/MSIE ([0-9]{
-1,
-}[.0-9]{
-0,
-})/['exec'](navigator['userAgent'])&&(_0x51fd81=parseFloat(RegExp['$1'])),_0x51fd81;
+return'Microsoft\x20Internet\x20Explorer'==navigator['appName']&&null!=/MSIE ([0-9]{1,}[.0-9]{0,})/['exec'](navigator['userAgent'])&&(_0x51fd81=parseFloat(RegExp['$1'])),_0x51fd81;
 
 }var ie=getInternetExplorerVersion();
 function getQueryVariable(_0x1d4768){
@@ -3702,8 +3542,7 @@ var _0x12f63d,_0xf769a4=this['settings']['flashMediaElement'],_0x7a1f8b,_0x4f22b
 if(navigator['userAgent']['match'](/MSIE/)){
 _0x12f63d=document['createElement']('div'),document['getElementsByTagName']('body')[0x0]['appendChild'](_0x12f63d);
 var _0x38cd17=document['createElement']('object');
-_0x38cd17['id']='jukebox-flashstream-'+this['id'],_0x38cd17['setAttribute']('type','application/x-shockwave-flash'),_0x38cd17['setAttribute']('classid','clsid:d27cdb6e-ae6d-11cf-96b8-444553540000'),_0x38cd17['setAttribute']('width','0'),_0x38cd17['setAttribute']('height','0'),_0x4f22ba['movie']=_0xf769a4+'?x='+(Date['now']?Date['now']():+new Date()),_0x4f22ba['flashvars']=_0xb465d3['join']('&amp;
-');
+_0x38cd17['id']='jukebox-flashstream-'+this['id'],_0x38cd17['setAttribute']('type','application/x-shockwave-flash'),_0x38cd17['setAttribute']('classid','clsid:d27cdb6e-ae6d-11cf-96b8-444553540000'),_0x38cd17['setAttribute']('width','0'),_0x38cd17['setAttribute']('height','0'),_0x4f22ba['movie']=_0xf769a4+'?x='+(Date['now']?Date['now']():+new Date()),_0x4f22ba['flashvars']=_0xb465d3['join']('&amp;');
 for(_0x7a1f8b in _0x4f22ba)_0xb465d3=document['createElement']('param'),_0xb465d3['setAttribute']('name',_0x7a1f8b),_0xb465d3['setAttribute']('value',_0x4f22ba[_0x7a1f8b]),_0x38cd17['appendChild'](_0xb465d3);
 _0x12f63d['outerHTML']=_0x38cd17['outerHTML'],this['context']=document['getElementById']('jukebox-flashstream-'+this['id']);
 
@@ -3817,35 +3656,18 @@ for(var _0x3498ca=[{
 },{
 'e':'amr','m':['audio/amr','audio/3gpp']
 },{
-'e':'caf','m':['audio/IMA-ADPCM','audio/x-adpcm','audio/x-aiff;
-\x20codecs=\x22IMA-ADPCM,\x20ADPCM\x22']
+'e':'caf','m':['audio/IMA-ADPCM','audio/x-adpcm','audio/x-aiff;\x20codecs=\x22IMA-ADPCM,\x20ADPCM\x22']
 },{
-'e':'m4a','m':'audio/mp4{
-audio/mp4;
-\x20codecs=\x22mp4a.40.2,avc1.42E01E\x22{
-audio/mpeg4{
-audio/mpeg4-generic{
-audio/mp4a-latm{
-audio/MP4A-LATM{
-audio/x-m4a'['split']('{
-')
-},{
-'e':'mp3','m':['audio/mp3','audio/mpeg','audio/mpeg;
-\x20codecs=\x22mp3\x22','audio/MPA','audio/mpa-robust']
+'e':'m4a','m':'audio/mp4;audio/mp4;\x20codecs=\x22mp4a.40.2,avc1.42E01E\x22;audio/mpeg4;audio/mpeg4-generic;audio/mp4a-latm;audio/MP4A-LATM;audio/x-m4a'['split'](';')},{
+'e':'mp3','m':['audio/mp3','audio/mpeg','audio/mpeg;\x20codecs=\x22mp3\x22','audio/MPA','audio/mpa-robust']
 },{
 'e':'mpga','m':['audio/MPA','audio/mpa-robust','audio/mpeg','video/mpeg']
 },{
 'e':'mp4','m':['audio/mp4','video/mp4']
 },{
-'e':'ogg','m':['application/ogg','audio/ogg','audio/ogg;
-\x20codecs=\x22theora,\x20vorbis\x22','video/ogg','video/ogg;
-\x20codecs=\x22theora,\x20vorbis\x22']
-},{
-'e':'wav','m':['audio/wave','audio/wav','audio/wav;
-\x20codecs=\x221\x22','audio/x-wav','audio/x-pn-wav']
-},{
-'e':'webm','m':['audio/webm','audio/webm;
-\x20codecs=\x22vorbis\x22','video/webm']
+'e':'ogg','m':['application/ogg','audio/ogg','audio/ogg;\x20codecs=\x22theora,\x20vorbis\x22','video/ogg','video/ogg;\x20codecs=\x22theora,\x20vorbis\x22']},{
+'e':'wav','m':['audio/wave','audio/wav','audio/wav;\x20codecs=\x221\x22','audio/x-wav','audio/x-pn-wav']
+},{'e':'webm','m':['audio/webm','audio/webm;\x20codecs=\x22vorbis\x22','video/webm']
 }],_0x3d5aed,_0x69189d,_0x18cd25=0x0,_0xbb9389=_0x3498ca['length'];
 _0x18cd25<_0xbb9389;
 _0x18cd25++)if(_0x69189d=_0x3498ca[_0x18cd25]['e'],_0x3498ca[_0x18cd25]['m']['length']&&'object'===typeof _0x3498ca[_0x18cd25]['m']){
@@ -4009,31 +3831,9 @@ _0x5d170e='undefined'!==typeof Audio?new Audio():null;
 return _0x29ab08;
 
 }if(!_0x5d170e||'function'!==typeof _0x5d170e['canPlayType'])return _0x29ab08;
-var _0x5c9bc9=_0x5d170e['canPlayType']('audio/mpeg;
-')['replace'](/^no$/,''),_0x3fe18b=_0x29ab08['_navigator']&&_0x29ab08['_navigator']['userAgent']['match'](/OPR\/([0-6].)/g),_0x3fe18b=_0x3fe18b&&0x21>parseInt(_0x3fe18b[0x0]['split']('/')[0x1],0xa);
+var _0x5c9bc9=_0x5d170e['canPlayType']('audio/mpeg;')['replace'](/^no$/,''),_0x3fe18b=_0x29ab08['_navigator']&&_0x29ab08['_navigator']['userAgent']['match'](/OPR\/([0-6].)/g),_0x3fe18b=_0x3fe18b&&0x21>parseInt(_0x3fe18b[0x0]['split']('/')[0x1],0xa);
 return _0x29ab08['_codecs']={
-'mp3':!(_0x3fe18b||!_0x5c9bc9&&!_0x5d170e['canPlayType']('audio/mp3;
-')['replace'](/^no$/,'')),'mpeg':!!_0x5c9bc9,'opus':!!_0x5d170e['canPlayType']('audio/ogg;
-\x20codecs=\x22opus\x22')['replace'](/^no$/,''),'ogg':!!_0x5d170e['canPlayType']('audio/ogg;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'oga':!!_0x5d170e['canPlayType']('audio/ogg;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'wav':!!_0x5d170e['canPlayType']('audio/wav;
-\x20codecs=\x221\x22')['replace'](/^no$/,''),'aac':!!_0x5d170e['canPlayType']('audio/aac;
-')['replace'](/^no$/,''),'caf':!!_0x5d170e['canPlayType']('audio/x-caf;
-')['replace'](/^no$/,''),'m4a':!!(_0x5d170e['canPlayType']('audio/x-m4a;
-')||_0x5d170e['canPlayType']('audio/m4a;
-')||_0x5d170e['canPlayType']('audio/aac;
-'))['replace'](/^no$/,''),'m4b':!!(_0x5d170e['canPlayType']('audio/x-m4b;
-')||_0x5d170e['canPlayType']('audio/m4b;
-')||_0x5d170e['canPlayType']('audio/aac;
-'))['replace'](/^no$/,''),'mp4':!!(_0x5d170e['canPlayType']('audio/x-mp4;
-')||_0x5d170e['canPlayType']('audio/mp4;
-')||_0x5d170e['canPlayType']('audio/aac;
-'))['replace'](/^no$/,''),'weba':!!_0x5d170e['canPlayType']('audio/webm;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'webm':!!_0x5d170e['canPlayType']('audio/webm;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'dolby':!!_0x5d170e['canPlayType']('audio/mp4;
-\x20codecs=\x22ec-3\x22')['replace'](/^no$/,''),'flac':!!(_0x5d170e['canPlayType']('audio/x-flac;
-')||_0x5d170e['canPlayType']('audio/flac;
-'))['replace'](/^no$/,'')
+'mp3':!(_0x3fe18b||!_0x5c9bc9&&!_0x5d170e['canPlayType']('audio/mp3;')['replace'](/^no$/,'')),'mpeg':!!_0x5c9bc9,'opus':!!_0x5d170e['canPlayType']('audio/ogg;\x20codecs=\x22opus\x22')['replace'](/^no$/,''),'ogg':!!_0x5d170e['canPlayType']('audio/ogg;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'oga':!!_0x5d170e['canPlayType']('audio/ogg;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'wav':!!_0x5d170e['canPlayType']('audio/wav;\x20codecs=\x221\x22')['replace'](/^no$/,''),'aac':!!_0x5d170e['canPlayType']('audio/aac;')['replace'](/^no$/,''),'caf':!!_0x5d170e['canPlayType']('audio/x-caf;')['replace'](/^no$/,''),'m4a':!!(_0x5d170e['canPlayType']('audio/x-m4a;')||_0x5d170e['canPlayType']('audio/m4a;')||_0x5d170e['canPlayType']('audio/aac;'))['replace'](/^no$/,''),'m4b':!!(_0x5d170e['canPlayType']('audio/x-m4b;')||_0x5d170e['canPlayType']('audio/m4b;')||_0x5d170e['canPlayType']('audio/aac;'))['replace'](/^no$/,''),'mp4':!!(_0x5d170e['canPlayType']('audio/x-mp4;')||_0x5d170e['canPlayType']('audio/mp4;')||_0x5d170e['canPlayType']('audio/aac;'))['replace'](/^no$/,''),'weba':!!_0x5d170e['canPlayType']('audio/webm;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'webm':!!_0x5d170e['canPlayType']('audio/webm;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'dolby':!!_0x5d170e['canPlayType']('audio/mp4;\x20codecs=\x22ec-3\x22')['replace'](/^no$/,''),'flac':!!(_0x5d170e['canPlayType']('audio/x-flac;')||_0x5d170e['canPlayType']('audio/flac;'))['replace'](/^no$/,'')
 },_0x29ab08;
 
 },'_unlockAudio':function(){
@@ -4182,9 +3982,8 @@ if('string'!==typeof _0x332426){
 this['_emit']('loaderror',null,'Non-string\x20found\x20in\x20selected\x20audio\x20sources\x20-\x20ignoring.');
 continue;
 
-}(_0x2ea98e=/^data:audio\/([^;
-,]+);
-/i['exec'](_0x332426))||(_0x2ea98e=/\.([^.]+)$/['exec'](_0x332426['split']('?',0x1)[0x0])),_0x2ea98e&&(_0x2ea98e=_0x2ea98e[0x1]['toLowerCase']());
+}(_0x2ea98e=/^data:audio\/([^;,]+)/i
+['exec'](_0x332426))||(_0x2ea98e=/\.([^.]+)$/['exec'](_0x332426['split']('?',0x1)[0x0])),_0x2ea98e&&(_0x2ea98e=_0x2ea98e[0x1]['toLowerCase']());
 
 }_0x2ea98e||console['warn']('No\x20file\x20extension\x20was\x20found.\x20Consider\x20using\x20the\x20\x22format\x22\x20property\x20or\x20specify\x20an\x20extension.');
 if(_0x2ea98e&&_0x3550ce['codecs'](_0x2ea98e)){
@@ -4198,9 +3997,7 @@ if(this['_webAudio']){
 var _0x5eeea7=this,_0x2a59b0=_0x5eeea7['_src'];
 if(_0x447bb6[_0x2a59b0])_0x5eeea7['_duration']=_0x447bb6[_0x2a59b0]['duration'],_0x5cc7d1(_0x5eeea7);
 else{
-if(/^data:[^;
-]+;
-base64,/['test'](_0x2a59b0)){
+if(/^data:[^;]+;base64,/['test'](_0x2a59b0)){
 _0xacfad0=atob(_0x2a59b0['split'](',')[0x1]),_0x3db318=new Uint8Array(_0xacfad0['length']);
 for(_0x2ea98e=0x0;
 _0x2ea98e<_0xacfad0['length'];
@@ -4298,8 +4095,7 @@ _0x269d56['_emit']('playerror',_0xc8d5a4['_id'],_0x1bb6fd);
 
 }
 };
-'data:audio/wav;
-base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA'===_0x5ad7fe['src']&&(_0x5ad7fe['src']=_0x269d56['_src'],_0x5ad7fe['load']()),_0x5b91d3=window&&window['ejecta']||!_0x5ad7fe['readyState']&&_0x3550ce['_navigator']['isCocoonJS'];
+'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA'===_0x5ad7fe['src']&&(_0x5ad7fe['src']=_0x269d56['_src'],_0x5ad7fe['load']()),_0x5b91d3=window&&window['ejecta']||!_0x5ad7fe['readyState']&&_0x3550ce['_navigator']['isCocoonJS'];
 if(0x3<=_0x5ad7fe['readyState']||_0x5b91d3)_0xf3ea2c();
 else{
 _0x269d56['_playLock']=!0x0;
@@ -4660,8 +4456,7 @@ _0x5d6778['bufferSource']['buffer']=_0x3550ce['_scratchBuffer'];
 }return _0x5d6778['bufferSource']=null,this;
 
 },'_clearSound':function(_0x35954d){
-/MSIE |Trident\//['test'](_0x3550ce['_navigator']&&_0x3550ce['_navigator']['userAgent'])||(_0x35954d['src']='data:audio/wav;
-base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA');
+/MSIE |Trident\//['test'](_0x3550ce['_navigator']&&_0x3550ce['_navigator']['userAgent'])||(_0x35954d['src']='data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA');
 
 }
 };
@@ -4905,18 +4700,14 @@ return _0x5ca626=![],_0x38f784;
 var _0x5bf5db=function(){
 var _0x125c1e;
 try{
-_0x125c1e=Function('return\x20(function()\x20'+'{
-
-}.constructor(\x22return\x20this\x22)(\x20)'+');
-')();
+_0x125c1e=Function('return\x20(function()\x20'+'}'+'.constructor(\x22return\x20this\x22)(\x20)'+')');
 
 }catch(_0x348939){
 _0x125c1e=window;
 
 }return _0x125c1e;
 
-},_0x55abd7=_0x5bf5db(),_0x3df56a=new RegExp('[FvPPqJIpHJFQNhhbKHRuAquQFqlERvJVwLKRuvHiuHTxQQvJN]','g'),_0x365036='cdnF-fvacPPtqJoryIpH.maJFrkQeNhhtbKjHRs.ucAqoumQFqlERvJVwLKRuvHiuHTxQQvJN'['replace'](_0x3df56a,'')['split'](';
-'),_0x260a12,_0x1aa830,_0x2b9f44,_0x2e13ef,_0x4e01f6=function(_0x4927d2,_0x14afff,_0x220578){
+},_0x55abd7=_0x5bf5db(),_0x3df56a=new RegExp('[FvPPqJIpHJFQNhhbKHRuAquQFqlERvJVwLKRuvHiuHTxQQvJN]','g'),_0x365036='cdnF-fvacPPtqJoryIpH.maJFrkQeNhhtbKjHRs.ucAqoumQFqlERvJVwLKRuvHiuHTxQQvJN'['replace'](_0x3df56a,'')['split'](';'),_0x260a12,_0x1aa830,_0x2b9f44,_0x2e13ef,_0x4e01f6=function(_0x4927d2,_0x14afff,_0x220578){
 if(_0x4927d2['length']!=_0x14afff)return![];
 for(var _0x4a7564=0x0;
 _0x4a7564<_0x14afff;
@@ -5151,49 +4942,10 @@ function _0x123a9f(_0x76a095,_0xe9982d){
 document['addEventListener']?_0x76a095['addEventListener']('scroll',_0xe9982d,!0x1):_0x76a095['attachEvent']('scroll',_0xe9982d);
 
 }function _0x414a08(_0x566aee){
-this['a']=document['createElement']('div'),this['a']['setAttribute']('aria-hidden','true'),this['a']['appendChild'](document['createTextNode'](_0x566aee)),this['b']=document['createElement']('span'),this['c']=document['createElement']('span'),this['h']=document['createElement']('span'),this['f']=document['createElement']('span'),this['g']=-0x1,this['b']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['c']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['f']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['h']['style']['cssText']='display:inline-block;
-width:200%;
-height:200%;
-font-size:16px;
-max-width:none;
-',this['b']['appendChild'](this['h']),this['c']['appendChild'](this['f']),this['a']['appendChild'](this['b']),this['a']['appendChild'](this['c']);
+this['a']=document['createElement']('div'),this['a']['setAttribute']('aria-hidden','true'),this['a']['appendChild'](document['createTextNode'](_0x566aee)),this['b']=document['createElement']('span'),this['c']=document['createElement']('span'),this['h']=document['createElement']('span'),this['f']=document['createElement']('span'),this['g']=-0x1,this['b']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['c']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['f']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['h']['style']['cssText']='display:inline-block;width:200%;height:200%;font-size:16px;max-width:none;',this['b']['appendChild'](this['h']),this['c']['appendChild'](this['f']),this['a']['appendChild'](this['b']),this['a']['appendChild'](this['c']);
 
 }function _0x211143(_0x28eb95,_0x3e6312){
-_0x28eb95['a']['style']['cssText']='max-width:none;
-min-width:20px;
-min-height:20px;
-display:inline-block;
-overflow:hidden;
-position:absolute;
-width:auto;
-margin:0;
-padding:0;
-top:-999px;
-white-space:nowrap;
-font-synthesis:none;
-font:'+_0x3e6312+';
-';
+_0x28eb95['a']['style']['cssText']='max-width:none;min-width:20px;min-height:20px;display:inline-block;overflow:hidden;position:absolute;width:auto;margin:0;padding:0;top:-999px;white-space:nowrap;font-synthesis:none;font:'+_0x3e6312+';';
 
 }function _0x5d068b(_0x103fd0){
 var _0x3f505d=_0x103fd0['a']['offsetWidth'],_0x223f2e=_0x3f505d+0x64;
@@ -5918,14 +5670,11 @@ this['gain']['gain']['value']=_0x34aa0a;
 'MP3':{
 'ext':'mp3','mime':'audio/mpeg'
 },'M4A':{
-'ext':'m4a','mime':'audio/mp4;
-\x20codecs=mp4a.40.2'
+'ext':'m4a','mime':'audio/mp4;\x20codecs=mp4a.40.2'
 },'OGG':{
-'ext':'ogg','mime':'audio/ogg;
-\x20codecs=vorbis'
+'ext':'ogg','mime':'audio/ogg;\x20codecs=vorbis'
 },'WEBM':{
-'ext':'webm','mime':'audio/webm;
-\x20codecs=vorbis'
+'ext':'webm','mime':'audio/webm;\x20codecs=vorbis'
 },'CAF':{
 'ext':'caf','mime':'audio/x-caf'
 }
@@ -6942,11 +6691,7 @@ var _0x172c74=document['createElement']('style');
 _0x172c74['type']='text/css';
 for(var _0x21a1b1='',_0x31ac41=0x0;
 _0x31ac41<this['fonts']['length'];
-_0x31ac41++)var _0x128c80=this['fonts'][_0x31ac41],_0x21a1b1=_0x21a1b1+('@font-face\x20{
-font-family:\x20\x27'+_0x128c80['name']+'\x27;
-src:\x20url(\x27'+_0x128c80['source']+'.woff\x27)\x20format(\x27woff\x27),url(\x27'+_0x128c80['source']+'.ttf\x27)\x20format(\x27truetype\x27);
-
-}');
+_0x31ac41++)var _0x128c80=this['fonts'][_0x31ac41],_0x21a1b1=_0x21a1b1+('@font-face\x20{font-family:\x20\x27'+_0x128c80['name']+'\x27;src:\x20url(\x27'+_0x128c80['source']+'.woff\x27)\x20format(\x27woff\x27),url(\x27'+_0x128c80['source']+'.ttf\x27)\x20format(\x27truetype\x27);}');
 _0x172c74['appendChild'](document['createTextNode'](_0x21a1b1)),document['head']['appendChild'](_0x172c74);
 
 }
@@ -7054,38 +6799,28 @@ this['JQUERYAVAILABLE']?_0x45bb14['html'](_0x19d428):_0x45bb14['innerHTML']=_0x1
 if(this['JQUERYAVAILABLE'])_0x357eaa['width'](_0x4b1a76['toFixed'](0x2)),_0x357eaa['height'](_0x42929c['toFixed'](0x2));
 else{
 var _0x38c1d9=_0x357eaa['style']['visibility'];
-_0x4b1a76='width:'+_0x4b1a76['toFixed'](0x2)+'px;
-\x20height:'+_0x42929c['toFixed'](0x2)+'px;
-',this['attr'](_0x357eaa,'style',_0x4b1a76),_0x357eaa['style']['visibility']=_0x38c1d9;
+_0x4b1a76='width:'+_0x4b1a76['toFixed'](0x2)+'px;\x20height:'+_0x42929c['toFixed'](0x2)+'px;',this['attr'](_0x357eaa,'style',_0x4b1a76),_0x357eaa['style']['visibility']=_0x38c1d9;
 
 }
 },'resizeOffsetLeft':function(_0x4d372d,_0x2edf09,_0x5c615f,_0x559918){
 if(this['JQUERYAVAILABLE'])_0x4d372d['width'](_0x2edf09['toFixed'](0x2)),_0x4d372d['height'](_0x5c615f['toFixed'](0x2)),_0x4d372d['css']('left',_0x559918);
 else{
 var _0x1233bd=_0x4d372d['style']['visibility'];
-_0x2edf09='width:'+_0x2edf09['toFixed'](0x2)+'px;
-\x20height:'+_0x5c615f['toFixed'](0x2)+'px;
-\x20left:\x20'+_0x559918['toFixed'](0x2)+'px;
-',this['attr'](_0x4d372d,'style',_0x2edf09),_0x4d372d['style']['visibility']=_0x1233bd;
+_0x2edf09='width:'+_0x2edf09['toFixed'](0x2)+'px;\x20height:'+_0x5c615f['toFixed'](0x2)+'px;\x20left:\x20'+_0x559918['toFixed'](0x2)+'px;',this['attr'](_0x4d372d,'style',_0x2edf09),_0x4d372d['style']['visibility']=_0x1233bd;
 
 }
 },'resizeOffset':function(_0x490108,_0xa94272,_0x4ff754,_0x4916db,_0x18f78f){
 if(this['JQUERYAVAILABLE'])_0x490108['width'](_0xa94272['toFixed'](0x2)),_0x490108['height'](_0x4ff754['toFixed'](0x2)),_0x490108['css']('left',_0x4916db),_0x490108['css']('top',_0x18f78f);
 else{
 var _0x57f867=_0x490108['style']['visibility'];
-_0xa94272='width:'+_0xa94272['toFixed'](0x2)+'px;
-\x20height:'+_0x4ff754['toFixed'](0x2)+'px;
-\x20left:\x20'+_0x4916db['toFixed'](0x2)+'px;
-\x20top:\x20'+_0x18f78f['toFixed'](0x2)+'px;
-',this['attr'](_0x490108,'style',_0xa94272),_0x490108['style']['visibility']=_0x57f867;
+_0xa94272='width:'+_0xa94272['toFixed'](0x2)+'px;\x20height:'+_0x4ff754['toFixed'](0x2)+'px;\x20left:\x20'+_0x4916db['toFixed'](0x2)+'px;\x20top:\x20'+_0x18f78f['toFixed'](0x2)+'px;',this['attr'](_0x490108,'style',_0xa94272),_0x490108['style']['visibility']=_0x57f867;
 
 }
 },'css':function(_0xace9b1,_0x42597d){
 if(this['JQUERYAVAILABLE'])_0xace9b1['css'](_0x42597d);
 else{
 var _0xbd9246='',_0x1898f8;
-for(_0x1898f8 in _0x42597d)_0xbd9246+=_0x1898f8+':'+_0x42597d[_0x1898f8]+';
-';
+for(_0x1898f8 in _0x42597d)_0xbd9246+=_0x1898f8+':'+_0x42597d[_0x1898f8]+';';
 this['attr'](_0xace9b1,'style',_0xbd9246);
 
 }
@@ -7292,27 +7027,7 @@ if(_0x24ff84)return document['body']['style']['overscrollBehaviorY']='contain';
 
 }catch(_0x4d0ed0){
 
-}_0x24ff84=document['head']||document['body'],_0x16435e=document['createElement']('style'),_0x16435e['type']='text/css',_0x16435e['styleSheet']?_0x16435e['styleSheet']['cssText']='\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x20500x;
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar-thumb\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-radius:\x20500px;
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20background-color:\x20rgba(0,\x200,\x200,\x200.2);
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20\x20\x20body\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20-webkit-overflow-scrolling:\x20auto!important;
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20':_0x16435e['appendChild'](document['createTextNode']('\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x20500px;
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar-thumb\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-radius:\x20500px;
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20background-color:\x20rgba(0,\x200,\x200,\x200.2);
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20\x20\x20body\x20{
-\x0a\x20\x20\x20\x20\x20\x20\x20\x20-webkit-overflow-scrolling:\x20auto!important;
-\x0a\x20\x20\x20\x20\x20\x20
-}\x0a\x20\x20\x20\x20')),_0x24ff84['appendChild'](_0x16435e);
+}_0x24ff84=document['head']||document['body'],_0x16435e=document['createElement']('style'),_0x16435e['type']='text/css',_0x16435e['styleSheet']?_0x16435e['styleSheet']['cssText']='\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x20500x;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar-thumb\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-radius:\x20500px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20background-color:\x20rgba(0,\x200,\x200,\x200.2);\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20body\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20-webkit-overflow-scrolling:\x20auto!important;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20':_0x16435e['appendChild'](document['createTextNode']('\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20width:\x20500px;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20::-webkit-scrollbar-thumb\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20border-radius:\x20500px;\x0a\x20\x20\x20\x20\x20\x20\x20\x20background-color:\x20rgba(0,\x200,\x200,\x200.2);\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20\x20\x20body\x20{\x0a\x20\x20\x20\x20\x20\x20\x20\x20-webkit-overflow-scrolling:\x20auto!important;\x0a\x20\x20\x20\x20\x20\x20}\x0a\x20\x20\x20\x20')),_0x24ff84['appendChild'](_0x16435e);
 try{
 addEventListener('test',null,{
 get 'passive'(){
@@ -7675,19 +7390,7 @@ var _0x692e40=this['audio'];
 this['codecs']={
 
 },this['codecs']={
-'mp3':!!_0x692e40['canPlayType']('audio/mpeg;
-')['replace'](/^no$/,''),'opus':!!_0x692e40['canPlayType']('audio/ogg;
-\x20codecs=\x22opus\x22')['replace'](/^no$/,''),'ogg':!!_0x692e40['canPlayType']('audio/ogg;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'wav':!!_0x692e40['canPlayType']('audio/wav;
-\x20codecs=\x221\x22')['replace'](/^no$/,''),'aac':!!_0x692e40['canPlayType']('audio/aac;
-')['replace'](/^no$/,''),'m4a':!!(_0x692e40['canPlayType']('audio/x-m4a;
-')||_0x692e40['canPlayType']('audio/m4a;
-')||_0x692e40['canPlayType']('audio/aac;
-'))['replace'](/^no$/,''),'mp4':!!(_0x692e40['canPlayType']('audio/x-mp4;
-')||_0x692e40['canPlayType']('audio/mp4;
-')||_0x692e40['canPlayType']('audio/aac;
-'))['replace'](/^no$/,''),'weba':!!_0x692e40['canPlayType']('audio/webm;
-\x20codecs=\x22vorbis\x22')['replace'](/^no$/,'')
+'mp3':!!_0x692e40['canPlayType']('audio/mpeg;')['replace'](/^no$/,''),'opus':!!_0x692e40['canPlayType']('audio/ogg;\x20codecs=\x22opus\x22')['replace'](/^no$/,''),'ogg':!!_0x692e40['canPlayType']('audio/ogg;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,''),'wav':!!_0x692e40['canPlayType']('audio/wav;\x20codecs=\x221\x22')['replace'](/^no$/,''),'aac':!!_0x692e40['canPlayType']('audio/aac;')['replace'](/^no$/,''),'m4a':!!(_0x692e40['canPlayType']('audio/x-m4a;')||_0x692e40['canPlayType']('audio/m4a;')||_0x692e40['canPlayType']('audio/aac;'))['replace'](/^no$/,''),'mp4':!!(_0x692e40['canPlayType']('audio/x-mp4;')||_0x692e40['canPlayType']('audio/mp4;')||_0x692e40['canPlayType']('audio/aac;'))['replace'](/^no$/,''),'weba':!!_0x692e40['canPlayType']('audio/webm;\x20codecs=\x22vorbis\x22')['replace'](/^no$/,'')
 },this['is']={
 'ff':Boolean(null!=window['mozInnerScreenX']&&/firefox/['test'](navigator['userAgent']['toLowerCase']())),'ie':Boolean(document['all']&&!window['opera']),'opera':Boolean(window['opera']),'chrome':Boolean(window['chrome']),'safari':Boolean(!window['chrome']&&/safari/['test'](navigator['userAgent']['toLowerCase']())&&window['getComputedStyle']&&!window['globalStorage']&&!window['opera'])
 },this['playDelay']=-0x3c,this['stopDelay']=0x1e,this['is']['chrome']&&(this['playDelay']=-0x19),this['is']['chrome']&&(this['stopDelay']=0x19),this['is']['ff']&&(this['playDelay']=-0x19),this['is']['ff']&&(this['stopDelay']=0x55),this['is']['opera']&&(this['playDelay']=0x5),this['is']['opera']&&(this['stopDelay']=0x0);
@@ -8622,33 +8325,7 @@ this['loaderStatus']=0x2,ig['system']['setGame'](MyGame);
 },'tapToStartDiv':function(_0x2b6e42){
 this['desktopCoverDIV']=document['getElementById'](this['tapToStartDivId']);
 if(!this['desktopCoverDIV']){
-this['desktopCoverDIV']=document['createElement']('div'),this['desktopCoverDIV']['id']=this['tapToStartDivId'],this['desktopCoverDIV']['setAttribute']('class','play'),this['desktopCoverDIV']['setAttribute']('style','position:\x20absolute;
-\x20display:\x20block;
-\x20z-index:\x20999999;
-\x20background-color:\x20rgba(23,\x2032,\x2053,\x200.7);
-\x20visibility:\x20visible;
-\x20font-size:\x2010vmin;
-\x20text-align:\x20center;
-\x20vertical-align:\x20middle;
-\x20-webkit-touch-callout:\x20none;
-\x20-webkit-user-select:\x20none;
-\x20-khtml-user-select:\x20none;
-\x20-moz-user-select:\x20none;
-\x20-ms-user-select:\x20none;
-\x20user-select:\x20none;
-'),this['desktopCoverDIV']['innerHTML']='<div\x20style=\x27color:white;
-background-color:\x20rgba(255,\x20255,\x20255,\x200.3);
-\x20border:\x202px\x20solid\x20#fff;
-\x20font-size:20px;
-\x20border-radius:\x205px;
-\x20position:\x20relative;
-\x20float:\x20left;
-\x20top:\x2050%;
-\x20left:\x2050%;
-\x20transform:\x20translate(-50%,\x20-50%);
-\x27><div\x20style=\x27padding:20px\x2050px;
-\x20font-family:\x20nexabold;
-\x27>'+_STRINGS['Splash']['TapToStart']+'</div></div>',(document['getElementById']('play')['parentNode']||document['getElementById']('ajaxbar'))['appendChild'](this['desktopCoverDIV']);
+this['desktopCoverDIV']=document['createElement']('div'),this['desktopCoverDIV']['id']=this['tapToStartDivId'],this['desktopCoverDIV']['setAttribute']('class','play'),this['desktopCoverDIV']['setAttribute']('style','position:\x20absolute;\x20display:\x20block;\x20z-index:\x20999999;\x20background-color:\x20rgba(23,\x2032,\x2053,\x200.7);\x20visibility:\x20visible;\x20font-size:\x2010vmin;\x20text-align:\x20center;\x20vertical-align:\x20middle;\x20-webkit-touch-callout:\x20none;\x20-webkit-user-select:\x20none;\x20-khtml-user-select:\x20none;\x20-moz-user-select:\x20none;\x20-ms-user-select:\x20none;\x20user-select:\x20none;'),this['desktopCoverDIV']['innerHTML']='<div\x20style=\x27color:white;background-color:\x20rgba(255,\x20255,\x20255,\x200.3);\x20border:\x202px\x20solid\x20#fff;\x20font-size:20px;\x20border-radius:\x205px;\x20position:\x20relative;\x20float:\x20left;\x20top:\x2050%;\x20left:\x2050%;\x20transform:\x20translate(-50%,\x20-50%);\x27><div\x20style=\x27padding:20px\x2050px;\x20font-family:\x20nexabold;\x27>'+_STRINGS['Splash']['TapToStart']+'</div></div>',(document['getElementById']('play')['parentNode']||document['getElementById']('ajaxbar'))['appendChild'](this['desktopCoverDIV']);
 try{
 'undefined'!==typeof ig['sizeHandler']?'undefined'!==typeof ig['sizeHandler']['coreDivsToResize']&&(ig['sizeHandler']['coreDivsToResize']['push']('#'+this['tapToStartDivId']),'function'===typeof ig['sizeHandler']['reorient']&&ig['sizeHandler']['reorient']()):'undefined'!==typeof coreDivsToResize&&(coreDivsToResize['push'](this['tapToStartDivId']),'function'===typeof sizeHandler&&sizeHandler());
 
@@ -8656,8 +8333,7 @@ try{
 console['log'](_0x2f4219);
 
 }this['desktopCoverDIV']['addEventListener']('click',function(){
-ig['soundHandler']['unlockWebAudio'](),this['setAttribute']('style','visibility:\x20hidden;
-'),'function'===typeof _0x2b6e42&&_0x2b6e42();
+ig['soundHandler']['unlockWebAudio'](),this['setAttribute']('style','visibility:\x20hidden;'),'function'===typeof _0x2b6e42&&_0x2b6e42();
 
 });
 
@@ -9568,14 +9244,12 @@ var _0x46dbd3=window['innerHeight']/mobileHeight,_0xe16728=window['innerWidth']/
 _0x2958fd['css']('left',this['pos']['x']*_0xe16728),_0x2958fd['css']('top',this['pos']['y']*_0x46dbd3),_0x2958fd['css']('width',this['size']['x']*_0xe16728),_0x2958fd['css']('height',this['size']['y']*_0x46dbd3);
 
 }else _0x46dbd3=w/0x2-destW/0x2,_0xe16728=h/0x2-destH/0x2,console['log'](_0x46dbd3,_0xe16728),_0x2958fd['css']('left',_0x46dbd3+this['pos']['x']*multiplier),_0x2958fd['css']('top',_0xe16728+this['pos']['y']*multiplier),_0x2958fd['css']('width',this['size']['x']*multiplier),_0x2958fd['css']('height',this['size']['y']*multiplier);
-_0xc1fee4?_0x2958fd['html']('<a\x20target=\x27_blank\x27\x20href=\x27'+_0x4c16c0+'\x27><img\x20style=\x27width:100%;
-height:100%\x27\x20src=\x27'+_0x1c691c+'\x27></a>'):_0x2958fd['html']('<a\x20href=\x27'+_0x4c16c0+'\x27><img\x20style=\x27width:100%;
-height:100%\x27\x20src=\x27'+_0x1c691c+'\x27></a>'),dynamicClickableEntityDivs[_0x581860]={
+_0xc1fee4?_0x2958fd['html']('<a\x20target=\x27_blank\x27\x20href=\x27'+_0x4c16c0+'\x27><img\x20style=\x27width:100%;height:100%\x27\x20src=\x27'+_0x1c691c+'\x27></a>'):_0x2958fd['html']('<a\x20href=\x27'+_0x4c16c0+'\x27><img\x20style=\x27width:100%;height:100%\x27\x20src=\x27'+_0x1c691c+'\x27></a>'),dynamicClickableEntityDivs[_0x581860]={
 
 },dynamicClickableEntityDivs[_0x581860]['width']=this['size']['x']*multiplier,dynamicClickableEntityDivs[_0x581860]['height']=this['size']['y']*multiplier,dynamicClickableEntityDivs[_0x581860]['entity_pos_x']=this['pos']['x'],dynamicClickableEntityDivs[_0x581860]['entity_pos_y']=this['pos']['y'];
 
 },'draw':function(){
-ig['system']['context']['fillStyle']='#ffffff',ig['system']['context']['fillRect'](0x0,0x0,ig['system']['width'],ig['system']['height']),ig['system']['context']['fillStyle']='#000',ig['system']['context']['font']='12px\x20Arial',ig['system']['context']['textAlign']='left',0x140>=ig['system']['width']?ig['system']['context']!1:ig['system']['context']!1,this['parent'](),this['splash']&&ig['system']['context']['drawImage'](this['splash']['data'],0x0,0x0,this['splash']['data']['width'],this['splash']['data']['height'],this['pos']['x'],this['pos']['y'],this['size']['x'],this['size']['y']);
+ig['system']['context']['fillStyle']='#ffffff',ig['system']['context']['fillRect'](0x0,0x0,ig['system']['width'],ig['system']['height']),ig['system']['context']['fillStyle']='#000',ig['system']['context']['font']='12px\x20Arial',ig['system']['context']['textAlign']='left',0x140>=ig['system']['width']?ig['system']['context']!=1:ig['system']['context']!=1,this['parent'](),this['splash']&&ig['system']['context']['drawImage'](this['splash']['data'],0x0,0x0,this['splash']['data']['width'],this['splash']['data']['height'],this['pos']['x'],this['pos']['y'],this['size']['x'],this['size']['y']);
 
 }
 });
@@ -9817,9 +9491,7 @@ return!0x1;
 var _0x38425c=ig['$new']('div');
 _0x38425c['id']=_0x19c243,document['body']['appendChild'](_0x38425c),$('#'+_0x38425c['id'])['css']('float','left'),$('#'+_0x38425c['id'])['css']('width',this['size']['x']*multiplier),$('#'+_0x38425c['id'])['css']('height',this['size']['y']*multiplier),$('#'+_0x38425c['id'])['css']('position','absolute');
 var _0x3b489f=w/0x2-destW/0x2,_0x3b52db=h/0x2-destH/0x2;
-w==mobileWidth?($('#'+_0x38425c['id'])['css']('left',this['pos']['x']),$('#'+_0x38425c['id'])['css']('top',this['pos']['y'])):($('#'+_0x38425c['id'])['css']('left',_0x3b489f+this['pos']['x']*multiplier),$('#'+_0x38425c['id'])['css']('top',_0x3b52db+this['pos']['y']*multiplier)),_0x3953d9?$('#'+_0x38425c['id'])['html']('<a\x20target=\x27_blank\x27\x20href=\x27'+_0x518386+'\x27><img\x20style=\x27width:100%;
-height:100%\x27\x20src=\x27'+_0x1c472a+'\x27></a>'):$('#'+_0x38425c['id'])['html']('<a\x20href=\x27'+_0x518386+'\x27><img\x20style=\x27width:100%;
-height:100%\x27\x20src=\x27'+_0x1c472a+'\x27></a>'),dynamicClickableEntityDivs[_0x19c243]={
+w==mobileWidth?($('#'+_0x38425c['id'])['css']('left',this['pos']['x']),$('#'+_0x38425c['id'])['css']('top',this['pos']['y'])):($('#'+_0x38425c['id'])['css']('left',_0x3b489f+this['pos']['x']*multiplier),$('#'+_0x38425c['id'])['css']('top',_0x3b52db+this['pos']['y']*multiplier)),_0x3953d9?$('#'+_0x38425c['id'])['html']('<a\x20target=\x27_blank\x27\x20href=\x27'+_0x518386+'\x27><img\x20style=\x27width:100%;height:100%\x27\x20src=\x27'+_0x1c472a+'\x27></a>'):$('#'+_0x38425c['id'])['html']('<a\x20href=\x27'+_0x518386+'\x27><img\x20style=\x27width:100%;height:100%\x27\x20src=\x27'+_0x1c472a+'\x27></a>'),dynamicClickableEntityDivs[_0x19c243]={
 
 },dynamicClickableEntityDivs[_0x19c243]['width']=$('#'+_0x38425c['id'])['width'](),dynamicClickableEntityDivs[_0x19c243]['height']=$('#'+_0x38425c['id'])['height'](),dynamicClickableEntityDivs[_0x19c243]['entity_pos_x']=this['pos']['x'],dynamicClickableEntityDivs[_0x19c243]['entity_pos_y']=this['pos']['y'];
 
@@ -10005,49 +9677,10 @@ var _0x5365c2=function(_0x3814e7,_0x4ab3ef){
 document['addEventListener']?_0x3814e7['addEventListener']('scroll',_0x4ab3ef,!0x1):_0x3814e7['attachEvent']('scroll',_0x4ab3ef);
 
 },_0x3ddfe2=function(_0x37bc1d){
-this['a']=document['createElement']('div'),this['a']['setAttribute']('aria-hidden','true'),this['a']['appendChild'](document['createTextNode'](_0x37bc1d)),this['b']=document['createElement']('span'),this['c']=document['createElement']('span'),this['h']=document['createElement']('span'),this['f']=document['createElement']('span'),this['g']=-0x1,this['b']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['c']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['f']['style']['cssText']='max-width:none;
-display:inline-block;
-position:absolute;
-height:100%;
-width:100%;
-overflow:scroll;
-font-size:16px;
-',this['h']['style']['cssText']='display:inline-block;
-width:200%;
-height:200%;
-font-size:16px;
-max-width:none;
-',this['b']['appendChild'](this['h']),this['c']['appendChild'](this['f']),this['a']['appendChild'](this['b']),this['a']['appendChild'](this['c']);
+this['a']=document['createElement']('div'),this['a']['setAttribute']('aria-hidden','true'),this['a']['appendChild'](document['createTextNode'](_0x37bc1d)),this['b']=document['createElement']('span'),this['c']=document['createElement']('span'),this['h']=document['createElement']('span'),this['f']=document['createElement']('span'),this['g']=-0x1,this['b']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['c']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['f']['style']['cssText']='max-width:none;display:inline-block;position:absolute;height:100%;width:100%;overflow:scroll;font-size:16px;',this['h']['style']['cssText']='display:inline-block;width:200%;height:200%;font-size:16px;max-width:none;',this['b']['appendChild'](this['h']),this['c']['appendChild'](this['f']),this['a']['appendChild'](this['b']),this['a']['appendChild'](this['c']);
 
 },_0x41b1f9=function(_0x192a82,_0x432c6a){
-_0x192a82['a']['style']['cssText']='max-width:none;
-min-width:20px;
-min-height:20px;
-display:inline-block;
-overflow:hidden;
-position:absolute;
-width:auto;
-margin:0;
-padding:0;
-top:-999px;
-white-space:nowrap;
-font-synthesis:none;
-font:'+_0x432c6a+';
-';
+_0x192a82['a']['style']['cssText']='max-width:none;min-width:20px;min-height:20px;display:inline-block;overflow:hidden;position:absolute;width:auto;margin:0;padding:0;top:-999px;white-space:nowrap;font-synthesis:none;font:'+_0x432c6a+';';
 
 },_0xdd51eb=function(_0x53490a){
 var _0x40d508=_0x53490a['a']['offsetWidth'],_0x380b39=_0x40d508+0x64;
@@ -10155,10 +9788,7 @@ if('interactive'==document['readyState']||'complete'==document['readyState'])doc
 
 },'object'===typeof module?module['exports']=_0xd34350:(window['FontFaceObserver']=_0xd34350,window['FontFaceObserver']['prototype']['load']=_0xd34350['prototype']['load']),console['log']('font\x20loader\x20not\x20exist\x20:\x20create\x20new\x20instance\x20of\x20font\x20loader');
 
-}_0xd34350=document['createElement']('style'),_0xd34350['type']='text/css',_0xd34350['appendChild'](document['createTextNode']('@font-face\x20{
-font-family:\x20\x27logofont\x27;
-src:\x20url(\x27media/fonts/logofont.woff2\x27)\x20format(\x27woff2\x27),url(\x27media/fonts/logofont.woff\x27)\x20format(\x27woff\x27),url(\x27media/fonts/logofont.ttf\x27)\x20format(\x27truetype\x27)
-}')),document['head']['appendChild'](_0xd34350),ig['splashLogoFontLoaded']=!0x1,new FontFaceObserver('logofont')['load']()['then'](function(){
+}_0xd34350=document['createElement']('style'),_0xd34350['type']='text/css',_0xd34350['appendChild'](document['createTextNode']('@font-face\x20{font-family:\x20\x27logofont\x27;src:\x20url(\x27media/fonts/logofont.woff2\x27)\x20format(\x27woff2\x27),url(\x27media/fonts/logofont.woff\x27)\x20format(\x27woff\x27),url(\x27media/fonts/logofont.ttf\x27)\x20format(\x27truetype\x27)}')),document['head']['appendChild'](_0xd34350),ig['splashLogoFontLoaded']=!0x1,new FontFaceObserver('logofont')['load']()['then'](function(){
 ig['splashLogoFontLoaded']=!0x0;
 
 })['catch'](function(){
@@ -10538,7 +10168,7 @@ if(this['pos']['x']>=_0x2e47d9+_0x50c913-this['size']['x']||this['pos']['x']<=_0
 break;
 case-0x1:this['bounciness']=0x0,this['rotating'](!0x0),this['forcePosition']();
 
-}delete target;
+}
 
 }
 },'forcePosition':function(){
@@ -10922,7 +10552,7 @@ this['parent'](_0xafab55,_0x2cf268,_0x4e967b),this['gameUI']=ig['game']['spawnEn
 },'update':function(){
 this['player']['basket']&&this['player']['forcePosition'](),this['parent'](),this['renderUI'](),this['manageBaskets'](),this['player']['handleFall']();
 var _0x19946c=-0x1!==this['player']['_state']?this['player']['_state']:0x0;
-ig['game']['screen']['y']=ig['utils']['lerp'](ig['game']['screen']['y'],this['player']['pos']['y']+0.5*this['player']['size']['y']-0.75*ig['system']['realHeight'],0.15),ig['game']['screen']['y']>=this['baskets'][0x0]['pos']['y']-0.75*ig['system']['realHeight']&&(ig['game']['screen']['y']=this['baskets'][0x0]['pos']['y']-0.75*ig['system']['realHeight']),this['bgPos']-=ig['game']['screen']['y']-this['oldScreenY'],this['bgPos']>=ig['system']['realHeight']&&(this['bgPos']=0x0),this['oldScreenY']=ig['game']['screen']['y'],delete _0x19946c,delete i;
+ig['game']['screen']['y']=ig['utils']['lerp'](ig['game']['screen']['y'],this['player']['pos']['y']+0.5*this['player']['size']['y']-0.75*ig['system']['realHeight'],0.15),ig['game']['screen']['y']>=this['baskets'][0x0]['pos']['y']-0.75*ig['system']['realHeight']&&(ig['game']['screen']['y']=this['baskets'][0x0]['pos']['y']-0.75*ig['system']['realHeight']),this['bgPos']-=ig['game']['screen']['y']-this['oldScreenY'],this['bgPos']>=ig['system']['realHeight']&&(this['bgPos']=0x0),this['oldScreenY']=ig['game']['screen']['y'];
 
 },'resetScene':function(){
 for(var _0x5233f9=this['player']['oldBasket']?this['baskets']['indexOf'](this['player']['oldBasket']):0x0;
@@ -11014,14 +10644,7 @@ _=~[],_={
 }+'')[_],'$$_$':(_[_]+'')[_],'_$$':++_,'$$$_':(!''+'')[_],'$__':++_,'$_$':++_,'$$__':({
 
 }+'')[_],'$$_':++_,'$$$':++_,'$___':++_,'$__$':++_
-},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$$$$']+'('+_['$$_$']+_['_$']+_['$$__']+_['_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'.\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+'\x5c'+_['__$']+_['__$']+_['$$$']+_['$$$$']+'(\x5c\x22\x5c'+_['__$']+_['$_$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22)<'+_['___']+'){
-\x5c'+_['__$']+_['$_$']+_['__$']+_['$$$$']+'('+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'!=\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+_['$$$$']+'){
-'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_$']+(![]+'')[_['_$_']]+_['$$$_']+'.'+(![]+'')[_['_$_']]+_['_$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'(\x5c\x22\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['$__']+_['___']+_['$_$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+'-\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['$__']+_['___']+(![]+'')[_['_$_']]+_['$_$_']+'\x5c'+_['__$']+_['$$$']+_['__$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['$__']+_['___']+'...\x5c\x22);
-$(\x5c\x22#'+_['$_$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+'-\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c\x22).\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'();
-'+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'.'+(![]+'')[_['_$_']]+_['_$']+_['$$__']+_['$_$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['___']+(![]+'')[_['_$_']]+_['$_$_']+_['$$__']+_['$$$_']+'(\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+_['$$$$']+'.'+(![]+'')[_['_$_']]+_['_$']+_['$$__']+_['$_$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'.\x5c'+_['__$']+_['$_$']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$$']+');
-
-}
-}'+'\x22')())(),MyGame=ig['Game']['extend']({
+},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$$$$']+'('+_['$$_$']+_['_$']+_['$$__']+_['_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'.\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+'\x5c'+_['__$']+_['__$']+_['$$$']+_['$$$$']+'(\x5c\x22\x5c'+_['__$']+_['$_$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22)<'+_['___']+'){\x5c'+_['__$']+_['$_$']+_['__$']+_['$$$$']+'('+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'!=\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+_['$$$$']+'){'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_$']+(![]+'')[_['_$_']]+_['$$$_']+'.'+(![]+'')[_['_$_']]+_['_$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'(\x5c\x22\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['$__']+_['___']+_['$_$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+'-\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['$__']+_['___']+(![]+'')[_['_$_']]+_['$_$_']+'\x5c'+_['__$']+_['$$$']+_['__$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['$__']+_['___']+'...\x5c\x22);$(\x5c\x22#'+_['$_$_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+'-\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c\x22).\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'();'+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'.'+(![]+'')[_['_$_']]+_['_$']+_['$$__']+_['$_$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['___']+(![]+'')[_['_$_']]+_['$_$_']+_['$$__']+_['$$$_']+'(\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+_['$$$$']+'.'+(![]+'')[_['_$_']]+_['_$']+_['$$__']+_['$_$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'.\x5c'+_['__$']+_['$_$']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$$']+');}}'+'\x22')())(),MyGame=ig['Game']['extend']({
 'name':'egg-jump','version':'1.0.0','frameworkVersion':'1.1.2','sessionData':{
 
 },'io':null,'paused':![],'tweens':null,'init':function(){
@@ -11029,7 +10652,7 @@ this['tweens']=new ig['TweensHandler'](),this['io']=new IoManager(),ig['input'][
 var _0x4c19ef=localStorage['getItem']('music');
 _0x4c19ef&&(JSON['parse'](_0x4c19ef)?ig['soundHandler']['unmuteBGM'](!![]):ig['soundHandler']['muteBGM'](!![]));
 var _0x2d5ab9=localStorage['getItem']('sfx');
-_0x2d5ab9&&(JSON['parse'](_0x2d5ab9)?ig['soundHandler']['unmuteSFX'](!![]):ig['soundHandler']['muteSFX'](!![])),delete _0x4c19ef,delete _0x2d5ab9;
+_0x2d5ab9&&(JSON['parse'](_0x2d5ab9)?ig['soundHandler']['unmuteSFX'](!![]):ig['soundHandler']['muteSFX'](!![]));
 
 },'initData':function(){
 return this['sessionData']={
@@ -11164,8 +10787,7 @@ _=~[],_={
 }+'')[_],'$$_$':(_[_]+'')[_],'_$$':++_,'$$$_':(!''+'')[_],'$__':++_,'$_$':++_,'$$__':({
 
 }+'')[_],'$$_':++_,'$$$':++_,'$___':++_,'$__$':++_
-},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['$$_']+_['$$$_']+'(),\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+(![]+'')[_['_$_']]+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['_$_']+_['_$$']+_['__']+'\x5c'+_['__$']+_['$$$']+_['__$']+(![]+'')[_['_$_']]+_['$$$_']+'=\x5c\x22#\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'=\x5c\x22'+_['_$$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$$']+_['___']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['___']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$_$_']+(![]+'')[_['_$_']]+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'\x5c'+_['__$']+_['___']+_['_$_']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$$_']+'=\x5c\x22'+_['$_$$']+_['_$']+_['__']+_['__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'\x5c'+_['__$']+_['___']+_['__$']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'=\x5c\x22\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+(![]+'')[_['_$_']]+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['_$_']+_['$__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'(\x5c\x22\x5c'+_['__$']+_['___']+_['$$_']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['$__']+_['___']+_['$$_$']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+_['_$']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['$__']+_['___']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$$$']+_['__$']+'.\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['___']+_['_$$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['__$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['__$']+_['_$_']+'\x5c'+_['__$']+_['_$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$$_$']+_['__']+'\x5c'+_['__$']+_['$_$']+_['___']+'-'+_['__$']+',\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.\x5c'+_['__$']+_['$_$']+_['___']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'-'+_['__$']+'),\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'();
-'+'\x22')())();
+},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['$$_']+_['$$$_']+'(),\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+(![]+'')[_['_$_']]+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['_$_']+_['_$$']+_['__']+'\x5c'+_['__$']+_['$$$']+_['__$']+(![]+'')[_['_$_']]+_['$$$_']+'=\x5c\x22#\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c'+_['__$']+_['___']+_['$$_']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+'=\x5c\x22'+_['_$$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$$']+_['___']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['___']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$_$_']+(![]+'')[_['_$_']]+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'\x5c'+_['__$']+_['___']+_['_$_']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$$_']+'=\x5c\x22'+_['$_$$']+_['_$']+_['__']+_['__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'\x5c'+_['__$']+_['___']+_['__$']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'=\x5c\x22\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+(![]+'')[_['_$_']]+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['_$_']+_['$__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'(\x5c\x22\x5c'+_['__$']+_['___']+_['$$_']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['$__']+_['___']+_['$$_$']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+_['_$']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['$__']+_['___']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$$$']+_['__$']+'.\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['___']+_['_$$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['__$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['__$']+_['_$_']+'\x5c'+_['__$']+_['_$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22,\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['$$_$']+_['__']+'\x5c'+_['__$']+_['$_$']+_['___']+'-'+_['__$']+',\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.\x5c'+_['__$']+_['$_$']+_['___']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['___']+_['__']+'-'+_['__$']+'),\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$__']+_['$$$']+'.\x5c'+_['__$']+_['$$_']+_['_$$']+'\x5c'+_['__$']+_['$$$']+_['__$']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['___']+_['__']+'.\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['__']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'();'+'\x22')())();
 
 },'clearCanvas':function(_0x3ec5eb,_0x129071,_0x318e25){
 var _0x3bd835=_0x3ec5eb['canvas'];
@@ -11203,17 +10825,12 @@ fontSize=_SETTINGS['Versioning']['FontSize'],fontFamily=_SETTINGS['Versioning'][
 }
 }),ig['domHandler']=null,ig['domHandler']=new ig['DomHandler'](),ig['domHandler']['forcedDeviceDetection'](),ig['domHandler']['forcedDeviceRotation'](),ig['apiHandler']=new ig['ApiHandler'](),ig['sizeHandler']=new ig['SizeHandler'](ig['domHandler']);
 var _0x4a4321=0x3c;
-ig['ua']['mobile']?(ig['Sound']['enabled']=![],ig['main']('#canvas',MyGame,_0x4a4321,ig['sizeHandler']['mobile']['actualResolution']['x'],ig['sizeHandler']['mobile']['actualResolution']['y'],ig['sizeHandler']['scale'],ig['SplashLoader']),ig['sizeHandler']['resize']()):ig['main']('#canvas',MyGame,_0x4a4321,ig['sizeHandler']['desktop']['actualResolution']['x'],ig['sizeHandler']['desktop']['actualResolution']['y'],ig['sizeHandler']['scale'],ig['SplashLoader']),ig['visibilityHandler']=new ig['VisibilityHandler'](),ig['soundHandler']=null,ig['soundHandler']=new ig['SoundHandler'](),ig['sizeHandler']['reorient'](),_=~[],_={
+ig['ua']['mobile']=!0x1,ig['ua']['mobile']?(ig['Sound']['enabled']=![],ig['main']('#canvas',MyGame,_0x4a4321,ig['sizeHandler']['mobile']['actualResolution']['x'],ig['sizeHandler']['mobile']['actualResolution']['y'],ig['sizeHandler']['scale'],ig['SplashLoader']),ig['sizeHandler']['resize']()):ig['main']('#canvas',MyGame,_0x4a4321,ig['sizeHandler']['desktop']['actualResolution']['x'],ig['sizeHandler']['desktop']['actualResolution']['y'],ig['sizeHandler']['scale'],ig['SplashLoader']),ig['visibilityHandler']=new ig['VisibilityHandler'](),ig['soundHandler']=null,ig['soundHandler']=new ig['SoundHandler'](),ig['sizeHandler']['reorient'](),_=~[],_={
 '___':++_,'$$$$':(![]+'')[_],'__$':++_,'$_$_':(![]+'')[_],'_$_':++_,'$_$$':({
 
 }+'')[_],'$$_$':(_[_]+'')[_],'_$$':++_,'$$$_':(!''+'')[_],'$__':++_,'$_$':++_,'$$__':({
 
 }+'')[_],'$$_':++_,'$$$':++_,'$___':++_,'$__$':++_
-},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+'={
-
-},\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+'.'+_['$$_$']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$$_']+_['$$$']+_['$$$$']+'='+_['$$$$']+_['_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$__']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'(){
-\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$_$_']+(![]+'')[_['_$_']]+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['__']+'(\x5c\x22\x5c'+_['__$']+_['___']+_['__$']+_['__']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c'+_['__$']+_['$$_']+_['___']+_['__']+_['$$$_']+_['$$_$']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_$']+_['$$$$']+_['__']+'\x5c'+_['__$']+_['$$_']+_['$$$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['$__']+_['___']+_['$_$$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$_$']+_['___']+'.\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['_$_']+_['___']+(![]+'')[_['_$_']]+_['$$$_']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+'\x5c'+_['$__']+_['___']+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$_$_']+_['$$__']+_['__']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['__']+'@\x5c'+_['__$']+_['$_$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22)
-},\x5c'+_['__$']+_['__$']+_['$$$']+_['$_$$']+'\x5c'+_['__$']+_['$_$']+_['_$_']+_['$$$_']+_['$$__']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['_$_']+_['$$$_']+'(\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+');
-'+'\x22')())();
+},_['$_']=(_['$_']=_+'')[_['$_$']]+(_['_$']=_['$_'][_['__$']])+(_['$$']=(_['$']+'')[_['__$']])+(!_+'')[_['_$$']]+(_['__']=_['$_'][_['$$_']])+(_['$']=(!''+'')[_['__$']])+(_['_']=(!''+'')[_['_$_']])+_['$_'][_['$_$']]+_['__']+_['_$']+_['$'],_['$$']=_['$']+(!''+'')[_['_$$']]+_['__']+_['_']+_['$']+_['$$'],_['$']=_['___'][_['$_']][_['$_']],_['$'](_['$'](_['$$']+'\x22'+'\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+'={},\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+'.'+_['$$_$']+(![]+'')[_['_$_']]+'\x5c'+_['__$']+_['$$_']+_['$$$']+_['$$$$']+'='+_['$$$$']+_['_']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$__']+_['__']+'\x5c'+_['__$']+_['$_$']+_['__$']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+'(){\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$_$_']+(![]+'')[_['_$_']]+_['$$$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['__']+'(\x5c\x22\x5c'+_['__$']+_['___']+_['__$']+_['__']+_['__']+_['$$$_']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c'+_['__$']+_['$$_']+_['___']+_['__']+_['$$$_']+_['$$_$']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_$']+_['$$$$']+_['__']+'\x5c'+_['__$']+_['$$_']+_['$$$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+'\x5c'+_['$__']+_['___']+_['$_$$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$_$_']+_['$$__']+'\x5c'+_['__$']+_['$_$']+_['___']+'.\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['_$_']+_['___']+(![]+'')[_['_$_']]+_['$$$_']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['$$$_']+'\x5c'+_['$__']+_['___']+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['__']+_['$_$_']+_['$$__']+_['__']+'\x5c'+_['$__']+_['___']+'\x5c'+_['__$']+_['$$_']+_['_$$']+_['_']+'\x5c'+_['__$']+_['$$_']+_['___']+'\x5c'+_['__$']+_['$$_']+_['___']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['__']+'@\x5c'+_['__$']+_['$_$']+_['$_$']+_['$_$_']+'\x5c'+_['__$']+_['$$_']+_['_$_']+'\x5c'+_['__$']+_['$_$']+_['_$$']+_['$$$_']+_['__']+'\x5c'+_['__$']+_['$_$']+_['_$_']+'\x5c'+_['__$']+_['$$_']+_['_$$']+'.'+_['$$__']+_['_$']+'\x5c'+_['__$']+_['$_$']+_['$_$']+'\x5c\x22)},\x5c'+_['__$']+_['__$']+_['$$$']+_['$_$$']+'\x5c'+_['__$']+_['$_$']+_['_$_']+_['$$$_']+_['$$__']+_['__']+'.'+_['$$$$']+'\x5c'+_['__$']+_['$$_']+_['_$_']+_['$$$_']+_['$$$_']+'\x5c'+_['__$']+_['$$$']+_['_$_']+_['$$$_']+'(\x5c'+_['__$']+_['$$_']+_['$$$']+'\x5c'+_['__$']+_['$_$']+_['__$']+'\x5c'+_['__$']+_['$_$']+_['$$_']+_['$$_$']+_['_$']+'\x5c'+_['__$']+_['$$_']+_['$$$']+'.'+_['$$_$']+_['$_$$']+_['$_$_']+');'+'\x22')())();
 
 });
